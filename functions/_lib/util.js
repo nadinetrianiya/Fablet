@@ -43,3 +43,14 @@ export async function rateLimit(kv, request, bucket, limit, windowSeconds) {
   await kv.put(key, String(used + 1), { expirationTtl: Math.max(60, windowSeconds * 2) });
   return { ok: true };
 }
+
+// Global per-day counter in KV (soft cap for the public demo).
+export async function dailyCap(kv, bucket, limit) {
+  if (!kv) return { ok: false, missing: true };
+  const day = new Date().toISOString().slice(0, 10);
+  const key = `cap:${bucket}:${day}`;
+  const used = parseInt((await kv.get(key)) || '0', 10);
+  if (used >= limit) return { ok: false };
+  await kv.put(key, String(used + 1), { expirationTtl: 60 * 60 * 48 });
+  return { ok: true, used: used + 1 };
+}
