@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fablet: AI agents that do the work</title>
+<meta name="claude:search" content="Marketing website for Fablet, a platform that connects AI models to your own APIs and documents. Dark developer-tool landing page with an animated models-to-tools diagram, provider cards, a tools diagram, illustrated how-it-works steps, use cases, a roadmap and an FAQ. Resembles an open-source dev-tool homepage.">
+<meta name="description" content="Fablet connects leading AI models to your own APIs and documents. Send a task through one API, follow it live, and get a checked result.">
+<meta property="og:title" content="Fablet: agents that do the work">
+<meta property="og:description" content="Fablet connects leading AI models to your own APIs and documents. Send a task through one API, follow it live, and get a checked result.">
+<meta name="theme-color" content="#060606">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22a%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2224%22%20y2%3D%2224%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%237aa7ff%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a77aff%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%226.5%22%20fill%3D%22%230d0d10%22%20stroke%3D%22url%28%23a%29%22%20stroke-width%3D%221.8%22/%3E%3Cpath%20d%3D%22M7.5%2016.5L12%207.5L16.5%2014.5%22%20stroke%3D%22%23ededed%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20opacity%3D%22.6%22/%3E%3Ccircle%20cx%3D%227.5%22%20cy%3D%2216.5%22%20r%3D%222.1%22%20fill%3D%22%23ededed%22/%3E%3Ccircle%20cx%3D%2216.5%22%20cy%3D%2214.5%22%20r%3D%222.1%22%20fill%3D%22%23ededed%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%227.5%22%20r%3D%222.8%22%20fill%3D%22%238fb3ff%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAwFBMVEUgIDNOVWZwYaCZwP+McdwQEA6VmqWRpM04RWNshbx6jOg/MmCAfXkMDA8AAACJl/6Xh/2Os/7s7Oyiff59ov6SkpMSEhimg/6EpP12Z8J6mfP4+PhHVoiMjI2bfPYyN0x+X8Jpc8JSSocZGSQMDBANDQ8MDBAlJTVths9KSk0MDA8tKUd7e3xtV6s7SGxmZmgMDA9HOm6Eac8MDA62trfIyMjZ2dljd7U2NjhSZJKhkf+oqKlXaqdcc65GSHh5ltbK6FzUAAAAQHRSTlP//////y3//////////gD///////////////////////////+Sbcn///8s//////+w//9J////////////////wOwOuAAAC35JREFUeNrlnX93oroWhtF22jnnXsbfIYLKbalCBW21Vu1pa7//tzoBKyQhYBII2HWz5o9ZY0efvu7svYPybu0P/3qZPjzPZnrpazZ7fpi+CIBofD/26+VBAS3F/vDyqzzo+VQ5cAw+nZcCXR3xibso9PxBr2E9zAtA14N8HjsPujbkCFsKeprxbMC37VH+uudftu87gP1CU2HoObX9oid27NGHZ7ZgC5KrJbD+IZdhtNuT5r3tsLbkXAyaIbN7uDM5AduCy0Dow3sf8IrNhn6m/7d28AQVFYVH4JN7n37dZ27oF/q/2ruWOLGU4sMV/dovfNB0aCx3UsQS0CH29QGcDREtN9GBUGVZZBnoCHt1Lvlp+cnZ+ZBHloMOsdd+PrWWzYxkXpoFkGWhQ+wmyKPWcpgdFBlmHdAI+9rPodayY8M2iyEXgZ4YxiqbWsvMG4diMrcLLsNYZOYQLSs/f0CzoM4Fs8jEWIOMfI1D47luB82MvBE1G3+b7RLWZBIWwrD9YCk9Ma5dDIkNjdVu4EFmn4H+yfsY2bYLHFDCcoDj+/eLYZvBHZZ1Y+IyK7rGCuhvZpgi3i01Fb2zYy8mNLeRop6moefYk9xBs09DQ+gtHXU9P7CbbYOG7iFq7DXnKegZsQf7FDSEO1v1WcVd4NgRdI/YjTMaeprUlGXITEJDz67iiKUtkiA5QiPqRTpANCpzAN2G/T4JDVvLqk6G/rVBQiPq+1QG0ejM4Zg0NPScCg+0J7FP0L2e4dMZRKN34V0UHBg0HH2fECtaK1RXSGhsM84x6GcqoGNolPmWesXLnYTUCTQe1s8JdCK00z+tIzQ0/UplPkKsjQkGjbT+Dym1RjZ3n5CAhqZbPTN6wxE1AX0NiHZPI5oOG+JKo+zs18GMqCcRdS+mvicSiEYU8DsC2kTxLMkMQHKJRzauMeheshen39CzZBf2MWgTvtWjc1QtSOhkL86O0HOW0H3E7Mm9XthINN48tD4b0eUuqd+8iah7mNQA24oaFh1YRPf7aBNK1pTfO9iJF/yr4chho82IQSdRPY2gZ+nUgZZUQIcH+K8OteCblNQuHh6owoAkPrQkd2h9glkqOOwUcoTdkBG7SUq9SvKHdjoZAv03LnQf2hKv89Zhr6sdkHjbiKBOtuILgo4riwdxoe8k9uDuqpNF/SVRpe4JqXtaXF+0OKR9Wmhh5q8rmAUNO1CcmpJ6FQe19ucUHQ1YMKK9bOaI25FoUyes+Pij/WIlafHUAVA85zJ3Op5EAsHDI66Kv7RTlgYmHhyiORpt4865dSVeYIlcHR8GptoDo7KY8FM4oGHn/BLeJwcC+lRfHrTnb6VGRaIDBccVB7VwgGg9VtJ71masctgXvSbj8AgtIfUaj+rrU/qIofEsLZo7UOq54oL+q1D+OGXqmcbch8Ih/dXhW6Lv4Iq5E0/P4hOVZSS4z11O5o5oJvWZ5UVjtaWC5RBFBy/0ThDaYban5UB/8kJ/FankFDTKeJ0iycPjhRau5WvWmYsFDU2goLLIJb0mDv2/XGjnYqCH/NDg/wDa+ZFKt34gtED2AJcCDTIPtIXztEroJS/0p+g5QGF4cO/E3/rlxDRvUIsfbhVmD974EI4OpUpzNtSufkHhEUoNVQitVmkuqSW+DaAW2i3/2KIcmmMv7mSuratVOrz0kQ8dyFzwVguN1i43RQ8Gj5cWHuEKbrOZbweDwdi5PKXtwfgmk3mMmAdPlwcdhFxMseENYg4ffbw0aCR0CHZzy0COmMNHL6y4hEIfwQa3IfdV9Ad+3SbIMgGiFvoo9JFtfNOw395Gb0vbAf8dYGs82F8UdEDAJU+wHwwyHqkfGhM62nDRNxyjR56wR9BfGxcEHWTKCcak1u7FQNNC42tPSi0WICqhg7y4TQUIuAjoPKGLBYhC6Fyhgf5ISh1cBHS+0OkAEWj31EEH5zKxSyVrp36lzwqt0wHyVD90wFHyAjpAaobmEDodIKBm6ICLpiEXIIqguYSOkjWRrvfEVyWrhg4433ai3RuPx+iOkeMtwaB6aE6hiWSNjgWb19fttrvdjBsgF1sNdMC9v+JqPr557Vrx2jZB1UrzC31q98YDhNxNlmV1n7LFVgIdiCSyMEDGN1sc+Yj9nvldQxXQIkIfM8h7l2YOsV+rVFpI6LDdG7CYc6gVQIsJHQYImxlRDyqDDsRKM9DHGcyImn2gKR9aWGg3kxkFSEVKCws9yIbuWk8sqUuHFhe6m7OsTSVKCwv9ZOVRd13l0EBY6PzoyIiP8qCP/WQg3NVv8qHH6qCPjzngMewvhc5PYJsP/a4qPMJHHsfvr13UV75u3k/YXEKfg94ogkYPPL0eW8qwu+xuI2zOgyro1gOtPyJkokHbhtuR75x6PjzUxHRgpfrK7jv3FYEzGzFQA83MWdamySd0TueR2X0Uhc7Ms0yJmF/+rby45BW0vV48qJkhXVhpV7RDS//azTzox/Khc4swu0MTSnrsfqmo0vu8PfTKuRWzI8zal38IOLP1Ld4PUt4tsfeqoNKvudADTmjAfpqsI2JB6H1utuLciuiFmNSZzIWg0ek/vzB0XW7qAV1VLetJVwMd5BcGS+DDnwbRv1jWZq9fPjTqFDfxFcju+2PeZdNhgRsZzvUNQtDhD7pP4/fN5j1ouOouqp89lFpCX+QAaduEotB9ltJnNuIWyFg8gHOfXpA356xFb4NyS0l5eqHboJrC927ldvDMk3QJy8m5d4uGTt/adyZ9WLYaaPLWPhraIW6i/GD90jnNcEaLVnytCOj4JsoZ685PT7AZth4V2ZeQJg4+fY/tJzx3x1n2uYN5maWUtWYZk8yYt2AzdyLQ91ZZ+U5uH67jW7DZN7t/CLTwFu8RUSakJ4yM9xDbCpA7MfNoa1XJTDk42LGtwC+2vYed8fHUNtVWbtT5SxHR0eslBg6xVcaIw5MEGbQOupja6KpYoNAujXAliUNax0xJbNKURMvqdPaDbfy59mug1KjpmllaZpj9C5Gpw60IsrDBYzDYbDbjp72u1JVuRdq/+Jj9ywsrPjKlpvtKlUITSTqJjhfc0sjv989lvbitBBxfiilXaNLSKDGP8kjzKLsuZzFm6ojNX2a4TRfphxZ67dTKTLlkJDY7U8oQzSMN0T7qIwZhcBgsF6ZvQ7TEeq7RIa3nlvUFiNsmoFPWc5gR6xckoFtubYZ5a9IvL853scnfH50R1ZEzoenUJPSQslNcpOwUMeNKjzCujDYjqGcT4saVvYmWNq6cM5wrI7fNmqgXpEUo7nw7T5uxIvM42ozVqziukUhN0owVK4a4GSsmNfi26j3Z3qK4tivOG2vK9rZnuEzbW0xqn4QOracrNetdtSmD4Qlmvv+cZeX87daLWzmjEKkI24kdqBMr50WWlTPuqP6RMs2Gkt6T4jJP0qbZmNX3NMee3GPYk5sj9dira4Y9eZLt0vbkuAU12owMI3jzzVUaGPfXhIH9EdrAHLMZRvC4q7prMi33W3cHRdzOqkl77n9Dr3It97EMElMzZxscbKfESEHjDVYj1nSDaEwAzvx8ZozEiTpriETL293lrSHvag7bUe3LGCNBTBo5O7ADXSoIhzJkj+CAsIwhHuypF/HAjonPMbADy3uomH7KT0YpZZiHsdZ4RqNQQ2hGsMYhNG1jAfiG0JQ9OqfI4JyDzjvuhx5S9AFrGqy0dgUGK9EjrGyv+hFWaA/e60IjrGhqMDKrHRaGmryFJjosLDWWzXkzqxvLhpCbvsRYNmrAEiigtngsTxaa3AA8xqhBsJSa2yc6JHF4cKRHDTKHOmqHHe9Mx1ZbcqqjXmioY3p85vf0zN3fLYmRmdll3Pgn5J0MR6z5maLjMzMHlQLXPoxG+f0Sf8M0HKKhpr4PShpU+kNHwv7Q4bs/c8zxDx0o/VNHd//QIekXN47+Xy4Q7L9BAWe7AAAAAElFTkSuQmCC">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+<style>
+:root{color-scheme:dark;--bg:#060606;--s1:#0b0b0b;--s2:#111;--s3:#171717;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--ink:#ededed;--mut:#9a9a9a;--dim:#858585;--ok:#5ee08a;--run:#f2c14e;--err:#ef6b5b;--blue:#7aa7ff;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(36px,5vw,56px);line-height:1.02}
+p{margin:0}code{font-family:var(--mono)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{border-top:1px solid var(--line);padding:112px 0}
+.lede{color:var(--mut);font-size:17px;max-width:56ch;margin-top:20px}
+.lab{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.btn{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:6px;font-size:14px;font-weight:500;border:1px solid var(--line2);transition:background .2s,border-color .2s,transform .1s}
+.btn:active{transform:translateY(1px)}.btn.pri{background:var(--ink);color:#060606;border-color:var(--ink)}.btn.pri:hover{background:#fff}.btn:not(.pri):hover{background:var(--s3);border-color:rgba(255,255,255,.24)}
+.btn svg{width:14px;height:14px}
+.demo{font:400 10px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--run);border:1px solid rgba(242,193,78,.3);padding:4px 6px;border-radius:4px;white-space:nowrap}
+.panel{background:var(--s1);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.dot{width:7px;height:7px;border-radius:50%;display:inline-block;flex:none}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;align-items:center}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr);gap:40px}section{padding:80px 0}}
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}.js .rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<style>
+header{position:sticky;top:0;z-index:50;background:rgba(6,6,6,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;height:64px;gap:32px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;letter-spacing:-.01em}
+.brand svg{width:22px;height:22px}
+nav.pn{display:flex;gap:28px;font-size:14px;color:var(--mut);margin-left:8px}
+nav.pn a{transition:color .2s}nav.pn a:hover{color:var(--ink)}
+.hd .sp{flex:1}.hd .btn{height:34px;font-size:13px}
+.mt{display:none;background:none;border:1px solid var(--line2);border-radius:6px;width:40px;height:40px;align-items:center;justify-content:center}
+.mm{display:none;border-top:1px solid var(--line);padding:8px 24px 20px}
+.mm a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:var(--mut)}
+.mm .btn{margin-top:16px;width:100%;justify-content:center;height:44px}
+header.open .mm{display:block}
+.hdl{font-size:13.5px;color:var(--mut);padding:7px 12px;border:1px solid var(--line2);border-radius:8px;transition:color .2s,background .2s}.hdl:hover{color:var(--ink);background:var(--s3)}.hdl+.hdl{margin-left:-24px}
+@media(max-width:900px){nav.pn,.hdl{display:none}.mt{display:inline-flex}}
+</style>
+<style>
+/* ---------- motion & polish layer ---------- */
+#prog{position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:linear-gradient(90deg,#7aa7ff,#ededed);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+header{transition:background .3s,box-shadow .3s}header.scr{background:rgba(6,6,6,.92);box-shadow:0 10px 30px -12px rgba(0,0,0,.8)}
+h2 .w{display:inline-block;white-space:pre}
+.js h2 .w{opacity:0;transform:translateY(.45em);filter:blur(6px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1),filter .7s;transition-delay:calc(var(--i)*55ms)}
+.js h2.wv .w{opacity:1;transform:none;filter:none}
+.hero h1 .w{display:inline-block;white-space:pre;animation:wup .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*80ms)}
+.hero .lede{animation:fup .8s .35s cubic-bezier(.2,.7,.2,1) both}.hero .ctas{animation:fup .8s .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes wup{from{opacity:0;transform:translateY(.5em);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes fup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.btn.pri{position:relative;overflow:hidden;isolation:isolate}
+.btn.pri::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease;z-index:-1}
+.btn.pri:hover::after{transform:translateX(120%)}
+.btn svg{transition:transform .25s}.btn:hover svg{transform:translateX(3px)}
+.glow{background-image:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(122,167,255,.09),transparent 45%)!important;background-repeat:no-repeat}
+.mq{position:relative;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mqt{display:flex;width:max-content;gap:44px;animation:mq 38s linear infinite}
+.mq:hover .mqt{animation-play-state:paused}
+.mqt span{display:inline-flex;align-items:center;gap:12px;font-size:15px;color:var(--mut);white-space:nowrap}
+.mqt span::before{content:"";width:6px;height:6px;border-radius:50%;background:#7aa7ff;box-shadow:0 0 10px #7aa7ff}
+@keyframes mq{to{transform:translateX(-50%)}}
+.ucl li{transition:background .3s,padding .3s}.ucl h3{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ucl li:hover h3{transform:translateX(8px)}.ucl li:hover .n{color:#7aa7ff}
+.fq details[open] .a{animation:fqin .4s cubic-bezier(.2,.7,.2,1)}
+@keyframes fqin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.prov button,.zn,.edc{transition:transform .3s cubic-bezier(.2,.7,.2,1),background .2s}
+@media(hover:hover){.prov button:hover{transform:translateY(-3px)}}
+.hi{transition:border-color .25s,transform .25s}@media(hover:hover){.hi:hover{border-color:var(--line2);transform:translateY(-2px)}}
+.core{animation:corepulse 4s ease-in-out infinite}
+@keyframes corepulse{50%{box-shadow:0 0 0 6px rgba(122,167,255,.06),0 0 40px -6px rgba(122,167,255,.35)}}
+section{position:relative}
+section::after{content:"";position:absolute;top:-1px;left:0;height:1px;width:0;background:linear-gradient(90deg,transparent,rgba(122,167,255,.7),transparent);transition:width 1.4s ease}
+section.lit::after{width:100%}
+.hero::after,.pv section::after{display:none}
+@media (prefers-reduced-motion:reduce){.js h2 .w{opacity:1;transform:none;filter:none}.mqt{animation:none}}
+</style>
+<style>.fbm .fbc{transform-box:fill-box;transform-origin:center;animation:fbp 3.2s ease-in-out infinite}@keyframes fbp{50%{transform:scale(1.18);filter:drop-shadow(0 0 2px #9cc0ff)}}.brand:hover .fbm{transform:rotate(-6deg)}.fbm{transition:transform .35s cubic-bezier(.2,.7,.2,1)}@media (prefers-reduced-motion:reduce){.fbm .fbc{animation:none}}</style>
+<div id="prog" aria-hidden="true"></div>
+<style>
+/* ---------- ambient background ---------- */
+html{background:var(--bg);overflow-x:clip}body{background:transparent;overflow-x:clip}
+#amb{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+#amb .b{position:absolute;border-radius:50%;opacity:.55;will-change:transform}
+#amb .b1{width:70vmax;height:70vmax;left:-25vmax;top:-30vmax;background:radial-gradient(circle,rgba(122,167,255,.22),transparent 62%);animation:dr1 28s ease-in-out infinite alternate}
+#amb .b2{width:60vmax;height:60vmax;right:-22vmax;top:20vh;background:radial-gradient(circle,rgba(167,122,255,.16),transparent 62%);animation:dr2 34s ease-in-out infinite alternate}
+#amb .b3{width:65vmax;height:65vmax;left:10vw;bottom:-35vmax;background:radial-gradient(circle,rgba(94,224,170,.10),transparent 62%);animation:dr3 40s ease-in-out infinite alternate}
+@keyframes dr1{to{transform:translate(18vw,22vh) scale(1.15)}}
+@keyframes dr2{to{transform:translate(-22vw,-12vh) scale(.9)}}
+@keyframes dr3{to{transform:translate(14vw,-18vh) scale(1.1)}}
+#amb .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 30%,#000 20%,transparent 80%);mask-image:radial-gradient(ellipse 80% 60% at 50% 30%,#000 20%,transparent 80%)}
+#amb .grain{position:absolute;inset:-50%;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22160%22%20height%3D%22160%22%3E%3Cfilter%20id%3D%22n%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.85%22%20numOctaves%3D%222%22%20stitchTiles%3D%22stitch%22/%3E%3CfeColorMatrix%20values%3D%220%200%200%200%201%20%200%200%200%200%201%20%200%200%200%200%201%20%200%200%200%20.55%200%22/%3E%3C/filter%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20filter%3D%22url%28%23n%29%22/%3E%3C/svg%3E");opacity:.05;animation:grain 1.2s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+#spot{position:fixed;left:0;top:0;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(122,167,255,.07),transparent 60%);opacity:0;transition:opacity .4s;will-change:transform}
+body.spot-on #spot{opacity:1}
+body>section:not(.hero):not(.legal){isolation:isolate}
+body>section:not(.hero):not(.legal)::before{content:"";position:absolute;z-index:-1;pointer-events:none;width:min(720px,90vw);height:520px;top:40px;border-radius:50%;filter:none;background:radial-gradient(closest-side,rgba(122,167,255,.09),transparent);opacity:.9}
+body>section:not(.hero):not(.legal):nth-of-type(odd)::before{right:-12%}
+body>section:not(.hero):not(.legal):nth-of-type(even)::before{left:-12%;background:radial-gradient(closest-side,rgba(167,122,255,.075),transparent)}
+body>section#roadmap::before,body>section#platform::before,body>section#environments::before,body>section#orchestration::before,body>section#evaluation::before{background:radial-gradient(closest-side,rgba(242,193,78,.06),transparent)}
+.fc{position:relative;overflow:hidden}
+.fc::before{left:50%!important;right:auto!important;transform:translateX(-50%);width:min(900px,100vw)!important;height:600px!important;top:-40px!important;background:radial-gradient(closest-side,rgba(122,167,255,.18),transparent)!important;animation:fcp 6s ease-in-out infinite}
+@keyframes fcp{50%{opacity:.55}}
+.panel{background:rgba(11,11,11,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+@media(max-width:700px){#amb .b{opacity:.45}#amb .grain{display:none}.panel{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--s1)}}
+@media (prefers-reduced-motion:reduce){#amb .b,#amb .grain,.fc::before{animation:none!important}}
+</style>
+<div id="amb" aria-hidden="true"><div class="b b1"></div><div class="b b2"></div><div class="b b3"></div><div class="grid"></div><div class="grain"></div></div>
+<div id="spot" aria-hidden="true"></div>
+
+<header id="top">
+  <div class="wrap hd">
+    <a class="brand" href="#top" aria-label="Fablet home">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="fbA1" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#a77aff"/></linearGradient><radialGradient id="fbB1" cx="12" cy="7.5" r="3" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#9cc0ff"/><stop offset="1" stop-color="#7a8cff"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="#0d0d10" stroke="url(#fbA1)" stroke-width="1.5"/><path d="M7.5 16.5L12 7.5L16.5 14.5" stroke="#ededed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><circle cx="7.5" cy="16.5" r="1.9" fill="#ededed"/><circle cx="16.5" cy="14.5" r="1.9" fill="#ededed"/><circle class="fbc" cx="12" cy="7.5" r="2.6" fill="url(#fbB1)"/></svg>
+      Fablet
+    </a>
+    <nav class="pn" aria-label="Primary">
+      <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a>
+    </nav>
+    <span class="sp"></span>
+    <a class="hdl" href="#docs" data-view>Docs</a>
+    <button class="mt" id="mt" aria-label="Open menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div class="mm" id="mm">
+    <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a><a href="#docs" data-view>Docs</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<style>
+.hero{border:0;padding:120px 0 120px;position:relative;overflow:hidden}
+.hero>.wrap{position:relative;z-index:1}
+#dots{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.hero .ctas .btn{height:52px;padding:0 24px;font-size:15.5px;border-radius:10px}
+.hero .ctas .btn:not(.pri){background:rgba(6,6,6,.6)}
+@media(max-width:600px){.hero{padding:72px 0 72px}.hero .lede{font-size:18px}.hero .ctas{flex-direction:column;margin-top:32px}.hero .ctas .btn{width:100%;justify-content:center;height:56px;font-size:17px}}
+.hero .split{align-items:start}
+.hero h1{font:700 clamp(48px,7.2vw,88px)/.98 var(--sans);letter-spacing:-.045em}
+.hero .lede{font-size:19px;max-width:44ch;margin-top:28px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.note{font-size:12px;color:var(--dim);margin-top:12px}
+.hub{position:relative;padding:28px 24px;background:radial-gradient(circle at 50% 50%,#121212,var(--s1) 60%)}
+.hlines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hlines path{fill:none;stroke:var(--line2);stroke-width:1}
+.hlines .f{stroke:var(--ink);stroke-dasharray:2 18;animation:hf 3s linear infinite;opacity:.55}
+@keyframes hf{to{stroke-dashoffset:-40}}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:36px;min-height:380px}
+.hcol{display:flex;flex-direction:column;gap:10px}
+.hh{font-size:12px;color:var(--dim);margin-bottom:2px}
+.hi{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:13.5px;white-space:nowrap}
+.hi img,.hi svg{width:18px;height:18px;flex:none}
+.hi svg{stroke:var(--ink);fill:none;stroke-width:1.6}
+.core{display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 18px;white-space:nowrap;border:1px solid var(--line2);border-radius:14px;background:var(--s2);text-align:center}
+.core svg{width:34px;height:34px}.core b{font-weight:600;font-size:16px}.core small{font-size:11.5px;color:var(--dim)}
+@media(max-width:1000px) and (min-width:601px){.hi{font-size:12.5px;padding:8px 10px}.hg{gap:24px}}@media(max-width:600px){.hi{font-size:13px}.hg{grid-template-columns:minmax(0,1fr);gap:40px;min-height:0}.hcol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.hh{grid-column:1/-1}.core{justify-self:center;width:200px}}
+.st{display:inline-flex;align-items:center;gap:6px;font:11px var(--mono);color:var(--run);border:1px solid rgba(242,193,78,.25);padding:5px 8px;border-radius:999px;white-space:nowrap}
+.st .dot{background:var(--run);animation:pulse 1.4s infinite}
+.meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;margin:16px 0}
+.meta div{padding:10px 12px;border-right:1px solid var(--line)}.meta div:last-child{border:0}
+.meta small{display:block;font:10px var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+.meta b{font:500 13px var(--mono);display:block;margin-top:4px}
+.steps{list-style:none;margin:14px 0 0;padding:0}
+.steps li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.steps .t{color:var(--mut)}.steps .s{font:11px var(--mono);color:var(--dim)}
+.steps li.done .t{color:var(--ink)}.steps li.done .s{color:var(--ok)}
+.steps li.run .t{color:var(--ink)}.steps li.run .s{color:var(--run)}
+.ic{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--dim)}
+.done .ic{border-color:var(--ok);background:var(--ok);box-shadow:inset 0 0 0 3px var(--s1)}
+.run .ic{border-color:var(--run);border-top-color:transparent;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.log{margin-top:16px;background:#080808;border:1px solid var(--line);border-radius:6px;padding:10px 12px;font:11.5px/1.7 var(--mono);color:var(--mut);height:88px;overflow:hidden}
+.log em{font-style:normal;color:var(--dim)}.log b{font-weight:400;color:var(--blue)}
+@media(max-width:600px){.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.meta div:nth-child(2){border-right:0}.meta div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<section class="hero">
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <div class="wrap split">
+    <div>
+      <h1>Agents that do the&nbsp;work.</h1>
+      <p class="lede">Fablet connects leading AI models to your own APIs and documents. Send it a task through the API, follow it live, and get back an answer in the exact shape you asked for.</p>
+      <div class="ctas">
+        <a class="btn pri" href="#how">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn" href="#features">Explore the tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      
+    </div>
+    <div class="panel hub rv" aria-label="Fablet connects AI models to your APIs and documents">
+      <svg class="hlines" id="hl" aria-hidden="true"></svg>
+      <div class="hg">
+        <div class="hcol" id="hm"><span class="hh">Models</span></div>
+        <div class="core" id="hcore"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="fbA2" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#a77aff"/></linearGradient><radialGradient id="fbB2" cx="12" cy="7.5" r="3" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#9cc0ff"/><stop offset="1" stop-color="#7a8cff"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="#0d0d10" stroke="url(#fbA2)" stroke-width="1.5"/><path d="M7.5 16.5L12 7.5L16.5 14.5" stroke="#ededed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><circle cx="7.5" cy="16.5" r="1.9" fill="#ededed"/><circle cx="16.5" cy="14.5" r="1.9" fill="#ededed"/><circle class="fbc" cx="12" cy="7.5" r="2.6" fill="url(#fbB2)"/></svg><b>Fablet</b><small>models · tools · API</small></div>
+        <div class="hcol" id="ht"><span class="hh">Your tools</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="mqt"><span>OpenAI · Anthropic · Gemini via OpenRouter</span><span>Your own APIs as tools</span><span>Answers from your docs, with sources</span><span>Live progress events</span><span>Schema-checked output</span><span>One HTTP API</span><span>OpenAI · Anthropic · Gemini via OpenRouter</span><span>Your own APIs as tools</span><span>Answers from your docs, with sources</span><span>Live progress events</span><span>Schema-checked output</span><span>One HTTP API</span></div></div>
+
+<!-- MULTI-MODEL -->
+<style>
+.prov{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.prov li{border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex}
+.prov button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;padding:28px 24px;display:flex;flex-direction:column;gap:14px;transition:background .2s;position:relative}
+.prov button:hover{background:var(--s1)}.prov button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.prov button[aria-expanded=true]{background:var(--s2)}
+.prov button[aria-expanded=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--ink)}
+.prov .more{font-size:12px;color:var(--dim);margin-top:auto}.prov button:hover .more,.prov button[aria-expanded=true] .more{color:var(--ink)}
+.pdet{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease;border:1px solid var(--line);border-top:0}
+.pdet.open{grid-template-rows:1fr}.pdet>div{overflow:hidden}
+.pdet .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;padding:28px 24px}
+.pdet h3{font-size:30px;line-height:1.1}.pdet p{color:var(--mut);font-size:15px;margin-top:10px;max-width:60ch}
+.pdet ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.pdet li{font-size:14px;color:var(--mut);display:flex;gap:10px}.pdet li b{color:var(--ink);font-weight:500;min-width:92px}
+.pdet .x{all:unset;cursor:pointer;font-size:12px;color:var(--dim);margin-top:16px;display:inline-block;min-height:24px}.pdet .x:hover{color:var(--ink)}
+@media(max-width:700px){.pdet .in{grid-template-columns:minmax(0,1fr);gap:20px}.pdet li{flex-direction:column;gap:2px}}
+.prov .pl{display:flex;flex-direction:column;align-items:flex-start;gap:16px;font-weight:500;font-size:16px}
+.prov .pi{flex:none;white-space:nowrap;width:40px;height:40px;border-radius:6px;border:1px solid var(--line2);display:grid;place-items:center;font:12px var(--mono);color:var(--mut)}
+.prov small{font:11px var(--mono);color:var(--dim)}
+.prov .pi img{width:24px;height:24px;display:block;object-fit:contain}.prov .pi.lg{background:var(--s2)}
+.sel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.sel div{border:1px solid var(--line);border-radius:8px;padding:16px}.sel b{display:block;font-weight:500;font-size:14px}.sel p{color:var(--mut);font-size:13px;margin-top:4px}
+@media(max-width:900px){.prov{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.sel{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="models">
+  <div class="wrap">
+    <div class="split" style="align-items:end;margin-bottom:48px">
+      <h2 class="rv">Pick the right model for each job.</h2>
+      <p class="lede rv" style="margin:0">Every model is reached through OpenRouter, so you can use a fast model for simple tasks and a stronger one where it counts, and switch any time without changing your code.</p>
+    </div>
+    <div class="rv"><ul class="prov" id="prov"></ul>
+    <div class="pdet" id="pdet" aria-live="polite"><div><div class="in" id="pin"></div></div></div></div>
+    <p class="note" style="margin-top:16px">Tap a provider to see what it’s good at. Logos belong to their owners; no partnership implied.</p>
+      </div>
+</section>
+
+<!-- REAL TOOLS -->
+<style>
+.sbd{width:100%;height:auto;display:block;overflow:visible}
+.sbd .lb{font:11px var(--mono);fill:var(--dim);letter-spacing:.04em}
+.sbd .ln{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1}
+.sbd .fx{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-dasharray:5 95;animation:sbf linear infinite;filter:drop-shadow(0 0 3px rgba(255,255,255,.8))}
+@keyframes sbf{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.sbd .bx{fill:#080808;stroke:rgba(255,255,255,.22);stroke-dasharray:3 4}
+.sbd .ic{fill:none;stroke:#cfcfcf;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.sbd .nd{fill:#0e0e0e;stroke:rgba(255,255,255,.2)}
+@media(max-width:900px){.sbd{max-width:560px;margin:0 auto}}
+@media(max-width:600px){.sbd .lb{font-size:15px}}
+.sbt p{color:var(--mut);font-size:16.5px;line-height:1.65;margin-top:20px;max-width:50ch}
+.sbt p b{color:var(--ink);font-weight:500}
+.sbt code{font-size:14px;color:var(--ink)}
+.sbt .end{color:var(--dim)}
+.tdl{margin:28px 0 0;display:flex;flex-direction:column;gap:18px}
+.tdl dt{font-size:17px;font-weight:500;color:var(--ink)}
+.tdl dd{margin:4px 0 0;color:var(--mut);font-size:15px;line-height:1.55;max-width:48ch}
+.tld2 .tl{font:11.5px var(--mono);fill:var(--mut)}
+.tld2 .ok{fill:none;stroke:var(--ok);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tld2 .big{stroke:rgba(255,255,255,.55)}
+@media(max-width:600px){.tld2 .tl{font-size:15px}}
+</style>
+<section id="features">
+  <div class="wrap split">
+    <div class="rv">
+      <h2>Works with your APIs and your docs.</h2>
+      <p class="lede">Not a chat window. Fablet lets models use your own services and knowledge, and hands your code a result it can trust.</p>
+      <dl class="tdl"><div><dt>Your APIs as tools</dt><dd>Wrap any internal service as a tool with a name and an input shape. The model calls it when it needs data or needs to act, and credentials stay on your server.</dd></div><div><dt>Answers from your docs</dt><dd>Point Fablet at your documents and files. It searches them while it works, and every answer shows which source it came from.</dd></div><div><dt>Live progress</dt><dd>Every task streams events as it runs, so your app can show progress, log it, or react the moment something happens.</dd></div><div><dt>Output in your format</dt><dd>Give a schema and Fablet checks the result against it, so your code gets exactly the fields it expects.</dd></div></dl>
+    </div>
+    <div class="rv">
+      <svg class="sbd tld2" viewBox="0 0 560 360" role="img" aria-label="Models reach your APIs and documents and return checked output">
+        <text x="16" y="180.0" class="lb" text-anchor="middle" transform="rotate(-90 16 180.0)">models</text>
+        <text x="250" y="30" class="lb" text-anchor="middle">fablet</text><text x="492" y="136" class="lb" text-anchor="middle">result</text>
+        <path d="M65 70L233 75" class="ln"/><path d="M65 70L233 145" class="ln"/><path d="M65 140L233 75" class="ln"/><path d="M65 140L233 215" class="ln"/><path d="M65 210L233 145" class="ln"/><path d="M65 210L233 285" class="ln"/><path d="M65 280L233 215" class="ln"/><path d="M65 280L233 285" class="ln"/><path d="M267 75L458 165.0" class="ln"/><path d="M267 145L458 175.0" class="ln"/><path d="M267 215L458 185.0" class="ln"/><path d="M267 285L458 195.0" class="ln"/><path d="M65 70L233 75" class="fx" pathLength="100" style="animation-duration:2.40s;animation-delay:-0.00s"/><path d="M65 70L233 145" class="fx" pathLength="100" style="animation-duration:2.77s;animation-delay:-0.61s"/><path d="M65 140L233 75" class="fx" pathLength="100" style="animation-duration:3.14s;animation-delay:-1.22s"/><path d="M65 140L233 215" class="fx" pathLength="100" style="animation-duration:3.51s;animation-delay:-1.83s"/><path d="M65 210L233 145" class="fx" pathLength="100" style="animation-duration:2.48s;animation-delay:-2.44s"/><path d="M65 210L233 285" class="fx" pathLength="100" style="animation-duration:2.85s;animation-delay:-0.55s"/><path d="M65 280L233 215" class="fx" pathLength="100" style="animation-duration:3.22s;animation-delay:-1.16s"/><path d="M65 280L233 285" class="fx" pathLength="100" style="animation-duration:3.59s;animation-delay:-1.77s"/><path d="M267 75L458 165.0" class="fx" pathLength="100" style="animation-duration:2.56s;animation-delay:-2.38s"/><path d="M267 145L458 175.0" class="fx" pathLength="100" style="animation-duration:2.93s;animation-delay:-0.49s"/><path d="M267 215L458 185.0" class="fx" pathLength="100" style="animation-duration:3.30s;animation-delay:-1.10s"/><path d="M267 285L458 195.0" class="fx" pathLength="100" style="animation-duration:3.67s;animation-delay:-1.71s"/><circle cx="48" cy="70" r="17" class="nd"/><image data-logo="openai" href="" x="39" y="61" width="18" height="18"/><circle cx="48" cy="140" r="17" class="nd"/><image data-logo="anthropic" href="" x="39" y="131" width="18" height="18"/><circle cx="48" cy="210" r="17" class="nd"/><image data-logo="gemini" href="" x="39" y="201" width="18" height="18"/><circle cx="48" cy="280" r="17" class="nd"/><image data-logo="openrouter" href="" x="39" y="271" width="18" height="18"/><circle cx="250" cy="75" r="17" class="nd"/><g class="ic" transform="translate(242 67) scale(.67)"><path d="M4 12h4m8 0h4M8 12a4 4 0 108 0 4 4 0 10-8 0"/></g><text x="276" y="79" class="tl">your apis</text><circle cx="250" cy="145" r="17" class="nd"/><g class="ic" transform="translate(242 137) scale(.67)"><path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/></g><text x="276" y="149" class="tl">your docs</text><circle cx="250" cy="215" r="17" class="nd"/><g class="ic" transform="translate(242 207) scale(.67)"><path d="M3 12h4l3-7 4 14 3-7h4"/></g><text x="276" y="219" class="tl">live events</text><circle cx="250" cy="285" r="17" class="nd"/><g class="ic" transform="translate(242 277) scale(.67)"><path d="M8 4H6a2 2 0 00-2 2v4l-2 2 2 2v4a2 2 0 002 2h2M16 4h2a2 2 0 012 2v4l2 2-2 2v4a2 2 0 01-2 2h-2"/></g><text x="276" y="289" class="tl">checked output</text><circle cx="492" cy="180" r="30" class="nd big"/><path d="M483 180l6 6 12-13" class="ok"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<style>
+.hwl{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative}
+.hwk{border:1px solid var(--line);border-radius:18px;background:var(--s1);padding:14px 14px 26px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s}
+@media(hover:hover){.hwk:hover{transform:translateY(-4px);border-color:var(--line2)}}
+.hwk:nth-child(2){transition-delay:.08s}.hwk:nth-child(3){transition-delay:.16s}
+.hwi{border-radius:12px;background:#080808;border:1px solid var(--line);overflow:hidden;aspect-ratio:16/11;display:grid;place-items:center}
+.ill{width:100%;height:100%;display:block}
+.hwk .n{display:block;font:12px var(--mono);color:#7aa7ff;margin:22px 12px 0}
+.hwk h3{font-size:clamp(26px,2.4vw,32px);line-height:1.08;margin:8px 12px 10px}
+.hwk p{color:var(--mut);font-size:15px;line-height:1.6;margin:0 12px}
+.ill .fl1{animation:ifl 6s ease-in-out infinite}.ill .fl2{animation:ifl 5s ease-in-out infinite reverse}
+@keyframes ifl{50%{transform:translateY(-5px)}}
+.ill .tw circle{animation:pulse 2.4s ease-in-out infinite}.ill .tw circle:nth-child(2){animation-delay:.8s}.ill .tw circle:nth-child(3){animation-delay:1.6s}
+.ill .orb{transform-origin:160px 110px;animation:orb 18s linear infinite}.ill .orb>g{transform-box:fill-box;transform-origin:center;animation:orb 18s linear infinite reverse}
+@keyframes orb{to{transform:rotate(360deg)}}
+.ill .pulse2{animation:corepulse2 3s ease-in-out infinite}@keyframes corepulse2{50%{opacity:.75}}
+.ill .ck{stroke-dasharray:40;stroke-dashoffset:40}.hwk.in .ill .ck{animation:ckd .8s .5s ease forwards}@keyframes ckd{to{stroke-dashoffset:0}}
+@media(max-width:900px){.hwl{grid-template-columns:minmax(0,1fr);gap:16px}.hwk{display:grid;grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.ill .ck{stroke-dashoffset:0}}
+</style>
+<section id="how">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <h2 class="rv">From a sentence to a finished job.</h2>
+      <p class="lede rv" style="margin:0">Three steps, all through one API.</p>
+    </div>
+    <ol class="hwl"><li class="hwk rv"><div class="hwi"><svg viewBox="0 0 320 220" class="ill" aria-hidden="true">
+  <defs><radialGradient id="g1" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#7aa7ff" stop-opacity=".28"/><stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="160" cy="105" r="110" fill="url(#g1)"/>
+  <g class="fl1">
+    <rect x="88" y="38" width="144" height="150" rx="12" fill="#0e0e0e" stroke="rgba(255,255,255,.28)"/>
+    <rect x="88" y="38" width="144" height="28" rx="12" fill="#151515"/><rect x="88" y="54" width="144" height="12" fill="#151515"/>
+    <circle cx="104" cy="52" r="3.5" fill="#3a3a3a"/><circle cx="116" cy="52" r="3.5" fill="#3a3a3a"/><circle cx="128" cy="52" r="3.5" fill="#3a3a3a"/>
+    <rect x="104" y="82" width="104" height="7" rx="3.5" fill="#ededed"/>
+    <rect x="104" y="98" width="88" height="7" rx="3.5" fill="#5e5e5e"/>
+    <rect x="104" y="114" width="96" height="7" rx="3.5" fill="#5e5e5e"/>
+    <rect x="104" y="140" width="40" height="18" rx="9" fill="none" stroke="#9a9a9a"/><rect x="150" y="140" width="40" height="18" rx="9" fill="none" stroke="#9a9a9a"/>
+    <rect x="104" y="164" width="70" height="18" rx="9" fill="none" stroke="#f2c14e"/><circle cx="114" cy="173" r="3" fill="#f2c14e"/>
+  </g>
+  <g class="fl2"><path d="M238 96l26-26 10 10-26 26-14 4z" fill="#0e0e0e" stroke="#7aa7ff" stroke-width="1.6" stroke-linejoin="round"/><path d="M258 76l10 10" stroke="#7aa7ff" stroke-width="1.6"/></g>
+  <g class="tw"><circle cx="62" cy="64" r="2" fill="#7aa7ff"/><circle cx="258" cy="160" r="2.5" fill="#ededed"/><circle cx="70" cy="170" r="1.8" fill="#7aa7ff"/></g>
+</svg></div><span class="n">01</span><h3>Connect your stuff</h3><p>Add your OpenRouter key, register the APIs Fablet may call, and point it at the documents it should search. You decide exactly what it can reach.</p></li><li class="hwk rv"><div class="hwi"><svg viewBox="0 0 320 220" class="ill" aria-hidden="true">
+  <defs><radialGradient id="g2" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#7aa7ff" stop-opacity=".3"/><stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="160" cy="110" r="110" fill="url(#g2)"/>
+  <rect x="70" y="30" width="180" height="160" rx="18" fill="none" stroke="rgba(255,255,255,.3)" stroke-dasharray="5 6"/>
+  <g class="orb"><circle cx="160" cy="110" r="58" fill="none" stroke="rgba(255,255,255,.12)"/>
+    <g><circle cx="160" cy="52" r="13" fill="#0e0e0e" stroke="#9a9a9a"/><path d="M155 49l-4 3 4 3M165 49l4 3-4 3" stroke="#ededed" stroke-width="1.5" fill="none" stroke-linecap="round"/></g>
+    <g><circle cx="218" cy="110" r="13" fill="#0e0e0e" stroke="#9a9a9a"/><circle cx="217" cy="109" r="4.5" fill="none" stroke="#ededed" stroke-width="1.5"/><path d="M220.5 112.5l3.5 3.5" stroke="#ededed" stroke-width="1.5" stroke-linecap="round"/></g>
+    <g><circle cx="160" cy="168" r="13" fill="#0e0e0e" stroke="#9a9a9a"/><path d="M155 166h10M155 170h7" stroke="#ededed" stroke-width="1.5" stroke-linecap="round"/><rect x="153" y="161" width="14" height="14" rx="2" fill="none" stroke="#ededed" stroke-width="1.2"/></g>
+    <g><circle cx="102" cy="110" r="13" fill="#0e0e0e" stroke="#9a9a9a"/><path d="M97 110l3.5 3.5 6.5-7" stroke="#5ee08a" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </g>
+  <g class="pulse2"><circle cx="160" cy="110" r="26" fill="#121212" stroke="#7aa7ff" stroke-width="1.6"/><path d="M153 116L160 102L167 113" stroke="#ededed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".55" fill="none"/><circle cx="153" cy="116" r="2.6" fill="#ededed"/><circle cx="167" cy="113" r="2.6" fill="#ededed"/><circle cx="160" cy="102" r="3.6" fill="#9cc0ff"/></g>
+  <text x="80" y="47" font-family="JetBrains Mono,monospace" font-size="9" fill="#858585">fablet</text>
+</svg></div><span class="n">02</span><h3>Send a task</h3><p>Describe the task in plain words through the API and pick a model. Fablet calls your APIs and searches your docs as needed, streaming events as it goes.</p></li><li class="hwk rv"><div class="hwi"><svg viewBox="0 0 320 220" class="ill" aria-hidden="true">
+  <defs><radialGradient id="g3" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#5ee08a" stop-opacity=".2"/><stop offset="1" stop-color="#5ee08a" stop-opacity="0"/></radialGradient></defs>
+  <circle cx="160" cy="105" r="110" fill="url(#g3)"/>
+  <g class="fl1">
+    <rect x="96" y="40" width="128" height="152" rx="12" fill="#0e0e0e" stroke="rgba(255,255,255,.28)"/>
+    <rect x="136" y="32" width="48" height="16" rx="6" fill="#1a1a1a" stroke="rgba(255,255,255,.28)"/>
+    <circle cx="160" cy="92" r="24" fill="none" stroke="#5ee08a" stroke-width="2"/>
+    <path class="ck" d="M149 92l7.5 7.5 15-16" fill="none" stroke="#5ee08a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="116" y="132" width="88" height="6" rx="3" fill="#ededed"/>
+    <rect x="116" y="146" width="70" height="6" rx="3" fill="#5e5e5e"/>
+    <rect x="116" y="164" width="44" height="16" rx="5" fill="#ededed"/><rect x="166" y="164" width="38" height="16" rx="5" fill="none" stroke="#5e5e5e"/>
+  </g>
+  <g class="fl2"><circle cx="246" cy="74" r="20" fill="#0e0e0e" stroke="#7aa7ff" stroke-width="2"/><path d="M260 88l16 16" stroke="#7aa7ff" stroke-width="3" stroke-linecap="round"/><path d="M238 74h16M246 66v16" stroke="rgba(122,167,255,.5)" stroke-width="1.4"/></g>
+  <g class="tw"><circle cx="64" cy="80" r="2" fill="#5ee08a"/><circle cx="70" cy="160" r="2.4" fill="#ededed"/><circle cx="262" cy="170" r="2" fill="#5ee08a"/></g>
+</svg></div><span class="n">03</span><h3>Get a result you can use</h3><p>The answer comes back in the shape you asked for, checked against your schema, with the sources it used. Your code takes it from there.</p></li></ol>
+  </div>
+</section>
+
+<!-- USE CASES -->
+<style>
+.ucl{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--line2)}
+.ucl li{display:grid;grid-template-columns:60px minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
+.ucl .n{font:12px var(--mono);color:var(--dim)}
+.ucl h3{font-size:clamp(28px,3vw,38px);line-height:1.05}
+.ucl p{color:var(--mut);font-size:15.5px;line-height:1.6;max-width:52ch}
+.ucl p b{color:var(--ink);font-weight:500}
+@media(max-width:800px){.ucl li{grid-template-columns:36px minmax(0,1fr);gap:6px 8px;padding:22px 0}.ucl p{grid-column:2}.ucl h3{font-size:28px}}
+</style>
+<section id="use-cases">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <h2 class="rv">Built for the work that matters.</h2>
+      <p class="lede rv" style="margin:0">Anywhere an answer depends on your own systems or documents. Some of the places teams start:</p>
+    </div>
+    <ol class="ucl rv" id="ucl"></ol>
+  </div>
+</section>
+
+<!-- DEVELOPERS -->
+<section id="developers">
+  <div class="wrap split" style="align-items:start">
+    <h2 class="rv">Built to be driven from your code.</h2>
+    <div class="sbt rv">
+      <p style="margin-top:0"><b>API-first.</b> Send tasks, pick models and read results over plain HTTP.</p>
+      <p><b>Your own tools.</b> Wrap any internal API as a tool with a name, an input shape and the permissions it needs.</p>
+      <p><b>Live events.</b> Every step streams out as it happens, so you can show progress, log it or react to it.</p>
+      <p><b>Checked output.</b> Give a schema and results that don’t match it are caught before they reach you.</p>
+            <div class="ctas" style="margin-top:28px"><a class="btn pri" href="#docs" data-view>Read the docs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<style>
+.rml{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rml li{display:flex;gap:14px;padding:20px;border:1px dashed var(--line2);border-radius:14px;background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.012) 12px 13px)}
+.rml b{font-weight:500;font-size:16px}.rml p{color:var(--mut);font-size:14px;line-height:1.55;margin-top:4px}
+.rmd{width:10px;height:10px;border-radius:50%;border:1.5px solid #7aa7ff;margin-top:6px;flex:none;position:relative}
+.rmd::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(122,167,255,.4);animation:rmp 2.6s ease-out infinite}
+@keyframes rmp{from{transform:scale(.4);opacity:1}to{transform:scale(1.4);opacity:0}}
+.rmn{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--run);border:1px solid rgba(242,193,78,.3);border-radius:999px;padding:6px 12px;margin-bottom:18px}
+@media(max-width:900px){.rml{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.rml{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="roadmap">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div class="rv"><span class="rmn">Not available yet</span><h2>What we’re building next.</h2></div>
+      <p class="lede rv" style="margin:0">Everything above works today. These are the next things on our list, and the previews below show how some of them will work. None of them are live yet.</p>
+    </div>
+    <ol class="rml rv"><li><span class="rmd"></span><div><b>Custom agents</b><p>Create agents with their own instructions, model and tools.</p></div></li><li><span class="rmd"></span><div><b>Run timeline</b><p>A step-by-step record of every task: prompts, tool calls and results.</p></div></li><li><span class="rmd"></span><div><b>Sandboxes</b><p>Each task in its own isolated space, wiped when it ends.</p></div></li><li><span class="rmd"></span><div><b>Approval steps</b><p>Sensitive actions pause until you say yes.</p></div></li><li><span class="rmd"></span><div><b>Code execution</b><p>Run scripts and tests as part of a task.</p></div></li><li><span class="rmd"></span><div><b>Multi-agent workflows</b><p>Several specialised agents working on one goal.</p></div></li><li><span class="rmd"></span><div><b>Memory</b><p>Context that carries over between tasks.</p></div></li><li><span class="rmd"></span><div><b>Evaluation</b><p>Score runs and compare models side by side.</p></div></li><li><span class="rmd"></span><div><b>Limits</b><p>Time and cost caps per task.</p></div></li></ol>
+  </div>
+</section>
+
+<style>
+.pvw{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--run);border:1px solid rgba(242,193,78,.3);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+.pvw::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--run)}
+</style>
+<!-- PREVIEWS -->
+<!-- OBSERVABILITY -->
+<style>
+.tl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.tlh{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font:12px var(--mono);color:var(--mut)}
+.tlh .demo{margin-left:auto}
+.io{background:#080808;border:1px solid var(--line);border-radius:6px;padding:10px 12px;font:11.5px/1.65 var(--mono);color:var(--mut);white-space:pre-wrap;overflow-wrap:anywhere;margin-top:8px}
+.io .k{color:var(--blue)}.io .s{color:var(--ok)}
+@media(max-width:700px){.tl{grid-template-columns:minmax(0,1fr)}}
+.rt{list-style:none;margin:0;padding:12px 16px 16px;position:relative}
+.rt li{position:relative;padding-left:44px}
+.rt li::before{content:"";position:absolute;left:15px;top:34px;bottom:-6px;width:1px;background:var(--line2)}
+.rt li:last-child::before{display:none}
+.rt button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:10px 12px;margin-left:-12px;border-radius:8px;transition:background .15s}
+.rt button:hover{background:var(--s2)}.rt button:focus-visible{outline:2px solid var(--blue)}
+.rt .ico{position:absolute;left:0;top:8px;width:31px;height:31px;border-radius:50%;border:1px solid var(--line2);background:var(--s1);display:grid;place-items:center;transition:border-color .2s,background .2s}
+.rt .ico svg{width:15px;height:15px;stroke:var(--mut);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.rt .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.rt .t{font-size:14.5px;color:var(--mut);transition:color .2s}.rt .ty{font:10.5px var(--mono);color:var(--dim);border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.rt .sub{font-size:13px;color:var(--dim);margin-top:2px}
+.rt li.cur .ico{border-color:var(--ink);background:var(--ink)}.rt li.cur .ico svg{stroke:#060606}
+.rt li.cur .t{color:var(--ink)}.rt li.cur button,.rt li.cur button:hover{background:none}
+.rt li.done .ico svg{stroke:var(--ok)}.rt li.done.on .ico{background:var(--ok);border-color:var(--ok)}.rt li.done.on .ico svg{stroke:#060606}
+.rec{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}.rt li.cur .rec{grid-template-rows:1fr}.rec>div{overflow:hidden}
+.rec .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px 0 12px}
+.rec .g div{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--bg)}
+.rec b{display:block;font:500 12.5px var(--sans);color:var(--ink)}.rec span{font-size:12px;color:var(--mut);line-height:1.45;display:block;margin-top:3px}
+.tlh .cnt{margin-left:auto;color:var(--dim)}
+@media(max-width:600px){.rec .g{grid-template-columns:minmax(0,1fr)}.rt{padding:10px 12px 14px}}
+
+</style>
+<section id="platform">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="pvw">Preview · not live yet</span>
+      <h2>Know exactly what your agent did.</h2>
+      <p class="lede">Every run keeps a timeline: what the agent decided, which tools it used, what came back, and what it handed you at the end. Open any step to see what gets saved.</p>
+    </div>
+    <div class="panel rv">
+      <div class="tlh"><span class="dot" style="background:var(--ok)"></span>Run timeline<span class="cnt">6 steps</span></div>
+      <ol class="rt" id="rt"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ISOLATED ENVIRONMENTS -->
+<style>
+.sbt p{color:var(--mut);font-size:16.5px;line-height:1.65;margin-top:20px;max-width:50ch}
+.sbt p b{color:var(--ink);font-weight:500}
+.sbt code{font-size:14px;color:var(--ink)}
+.sbt .end{color:var(--dim)}
+.sbd{width:100%;height:auto;display:block;overflow:visible}
+.sbd .lb{font:11px var(--mono);fill:var(--dim);letter-spacing:.04em}
+.sbd .ln{fill:none;stroke:rgba(255,255,255,.16);stroke-width:1}
+.sbd .fx{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-dasharray:5 95;animation:sbf linear infinite;filter:drop-shadow(0 0 3px rgba(255,255,255,.8))}
+@keyframes sbf{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.sbd .bx{fill:#080808;stroke:rgba(255,255,255,.22);stroke-dasharray:3 4}
+.sbd .ic{fill:none;stroke:#cfcfcf;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.sbd .nd{fill:#0e0e0e;stroke:rgba(255,255,255,.2)}
+@media(max-width:900px){.sbd{max-width:560px;margin:0 auto}}
+@media(max-width:600px){.sbd .lb{font-size:15px}}
+</style>
+<section id="environments">
+  <div class="wrap split">
+    <div class="sbt rv">
+      <span class="pvw">Preview · not live yet</span>
+      <h2>Each agent works in its own sandbox.</h2>
+      <p><b>Its own files.</b> Reads and writes only inside <code>/workspace</code>. Your machine and other agents’ work stay untouched.</p>
+      <p><b>Its own network.</b> It can reach the sites and APIs you allow, and nothing else. No surprise calls to places you never approved.</p>
+      <p><b>Its own limits.</b> CPU, memory and time caps per agent, so one stuck run can’t eat your budget or block the rest.</p>
+      <p><b>Secrets stay secret.</b> API keys are handed to a tool at the moment it needs them. The model never sees them, and they never end up in the logs.</p>
+      <p class="end">When the run ends, the sandbox is wiped. The next one starts clean.</p>
+    </div>
+    <div class="rv">
+      <svg class="sbd" viewBox="0 0 560 340" role="img" aria-label="Models connect into a sealed sandbox of tools, which serves your agents">
+        <text x="40" y="28" class="lb" text-anchor="middle">models</text><text x="280.0" y="28" class="lb" text-anchor="middle">sandbox</text><text x="520" y="28" class="lb" text-anchor="middle">agents</text>
+        <path d="M56 70C126 70 116 170.0 176 170.0" class="ln"/><path d="M56 130C126 130 116 170.0 176 170.0" class="ln"/><path d="M56 190C126 190 116 170.0 176 170.0" class="ln"/><path d="M56 250C126 250 116 170.0 176 170.0" class="ln"/><path d="M384 170.0C444 170.0 432 85 502 85" class="ln"/><path d="M384 170.0C444 170.0 432 145 502 145" class="ln"/><path d="M384 170.0C444 170.0 432 205 502 205" class="ln"/><path d="M384 170.0C444 170.0 432 265 502 265" class="ln"/><path d="M56 70C126 70 116 170.0 176 170.0" class="fx" pathLength="100" style="animation-duration:3.2s;animation-delay:-0s"/><path d="M56 130C126 130 116 170.0 176 170.0" class="fx" pathLength="100" style="animation-duration:2.6s;animation-delay:-1.1s"/><path d="M56 190C126 190 116 170.0 176 170.0" class="fx" pathLength="100" style="animation-duration:3.6s;animation-delay:-0.4s"/><path d="M56 250C126 250 116 170.0 176 170.0" class="fx" pathLength="100" style="animation-duration:2.9s;animation-delay:-1.8s"/><path d="M384 170.0C444 170.0 432 85 502 85" class="fx" pathLength="100" style="animation-duration:2.8s;animation-delay:-0.7s"/><path d="M384 170.0C444 170.0 432 145 502 145" class="fx" pathLength="100" style="animation-duration:3.4s;animation-delay:-1.5s"/><path d="M384 170.0C444 170.0 432 205 502 205" class="fx" pathLength="100" style="animation-duration:2.5s;animation-delay:-0.2s"/><path d="M384 170.0C444 170.0 432 265 502 265" class="fx" pathLength="100" style="animation-duration:3.1s;animation-delay:-2.1s"/>
+        <circle cx="176" cy="170.0" r="3" fill="#ededed"/><circle cx="384" cy="170.0" r="3" fill="#ededed"/>
+        <rect x="190" y="80" width="180" height="180" rx="12" class="bx"/>
+        <g class="ic"><g transform="translate(209 99) scale(.92)"><path d="M7 3h7l4 4v14H7zM10 11h5M10 15h5"/></g><g transform="translate(269 99) scale(.92)"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></g><g transform="translate(329 99) scale(.92)"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M8.5 11h5"/></g><g transform="translate(209 159) scale(.92)"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g><g transform="translate(269 159) scale(.92)"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></g><g transform="translate(329 159) scale(.92)"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12l3 3 5-6"/></g><g transform="translate(209 219) scale(.92)"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></g><g transform="translate(269 219) scale(.92)"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></g><g transform="translate(329 219) scale(.92)"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></g></g>
+        <circle cx="40" cy="70" r="16" class="nd"/><image data-logo="openai" href="" x="31" y="61" width="18" height="18"/><circle cx="40" cy="130" r="16" class="nd"/><image data-logo="anthropic" href="" x="31" y="121" width="18" height="18"/><circle cx="40" cy="190" r="16" class="nd"/><image data-logo="gemini" href="" x="31" y="181" width="18" height="18"/><circle cx="40" cy="250" r="16" class="nd"/><image data-logo="openrouter" href="" x="31" y="241" width="18" height="18"/><circle cx="520" cy="85" r="14" class="nd"/><circle cx="520" cy="85" r="3" fill="#9a9a9a"/><path d="M498 81.5l5 3.5-5 3.5z" fill="#5e5e5e"/><circle cx="520" cy="145" r="14" class="nd"/><circle cx="520" cy="145" r="3" fill="#9a9a9a"/><path d="M498 141.5l5 3.5-5 3.5z" fill="#5e5e5e"/><circle cx="520" cy="205" r="14" class="nd"/><circle cx="520" cy="205" r="3" fill="#9a9a9a"/><path d="M498 201.5l5 3.5-5 3.5z" fill="#5e5e5e"/><circle cx="520" cy="265" r="14" class="nd"/><circle cx="520" cy="265" r="3" fill="#9a9a9a"/><path d="M498 261.5l5 3.5-5 3.5z" fill="#5e5e5e"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ORCHESTRATION -->
+<style>
+.orc{padding:24px}
+.orh{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.orh .lab{margin-right:auto}
+.og{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.on{border:1px solid var(--line2);border-radius:8px;padding:12px;background:var(--s2);text-align:left;transition:border-color .3s,background .3s;font-size:13px;width:100%}
+.on b{display:block;font-weight:500}.on small{display:block;font:10.5px var(--mono);color:var(--dim);margin-top:4px}
+.on .ost{margin-top:10px;font:10.5px var(--mono);color:var(--dim);display:flex;align-items:center;gap:6px}
+.on.act{border-color:var(--run)}.on.act .ost{color:var(--run)}.on.act .ost .dot{background:var(--run);animation:pulse 1s infinite}
+.on.ok{border-color:rgba(94,224,138,.5)}.on.ok .ost{color:var(--ok)}.on.ok .ost .dot{background:var(--ok)}
+.on.err{border-color:rgba(239,107,91,.6)}.on.err .ost{color:var(--err)}.on.err .ost .dot{background:var(--err)}
+#orun:disabled{opacity:.45;cursor:not-allowed}#orun:disabled:hover{background:none}
+.on.sel{background:var(--s3)}
+.on .ost .dot{background:var(--dim)}
+.oc{grid-column:1/-1}
+.ol{height:30px;position:relative}
+.ol svg{position:absolute;inset:0;width:100%;height:100%}
+.ol path{stroke:var(--line2);fill:none;stroke-dasharray:3 4}
+.ol.live path{stroke:var(--ink);animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-14}}
+.oi{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;font:12px/1.7 var(--mono);color:var(--mut);min-height:62px}
+@media(max-width:600px){.og{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="orchestration">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="pvw">Preview · not live yet</span>
+      <h2>Split the work across agents.</h2>
+      <p class="lede">Give each agent one job. The orchestrator splits the goal, hands out the pieces, and stitches the results back together.</p>
+      <p class="lede" style="margin-top:14px">Tap an agent to see what it will do.</p>
+    </div>
+    <div class="panel orc rv">
+      <div class="orh"><span class="lab" style="text-transform:none;letter-spacing:0;font-size:12px">quarterly-report</span><button class="btn" id="orun" style="height:32px;font-size:12px">Run workflow</button></div>
+      <div class="og" id="og"></div>
+      <div class="oi" id="oi">Select an agent or run the workflow.</div>
+    </div>
+  </div>
+</section>
+
+<!-- EVALUATION -->
+<style>
+.edg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line2);margin-top:56px}
+.edc{padding:34px 28px 38px 0;border-bottom:1px solid var(--line);position:relative}
+.edc:not(:nth-child(3n)){border-right:1px solid var(--line);margin-right:28px}
+.edc .n{font:12px var(--mono);color:var(--dim)}
+.edc h3{font-size:clamp(30px,3.2vw,42px);line-height:1.02;margin:26px 0 12px;transition:transform .3s ease}
+.edc p{color:var(--mut);font-size:14.5px;max-width:30ch}
+.edc:hover h3{transform:translateX(4px)}
+.edf{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:32px}
+.edq{font:400 clamp(22px,2.4vw,28px)/1.25 var(--serif);max-width:34ch;color:var(--ink)}
+@media(max-width:900px){.edg{grid-template-columns:repeat(2,minmax(0,1fr))}.edc:not(:nth-child(3n)){border-right:0;margin-right:0}.edc:nth-child(odd){border-right:1px solid var(--line);margin-right:20px}}
+@media(max-width:600px){.edg{grid-template-columns:minmax(0,1fr);margin-top:40px}.edc,.edc:nth-child(odd){border-right:0;margin-right:0;padding:24px 0 26px}.edc{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:8px}.edc h3{margin:0 0 6px;font-size:30px}.edc p{grid-column:2}.edc .n{padding-top:8px}.edf{flex-direction:column;align-items:flex-start}}
+</style>
+<section id="evaluation">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <span class="pvw">Preview · not live yet</span>
+      <h2 class="rv">Measure what your agents actually accomplish.</h2>
+      <p class="lede rv" style="margin:0">Did it finish the job? How long did it take, how many tool calls, how much did it cost? Fablet scores every run on the same yardstick so you can tell which setup works.</p>
+    </div>
+    <div class="edg rv" id="evm"></div>
+    <div class="edf rv">
+      <p class="edq">Then put two runs side by side, same task, different model or prompt, and see exactly where they split.</p>
+      <a class="btn" href="#how">See how it works</a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<style>
+.fc{text-align:center;padding:140px 0}
+.fc h2{font-size:clamp(42px,6vw,72px);max-width:16ch;margin:0 auto}
+.fc .lede{margin:22px auto 0}
+.fc .ctas{justify-content:center;margin-top:32px}.fc .ctas .btn{height:48px;padding:0 22px;font-size:15px;border-radius:10px}@media(max-width:600px){.fc .ctas{flex-direction:column}.fc .ctas .btn{width:100%;justify-content:center;height:54px;font-size:16px}}
+</style>
+<section class="fc" id="start">
+  <div class="wrap rv">
+    <h2>Put AI to work on your own systems.</h2>
+    <p class="lede">Leading models, your APIs and your documents, behind one API.</p>
+    <div class="ctas"><a class="btn pri" href="#getting-started" data-view>Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="#faq" data-view>Read the FAQ</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<style>
+.fq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:64px}
+.fq details{border-top:1px solid var(--line)}
+.fq details:last-child{border-bottom:1px solid var(--line)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 0;font-size:17px;transition:color .2s}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary:hover{color:#fff}
+.fq summary i{width:14px;height:14px;position:relative;flex:none}
+.fq summary i::before,.fq summary i::after{content:"";position:absolute;left:0;top:6.5px;width:14px;height:1px;background:var(--mut);transition:transform .25s}
+.fq summary i::after{transform:rotate(90deg)}
+.fq details[open] summary i::after{transform:rotate(0)}
+.fq .a{color:var(--mut);font-size:15px;padding:0 0 24px;max-width:62ch}
+@media(max-width:900px){.fq{grid-template-columns:minmax(0,1fr);gap:32px}}
+</style>
+<section id="faq">
+  <div class="wrap fq">
+    <h2 class="rv">Questions, answered.</h2>
+    <div class="rv" id="fqs"></div>
+  </div>
+</section>
+
+<!-- LEGAL -->
+<style>
+.legal{display:none}#pvb .legal{display:block;padding:64px 0 96px}
+.lg{max-width:760px}
+.lg h2{font-size:clamp(40px,5vw,56px)}
+.lg .lu{font-size:13px;color:var(--dim);margin:12px 0 28px}
+.lg h3{font:600 17px var(--sans);margin:34px 0 10px;color:var(--ink)}
+.lg p,.lg li{color:var(--mut);font-size:15.5px;line-height:1.7}
+.lg p+p{margin-top:12px}
+.lg ul{padding-left:20px;margin:0;display:flex;flex-direction:column;gap:8px}
+.lg b{color:var(--ink);font-weight:500}
+.fill{background:rgba(242,193,78,.18);color:var(--run);padding:1px 6px;border-radius:4px;font-size:.92em}
+</style>
+<style>
+.gs{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line2)}
+.gs li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:12px;padding:26px 0;border-bottom:1px solid var(--line)}
+.gs .n{font:12px var(--mono);color:var(--dim);padding-top:6px}
+.gs h3{margin:0 0 6px!important;font:400 28px/1.1 var(--serif)!important}
+.gsa{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}.gsa .btn{height:48px;padding:0 22px;font-size:15px;border-radius:10px}
+@media(max-width:600px){.gsa .btn{width:100%;justify-content:center}}
+</style>
+<style>
+.dwrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;align-items:start}
+.dtoc{position:sticky;top:96px;display:flex;flex-direction:column;gap:2px;font-size:14px}
+.dtoc a{color:var(--mut);padding:6px 10px;border-radius:7px;border-left:2px solid transparent;transition:color .2s,background .2s}
+.dtoc a:hover{color:var(--ink);background:var(--s1)}.dtoc a.cur{color:var(--ink);border-left-color:#7aa7ff;background:var(--s1)}
+.dtoc .dapi{margin-top:14px;color:#7aa7ff}
+.lab2{display:block;font:12px var(--mono);color:var(--dim);margin:18px 0 8px}
+.dtoc .lab2{margin:0 0 8px 10px}
+.dmain{max-width:760px}
+.dmain section.dsec{padding:10px 0 26px;border-top:0;scroll-margin-top:80px}.dsec::after{display:none!important}.dsec h3{margin-top:22px!important}
+.dl{padding-left:20px;margin:10px 0;display:flex;flex-direction:column;gap:8px}.dl li{color:var(--mut);font-size:15.5px;line-height:1.65}
+.lg code{font-size:13.5px;color:var(--ink);background:var(--s3);padding:1px 6px;border-radius:5px}
+.ep{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 12px;padding:12px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--s1)}
+.ep code{background:none!important;padding:0!important;font-size:14.5px!important}
+.m{font:600 11.5px var(--mono);padding:4px 8px;border-radius:6px;letter-spacing:.04em}.m.post{background:rgba(94,224,138,.14);color:var(--ok)}.m.get{background:rgba(122,167,255,.16);color:#7aa7ff}
+.cb{border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:#080808;margin:0 0 6px}
+.cbh{display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 14px;border-bottom:1px solid var(--line);font:12px var(--mono);color:var(--dim)}
+.cpy{all:unset;cursor:pointer;font:12px var(--mono);color:var(--mut);padding:6px 10px;border-radius:6px}.cpy:hover{background:var(--s3);color:var(--ink)}.cpy:focus-visible{outline:2px solid var(--blue)}
+.cb pre{margin:0;padding:14px;overflow-x:auto;font:13px/1.7 var(--mono);color:#d6d6d6}
+.cb pre code{background:none!important;padding:0!important;font-size:inherit!important;color:inherit!important}
+.pt{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+.pt th,.pt td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.pt th{font-weight:500;color:var(--dim);font-size:12.5px}.pt td{color:var(--mut)}
+@media(max-width:900px){.dwrap{grid-template-columns:minmax(0,1fr);gap:24px}.dtoc{position:static;flex-direction:row;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:16px}.dtoc .lab2{width:100%;margin-left:0}.dtoc a{border:1px solid var(--line);border-radius:999px;padding:6px 12px}.dtoc a.cur{border-color:#7aa7ff}.dtoc .dapi{margin-top:0}}
+@media(max-width:600px){.pt{display:block;overflow-x:auto;white-space:nowrap}.pt td:last-child{white-space:normal;min-width:180px}}
+</style>
+<section id="docs" class="legal">
+  <div class="wrap dwrap">
+    <aside class="dtoc"><span class="lab2">Docs</span><a href="#doc-overview">Overview</a><a href="#doc-quickstart">Quick start</a><a href="#doc-models">Models and OpenRouter</a><a href="#doc-tools">Your APIs as tools</a><a href="#doc-knowledge">Answers from your docs</a><a href="#doc-events">Live events</a><a href="#doc-output">Output in your format</a><a href="#doc-roadmap">What’s not available yet</a></aside>
+    <div class="dmain lg">
+      <h2>Fablet documentation</h2>
+      <p class="lu">How models, your APIs, your documents and the API fit together.</p>
+      <section class="dsec" id="doc-overview"><h3>Overview</h3><p>Fablet connects leading AI models to your own APIs and documents. You send a task through the API, follow it with live events, and get back a result checked against the format you asked for.</p></section><section class="dsec" id="doc-quickstart"><h3>Quick start</h3><ol class="dl"><li><b>Add your OpenRouter key.</b> One key reaches OpenAI, Anthropic, Google Gemini and more.</li><li><b>Register your APIs.</b> Add the services Fablet may call as tools.</li><li><b>Add your documents.</b> Point Fablet at the files it should search.</li><li><b>Send a task.</b> Call the API, follow the live events and use the result.</li></ol></section><section class="dsec" id="doc-models"><h3>Models and OpenRouter</h3><p>Every model is reached through OpenRouter. You use your own OpenRouter key, and usage is billed by OpenRouter to your account. Pick a model per task: a fast one for simple work and a stronger one where quality matters.</p><p>Keep your key on the server. Never put it in a web page.</p></section><section class="dsec" id="doc-tools"><h3>Your APIs as tools</h3><p>Register an internal service as a tool with a name, a short description and an input shape. When a task needs data or an action from that service, the model calls the tool and Fablet makes the request.</p><p>Credentials are added on your server when the call is made, so the model never sees them.</p></section><section class="dsec" id="doc-knowledge"><h3>Answers from your docs</h3><p>Point Fablet at your documents and files. While a task runs, it searches them for what it needs, and the result lists the sources it used so anyone can check them.</p></section><section class="dsec" id="doc-events"><h3>Live events</h3><p>Every task streams events while it runs: when it starts, when it calls a tool or searches your docs, and when it finishes. Use them to show progress in your app, keep a log, or react right away.</p></section><section class="dsec" id="doc-output"><h3>Output in your format</h3><p>Send a schema with your task and Fablet checks the result against it. Your code receives exactly the fields it expects, or a clear error if the result doesn’t fit.</p></section><section class="dsec" id="doc-roadmap"><h3>What’s not available yet</h3><p>Custom agents, multi-agent workflows, sandboxes, approval steps, code execution, memory, run history and evaluation are on the <a href="#roadmap" class="ilink">roadmap</a>.</p></section>
+    </div>
+  </div>
+</section>
+<section id="getting-started" class="legal">
+  <div class="wrap lg">
+    <h2>Get started with Fablet</h2>
+    <p class="lu">Four steps from a fresh workspace to your first result.</p>
+    <ol class="gs">
+      <li><span class="n">01</span><div><h3>Add your OpenRouter key</h3><p>Every model in Fablet is reached through OpenRouter, so one key gives you OpenAI, Anthropic, Google Gemini and more.</p></div></li>
+      <li><span class="n">02</span><div><h3>Register your APIs</h3><p>Add the internal services Fablet may call as tools, each with a name and an input shape. Credentials stay on your server.</p></div></li>
+      <li><span class="n">03</span><div><h3>Add your documents</h3><p>Point Fablet at the docs and files it should search. Answers will cite where they came from.</p></div></li>
+      <li><span class="n">04</span><div><h3>Send your first task</h3><p>Call the API with a task, a model and, if you like, a schema. Follow the live events and use the checked result in your app.</p></div></li>
+    </ol>
+    <div class="gsa" id="gsa"><a class="btn" href="#faq" data-view>Read the FAQ</a></div>
+  </div>
+</section>
+<style>
+.ilink{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.cf{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.cf label{font-size:13.5px;color:var(--mut);margin-top:10px}
+.cf input,.cf select,.cf textarea{font:16px var(--sans);color:var(--ink);background:var(--s1);border:1px solid var(--line2);border-radius:10px;padding:12px 14px;width:100%}
+.cf input:focus,.cf select:focus,.cf textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:transparent}
+.cf textarea{resize:vertical;min-height:140px}
+.cf .btn{margin-top:20px;height:50px;justify-content:center;font-size:15.5px;border-radius:10px;align-self:flex-start;padding:0 26px}
+.cf .btn:disabled{opacity:.5;cursor:not-allowed}
+.cfs{font-size:14px;color:var(--mut);min-height:22px;margin-top:6px}.cfs.ok{color:var(--ok)}.cfs.err{color:var(--err)}
+@media(max-width:600px){.cf .btn{align-self:stretch}}
+</style>
+<section id="contact" class="legal">
+  <div class="wrap lg">
+    <h2>Contact us</h2>
+    <p class="lu">Questions, support, privacy requests or partnerships. We reply to the address you give us.</p>
+    <form class="cf" id="cf" novalidate>
+      <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="cf-website">Website</label><input id="cf-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <label for="cf-name">Name</label><input id="cf-name" name="name" autocomplete="name" required>
+      <label for="cf-email">Your email</label><input id="cf-email" name="email" type="email" autocomplete="email" required>
+      <label for="cf-topic">Topic</label>
+      <select id="cf-topic" name="topic"><option>General question</option><option>Support</option><option>Privacy request</option><option>Partnership</option></select>
+      <label for="cf-msg">Message</label><textarea id="cf-msg" name="message" rows="6" required></textarea>
+      <button class="btn pri" type="submit" id="cf-send">Send message</button>
+      <p class="cfs" id="cfs" role="status"></p>
+    </form>
+  </div>
+</section>
+<section id="privacy" class="legal">
+  <div class="wrap lg">
+    <h2>Privacy Policy</h2>
+    <p class="lu">Last updated: 19 December 2026</p>
+    <p>This policy explains what information Fablet collects, why, and what you can do about it. “Fablet”, “we” and “us” mean <mark class="fill">Company legal name</mark>, <mark class="fill">business address</mark>.</p>
+    <h3>1. What we collect</h3>
+    <ul>
+      <li><b>Account details.</b> Your name, email address and login information.</li>
+      <li><b>What you send us.</b> Tasks, documents and files, tool settings, and the results Fablet produces for you.</li>
+      <li><b>Model provider keys.</b> The OpenRouter API key you add to reach AI models.</li>
+      <li><b>Usage and technical data.</b> Logs, IP address, browser and device type, and how you use the product, so we can keep it running and fix problems.</li>
+    </ul>
+    <h3>2. How we use it</h3>
+    <p>To run the service you asked for: process your tasks, call the tools and models you chose, and return results to you. We also use it to secure the service, prevent abuse, provide support, and tell you about important changes. We do not sell your personal information.</p>
+    <h3>3. AI model providers</h3>
+    <p>When a task runs, the content it needs is sent through OpenRouter to the model you selected, using your key. OpenRouter and the model provider handle it under their own terms and privacy policies, so please review theirs as well.</p>
+    <h3>4. Who we share it with</h3>
+    <p>Only with service providers that help us run Fablet (such as hosting and email), under agreements that protect your data; when the law requires it; or as part of a merger or sale of the business, in which case this policy continues to apply.</p>
+    <h3>5. How long we keep it</h3>
+    <p>We keep your data while your account is active. When you delete content or close your account, we delete it or make it anonymous, except where we must keep it longer to meet legal obligations or resolve disputes.</p>
+    <h3>6. Security</h3>
+    <p>We use reasonable technical and organisational measures to protect your data. No system is perfectly secure, so we can’t guarantee absolute security.</p>
+    <h3>7. Your rights</h3>
+    <p>Depending on where you live, including under Indonesia’s Personal Data Protection Law, you may have the right to access, correct, delete or export your personal data, and to withdraw consent. To make a request, send it through <a href="#contact" data-view class="ilink">our contact form</a>.</p>
+    <h3>8. Children</h3>
+    <p>Fablet is not meant for anyone under 18, and we don’t knowingly collect their data.</p>
+    <h3>9. Changes</h3>
+    <p>We may update this policy. If the changes are significant, we’ll let you know before they take effect.</p>
+    <h3>10. Contact</h3>
+    <p>Questions about privacy? Send them through <a href="#contact" data-view class="ilink">our contact form</a>.</p>
+  </div>
+</section>
+<section id="terms" class="legal">
+  <div class="wrap lg">
+    <h2>Terms of Service</h2>
+    <p class="lu">Last updated: 19 December 2026</p>
+    <p>These terms are an agreement between you and <mark class="fill">Company legal name</mark> (“Fablet”, “we”) for your use of Fablet. By using Fablet, you agree to them.</p>
+    <h3>1. Your account</h3>
+    <p>You must be at least 18 and give accurate information. You’re responsible for keeping your login secure and for everything that happens in your account.</p>
+    <h3>2. Your content and keys</h3>
+    <p>You own the content you put into Fablet and the results it produces for you. You give us permission to process it only as needed to run the service for you. You’re responsible for having the rights to anything you upload and for the model provider keys you add.</p>
+    <h3>3. Acceptable use</h3>
+    <p>Don’t use Fablet to break the law, harm others, send spam, attack other systems, get around security, or break the terms of the model providers you connect. We may suspend accounts that do.</p>
+    <h3>4. What Fablet does for you</h3>
+    <p>Fablet acts on your tasks with the tools and access you give it. AI can make mistakes, so review important results before relying on them. You are responsible for how the results and any actions taken through your tools are used.</p>
+    <h3>5. Third-party services</h3>
+    <p>Models and tools from other companies are governed by their own terms. We’re not responsible for their availability, output or charges.</p>
+    <h3>6. Fees</h3>
+    <p>If a plan has a fee, the price and billing terms are shown before you pay. Charges from model providers are billed by them to your own account.</p>
+    <h3>7. Changes and availability</h3>
+    <p>We keep improving Fablet and may change or remove features. We aim to keep the service running, but we can’t promise it will always be available or error-free.</p>
+    <h3>8. Ending</h3>
+    <p>You can stop using Fablet and close your account at any time. We may suspend or end access if you break these terms. Sections that by their nature should survive, like ownership and liability limits, still apply.</p>
+    <h3>9. Disclaimer</h3>
+    <p>Fablet is provided “as is” and “as available”, without warranties of any kind, to the extent the law allows.</p>
+    <h3>10. Limitation of liability</h3>
+    <p>To the extent the law allows, we aren’t liable for indirect or consequential losses, or for lost profits or data, and our total liability is limited to the amount you paid us in the 12 months before the claim.</p>
+    <h3>11. Governing law</h3>
+    <p>These terms are governed by the laws of <mark class="fill">country of governing law</mark>.</p>
+    <h3>12. Changes to these terms</h3>
+    <p>We may update these terms. If changes are significant, we’ll tell you before they take effect. Continuing to use Fablet means you accept them.</p>
+    <h3>13. Contact</h3>
+    <p>Questions about these terms? Send them through <a href="#contact" data-view class="ilink">our contact form</a>.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<style>
+footer{border-top:1px solid var(--line);padding:72px 0 40px;font-size:14px}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(6,minmax(0,1fr));gap:24px}
+.ft p{color:var(--mut);margin-top:14px;max-width:30ch}
+.ft h4{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:0 0 16px}
+.ft ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px;color:var(--mut)}
+.ft a:hover{color:var(--ink)}
+
+.fb2{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:12.5px}
+@media(max-width:900px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.ft>div:first-child{grid-column:1/-1}}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><span class="brand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="fbA3" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#a77aff"/></linearGradient><radialGradient id="fbB3" cx="12" cy="7.5" r="3" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#9cc0ff"/><stop offset="1" stop-color="#7a8cff"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="#0d0d10" stroke="url(#fbA3)" stroke-width="1.5"/><path d="M7.5 16.5L12 7.5L16.5 14.5" stroke="#ededed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><circle cx="7.5" cy="16.5" r="1.9" fill="#ededed"/><circle cx="16.5" cy="14.5" r="1.9" fill="#ededed"/><circle class="fbc" cx="12" cy="7.5" r="2.6" fill="url(#fbB3)"/></svg>Fablet</span><p>Leading AI models, your APIs and your docs, behind one API.</p></div>
+      <div><h4>Platform</h4><ul><li><a href="#models">Models</a></li><li><a href="#features">Tools</a></li><li><a href="#how">How it works</a></li></ul></div>
+      <div><h4>Product</h4><ul><li><a href="#use-cases">Use cases</a></li><li><a href="#roadmap">Roadmap</a></li></ul></div>
+      <div><h4>Previews</h4><ul><li><a href="#platform">Timeline</a></li><li><a href="#environments">Sandbox</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#evaluation">Evaluation</a></li></ul></div>
+      <div><h4>Developers</h4><ul><li><a href="#docs">Docs</a></li><li><a href="#developers">API and tools</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms of Service</a></li></ul></div>
+    </div>
+    <div class="fb2"><span>© 2026 Fablet</span></div>
+  </div>
+</footer>
+
+<style>
+.pv{position:fixed;inset:0;z-index:100;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;display:none}
+.pv.open{display:block;animation:pvin .25s ease}
+@keyframes pvin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.pvh{position:sticky;top:0;z-index:2;background:rgba(6,6,6,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.pvh .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.pvt{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}.pvt::-webkit-scrollbar{display:none}
+.pvt button{all:unset;cursor:pointer;white-space:nowrap;padding:8px 12px;border-radius:7px;font-size:13.5px;color:var(--mut)}
+.pvt button:hover{color:var(--ink)}.pvt button[aria-current=true]{background:var(--s3);color:var(--ink)}
+.pvx{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid var(--line2);border-radius:8px;font-size:13.5px;flex:none}
+.pvx:hover{background:var(--s3)}.pvx:focus-visible,.pvt button:focus-visible{outline:2px solid var(--blue)}
+.pv section{border-top:0}
+@media(max-width:600px){.pvh .brand span{display:none}.pvh .wrap{gap:10px}}
+</style>
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="Section">
+  <div class="pvh"><div class="wrap">
+    <span class="brand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="fbA4" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#a77aff"/></linearGradient><radialGradient id="fbB4" cx="12" cy="7.5" r="3" gradientUnits="userSpaceOnUse"><stop stop-color="#ffffff"/><stop offset=".45" stop-color="#9cc0ff"/><stop offset="1" stop-color="#7a8cff"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6.5" fill="#0d0d10" stroke="url(#fbA4)" stroke-width="1.5"/><path d="M7.5 16.5L12 7.5L16.5 14.5" stroke="#ededed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/><circle cx="7.5" cy="16.5" r="1.9" fill="#ededed"/><circle cx="16.5" cy="14.5" r="1.9" fill="#ededed"/><circle class="fbc" cx="12" cy="7.5" r="2.6" fill="url(#fbB4)"/></svg><span>Fablet</span></span>
+    <nav class="pvt" id="pvt" aria-label="Pages"></nav>
+    <button class="pvx" id="pvx" type="button">Close <span aria-hidden="true">✕</span></button>
+  </div></div>
+  <div id="pvb"></div>
+</div>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* nav */
+const hdr=$('header'),mt=$('#mt');
+mt.addEventListener('click',()=>{const o=hdr.classList.toggle('open');mt.setAttribute('aria-expanded',o)});
+$$('#mm a').forEach(a=>a.addEventListener('click',()=>{hdr.classList.remove('open');mt.setAttribute('aria-expanded',false)}));
+
+/* Sign-up link: set FABLET_SIGNUP_URL to your real sign-up or app page and a "Create your account" button appears in Get started. */
+const FABLET_SIGNUP_URL='';
+if(FABLET_SIGNUP_URL){const s=document.createElement('a');s.className='btn pri';s.href=FABLET_SIGNUP_URL;s.textContent='Create your account';$('#gsa').prepend(s)}
+
+/* footer links open their section as its own page, without moving the main page */
+const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['developers','Developers'],['roadmap','Roadmap'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['orchestration','Orchestration (preview)'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
+const pv=$('#pv'),pvb=$('#pvb'),pvt=$('#pvt');let pvCur=null,pvHome=null,pvLast=null,pvY=0;
+pvt.innerHTML=PAGES.map(([id,n])=>`<button type="button" data-v="${id}">${n}</button>`).join('');
+const putBack=()=>{if(pvCur&&pvHome){pvHome.parent.insertBefore(pvCur,pvHome.next)}pvCur=null;pvHome=null};
+const openView=(id,fromHash)=>{const sec=document.getElementById(id);if(!sec||!(PAGES.some(p=>p[0]===id)||id==='privacy'||id==='terms'||id==='getting-started'||id==='contact'||id==='docs'))return false;
+ if(!pv.classList.contains('open'))pvY=scrollY;
+ putBack();pvHome={parent:sec.parentNode,next:sec.nextSibling};pvCur=sec;pvb.appendChild(sec);
+ sec.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));sec.querySelectorAll('h2').forEach(e=>e.classList.add('wv'));
+ $$('#pvt button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===id));
+ if(!pv.classList.contains('open')){pvLast=document.activeElement;pv.classList.add('open');document.documentElement.style.overflow='hidden'}
+ pv.scrollTop=0;$('#pvt [aria-current=true]')?.scrollIntoView({block:'nearest',inline:'nearest'});
+ if(!fromHash&&location.hash!=='#view-'+id){try{location.hash='view-'+id}catch(e){}}
+ dispatchEvent(new Event('resize'));return true};
+const closeView=fromHash=>{if(!pv.classList.contains('open'))return;putBack();pv.classList.remove('open');document.documentElement.style.overflow='';scrollTo({top:pvY,behavior:'instant'});
+ if(!fromHash&&location.hash.startsWith('#view-')){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+ pvLast&&pvLast.focus&&pvLast.focus({preventScroll:true})};
+$('#pvx').addEventListener('click',()=>closeView());
+pvt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openView(b.dataset.v)});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeView()});
+addEventListener('hashchange',()=>{const m=location.hash.match(/^#view-([a-z-]+)$/);if(m)openView(m[1],true);else closeView(true)});
+{const m=location.hash.match(/^#view-([a-z-]+)$/);if(m)openView(m[1],true)}
+
+/* docs: copy buttons and table-of-contents highlight inside the page view */
+document.addEventListener('click',e=>{const b=e.target.closest('.cpy');if(!b)return;const t=b.closest('.cb').querySelector('code').textContent;try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1400)},()=>{b.textContent='Select it';setTimeout(()=>b.textContent='Copy',1400)})}catch(_){}});
+pv.addEventListener('scroll',()=>{const toc=pvb.querySelector('.dtoc');if(!toc)return;let curId=null;pvb.querySelectorAll('.dsec').forEach(s=>{if(s.getBoundingClientRect().top<160)curId=s.id});toc.querySelectorAll('a[href^="#"]').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+curId))},{passive:true});
+
+/* in-page links: scroll straight to the section, never reload or jump to top */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const t=id&&document.getElementById(id);e.preventDefault();if(!t)return;
+ if(a.closest('#pv')&&pvb.contains(t)&&!t.matches('#pvb>section')){const pvh=document.querySelector('.pvh').offsetHeight;pv.scrollTo({top:t.getBoundingClientRect().top-pv.getBoundingClientRect().top+pv.scrollTop-pvh-16,behavior:RM?'auto':'smooth'});return}
+ if((a.hasAttribute('data-view')||a.closest('footer')||a.closest('#pv'))&&openView(id))return;
+ hdr.classList.remove('open');mt.setAttribute('aria-expanded',false);
+ const y=t.getBoundingClientRect().top+scrollY-(hdr.offsetHeight+8);scrollTo({top:Math.max(0,y),behavior:RM?'auto':'smooth'})});
+
+/* copy */
+const copy=(btn,txt)=>{try{navigator.clipboard.writeText(txt).then(()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1400)},()=>{btn.textContent='Select';})}catch(e){}};
+$$('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b,b.dataset.copy)));
+
+/* motion layer: split headings into words, progress bar, header state, glow, section lines */
+{const split=el=>{let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.appendChild(document.createTextNode(t));return}const s=document.createElement('span');s.className='w';s.style.setProperty('--i',i++);s.textContent=t;f.appendChild(s)});c.replaceWith(f)}else if(c.nodeType===1&&c.tagName!=='BR')walk(c)})};walk(el)};
+ const hh=$('.hero h1');if(hh)split(hh);
+ const h2s=$$('section h2');h2s.forEach(split);
+ const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('wv');hio.unobserve(e.target)}}),{threshold:.3});h2s.forEach(x=>hio.observe(x));
+ const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('lit');sio.unobserve(e.target)}}),{threshold:.15});$$('body>section').forEach(x=>sio.observe(x));
+ const prog=$('#prog');let tk=false;
+ const onS=()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const m=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${m>0?Math.min(1,scrollY/m):0})`;hdr.classList.toggle('scr',scrollY>8);tk=false})};
+ addEventListener('scroll',onS,{passive:true});onS();
+ if(matchMedia('(hover:hover)').matches&&!RM){const sel='.panel:not(.hub),.prov button,.ucl li,.zn,.edc,.gs li';
+  document.addEventListener('pointermove',e=>{const el=e.target.closest(sel);if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');el.classList.add('glow')},{passive:true});
+  document.addEventListener('pointerout',e=>{const el=e.target.closest(sel);if(el&&!el.contains(e.relatedTarget))el.classList.remove('glow')},{passive:true})}}
+
+/* cursor spotlight on the page background (desktop) */
+if(matchMedia('(hover:hover)').matches&&!RM){const sp=$('#spot');let px=0,py=0,raf=0;
+ addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY;document.body.classList.add('spot-on');if(!raf)raf=requestAnimationFrame(()=>{sp.style.transform=`translate(${px}px,${py}px)`;raf=0})},{passive:true});
+ document.addEventListener('pointerleave',()=>document.body.classList.remove('spot-on'))}
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);e.target.dispatchEvent(new Event('shown'))}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* hero dot grid: faint dots, a few slowly light up */
+{const cv=$('#dots'),cx=cv.getContext('2d'),G=22;let W=0,H=0,pts=[],dpr=1;
+ const size=()=>{const r=cv.getBoundingClientRect();dpr=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);pts=[];
+  for(let y=G/2;y<H;y+=G)for(let x=G/2;x<W;x+=G)pts.push({x,y,a:0,t:Math.random()<.16?Math.random()*7:99,s:.4+Math.random()*.8})};
+ const draw=t=>{cx.clearRect(0,0,W,H);const s=t/1000;
+  for(const p of pts){let g=0;if(!RM){const ph=(s*p.s+p.t)%7;g=ph<1.4?Math.sin(ph/1.4*Math.PI):0}
+   cx.fillStyle=g>0.05?`rgba(156,196,255,${.25+g*.7})`:'rgba(170,190,220,.24)';cx.beginPath();cx.arc(p.x,p.y,g>0.05?1.4+g*.5:1.15,0,6.283);cx.fill()}
+  if(!RM&&on)requestAnimationFrame(draw);else rafOn=false};
+ let on=true,rafOn=false;const go=()=>{if(!RM&&on&&!rafOn&&!document.hidden){rafOn=true;requestAnimationFrame(draw)}};
+ const dotsIO=new IntersectionObserver(es=>{on=es[0].isIntersecting;go()});dotsIO.observe(cv);
+ document.addEventListener('visibilitychange',()=>{on=!document.hidden;go()});
+ const dotsRO=new ResizeObserver(()=>{size();if(RM)draw(0)});dotsRO.observe(cv);size();go()}
+
+/* hero hub: models on one side, tools on the other, Fablet in the middle */
+const HT=[['Your APIs','<path d="M4 12h4m8 0h4M8 12a4 4 0 108 0 4 4 0 10-8 0"/>'],['Docs & files','<path d="M6 3h8l4 4v14H6zM9 11h6M9 15h6"/>'],['Live events','<path d="M3 12h4l3-7 4 14 3-7h4"/>'],['Checked output','<path d="M5 12l4 4 10-10"/>']];
+const drawHub=()=>{
+ const hub=$('.hub'),svg=$('#hl'),core=$('#hcore');if(!hub)return;
+ const H=hub.getBoundingClientRect(),C=core.getBoundingClientRect();
+ const mobile=innerWidth<=600;let d='';
+ $$('.hub .hi').forEach(el=>{const r=el.getBoundingClientRect();const left=el.closest('#hm');let x1,y1,x2,y2,c;
+  if(mobile){x1=r.left+r.width/2-H.left;y1=(left?r.bottom:r.top)-H.top;x2=C.left+C.width/2-H.left;y2=(left?C.top:C.bottom)-H.top;const m=(y1+y2)/2;c=`M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}`}
+  else{x1=(left?r.right:r.left)-H.left;y1=r.top+r.height/2-H.top;x2=(left?C.left:C.right)-H.left;y2=C.top+C.height/2-H.top;const m=(x1+x2)/2;c=`M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}`}
+  d+=`<path d="${c}"/><path class="f" d="${c}"/>`});
+ svg.innerHTML=d};
+/* providers */
+/* Logos: provider files embedded as images. */
+const LOGO={openai:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAwFBMVEUAAAD19fX+/v7t7e3z8/Pz8/Px8fHp6enr6+vy8vLo6Ojx8fHZ2dm+vr7t7e2qqqrx8fHu7u7s7Ozu7u5/f3/JyclVVVU/Pz9mZmaZmZkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBR1nwAAAAQHRSTlMA+wP6z45xLU6wFU8KBGsDMZGv0wIHAwQFBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAL+hHVgAAA0pJREFUeNp1VteCpDAMMyYkIYQ6s1f+/0dPLqHs3PJEsRJZlh2IbhczUYrDGMYhFzzKG5aXP1z4tI2dX2EoZME880/x89DdrwnvSqmK+V881VFXzimlrDvte8A1DtNv+iTGvEpQbB/S2PXnXmP+RDAtXR827D6vIP2eggD6VzDYMBN/i9/wJZkyur5QmspceYuCHcszd6YdfDSeqGjyY2of8dx3w30LLFpC9yqqellU1smroNpmIJYLgZs1d75GVvKxehUITNgSLC1xLBpD33eZv7gcmmKyVMrgd0xBGM8en/AkAKqyUjduyoZmZAtwoTcewGA0TnovCgLAFIUZaOCTC9uFCEkZOfas5ClpihDCAYuyMVeNp17z0fWq+puxb6h0ASLia9S1p1YRpLKLuYST5k98A9AfYQMd/9JFbYEamwBqkALfd1iMTd+bQqKhPRsly54vQP9S2sbEeyINwvC1CgAfMj8AVuZfk2gaWgHVvFoIZYQGuQHCUsiZ9M0itEYXvheJ7gD4kpoJtScklXlVd3TpCVhvdQCiOsEufuHVl7DfiV4nJdmQvQ7uYaxyiKgBn1Yq2jGWtO4gdBfvCjMNVpmsObIpie0XtbUaCvS3TwBcEqR94C8tgThJC2IeePV3SmIHWyzKoogNJKtI5d6uvHRWvZLGDpUfAC4ig3vACmrtYC4SwHMHY396oHnTJhPgJwA5JCFjA0kL2tpGtiys4twAUFKLJM0EI1qXsLcCtlYnHQ9Ks9oILTeJ+Vvrz5KKP5d4B0gFxiqUJpT8Gi5i5rbjcAEkZXGfAwbvkjC9rbKSU+UbQHjY3BBK3SGHiTX8SwfFqvksJ2BX3+soYzGV3WY/f5rI5awDOEqQD6b3aObCk4yuNsdAEnGbAWSZ6iZTfZWdKLRkC5cZKwVZodvSJkLzWA3Sr3C8vnqWXKbdqPpfZ9Dq09zGe30cEBIPRxzPI0tnhjsIl9dauv8tgefMu50nddB2n7aUpuhu0kWtG8L3I1H0MUXVFHKioR1Y3bj4ePn4CUjXqd6jvaufvsPzsHpskuJ+HMc+2Rk35JyjavXf+Ltq3hPtpyNDxp9+Nni1U7PGBgmx0s+/M+TFxMid07IPw5KYvsX/AyYoHORHMTJZAAAAAElFTkSuQmCC',anthropic:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAwFBMVEUAAADr6+v+/v7r6+vs7Ozr6+u/v7/s7Ozs7Ozr6+uqqqrX19fq6urw8PDx8fHy8vJ/f3/MzMzw8PDw8PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABavJppAAAAQHRSTlMA7QKvzHIETZMrAwYXJsT/AgVEegAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAtpmZCgAAAa9JREFUeNrdVd2ahCAIJTTGrKmZ2fd/1/UnAU37di93ucrkIIeDAvDvDLN1Frf+v0AQElFxeVNc0E18cNZEs0vAIMx7XOwOcJTPMmU7HPjg9TiXyyCrEPL0mGw8ANHk1Tw8whbA9ACSALbvT5xCMJOqs9kCx26BjACmJeYEjuE9Bk/lP7kEYNqhCDeUOW8srGaga01XqwGJNjHt9ZKUL8fb08e8Y04bw/0FUIqOKm9i2i1AKC8FWdN+NgimHCpYcotKDGnzRtBI5NJqr1gfIGFXOewVzlimntrcZyFx8anUduh1iZ6VD6MpbH06tEWgqA93od2gT1tUnnEleqPuUuyo7VXIbFJj0LQ9A1xpi9McUyJFuwAkxsWy2h9VkU5jV02+1WqfgKax6ybXtDNr1He5NYN0UZtJda1WOwIEbyqz4uPV3cbh66P+YkWbKTtYUYy7q1Ub1J2iquGNVlvgwLd2femMXlXeXtqfn8PmDiJUeatum4/8uTUvD/IOKqbHDCbNkP2rfW9DuXN997OWabpYE2uW5lLvuY07QWqZZmngDSffYEDeTMp66wcj9a/YN9y/DOqHQgSMAAAAAElFTkSuQmCC',gemini:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAwFBMVEUAAAA1i/dVkujpWl1VrZ6dz1kwrKHlzCnsryeteKWWkaClrGnUlFJtx2/u7OtkvHlaq/mNh88luHJOm/7/a2vvoJ0kxXH/HBwScv9do/ufsffIaor//wAA///3ZWIACv+x0fb4amoMtm5m1J358Gbj4V7h3KAAdHR/f/9Wy42v56b/tB//qlVVqlWi3G/8qVr40zfM4k04yXggwYNq/2q0tGqpmND9sjP9xT4/vz81vpE/v/8A/wA8yH81y4d/f38uAxDTAAAAQHRSTlMA/vj5//j++vv+///9+wf+Efr9pgIW8gIDUxP9AQGqAQ5OAx8SVBECAk4MAwMDn0ye6an+AgNet1kErwQBVIsC1WR0LwAAAgtJREFUeNqVlWljojAQhscE8I5Q5JCC2HqtttVe2+3e//9f7UySVlaDxPkAX54n8yaEBMBQY4g4jyAB20rghvObC4QxTDmf4suyBCXiXFyWiHOwbZEkYkoCZkouacCvI8sWcsokWC+RbtDtvlnx4+iD7wZZJixmIANdS+ENvjTx0SFQNwiCDLKmCVQCBYyxBuOEZ0ycS4X89Ihn4QzS+vyKR7yncWX4Rjy/03kQr/ByHmVxyt8D7AecDwa9XoVvUbEJlEdNkvscAw2o+iRUcaowg9QvD2Fw9GLf6XTqeNkElUJFz/G5/6Z5EpwTnpqgAmkq13j1TjgJfRKMvFRmRC/eHzu6iO/3HMfMU7BwkkG73f5PcM4I5JDwUS7yIy20aoXV8vFTcF0pOHUC09PQDqDgasGEhxOhlvWOpg6yAQrKMOC+XFahvjM+lk9PJAzNgvpwlb2xyEEsK8YRj2HS4y37NYdljcB8KE3bewEro0E7r6g7hncoDEnwDryo+YEo1q/VDoVRVQhF6df/1AsQuoXnfY5/9mjawla18JTBZufGVwa4WvDk+vjNp+tuOBp5sloT+NmI/33YYiYlMPAt7q05bIZXV1Lw7S6IV4BYGgAPVsJ3mKOAxrywE4q1eEbj5QfcWl5at7AhYUPh7FrADIVYQGF7s6/hOY7/WCeiTL/jeHOBsMZ1iuf4MtQ/rbosOG4FgIUAAAAASUVORK5CYII=',openrouter:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAAwFBMVEVWYx8pXhMWJSpzpBlXbR+NrR2grwep1B4jLBmfwxt3kyKDoR2SuBuh5QA+SyBVqlV/1Cqq/1X//38AAADI/gH//wCt1xcSGg0tOBCjyRi54xQAAC8VKA+y2hYEBxMmKBF7fQWUuBszSBC35BbC6xJrhRuiyBkUHBUoOBsaJBgA/wBthyRshSR4lRyWtyOp0xcFKChaWhZccxxjfCF6mR2cxRoUOwAsOiY3Rxk2Qhw5SSdQZx1bdiFVqgCHpxqXtiEd80IwAAAAQHRSTlMeDRwGVZoFzUS3anLFBE4DBgMCAf4B1BAPzu8TEeYpEwOrD9T4cbYuMTEBVXCGq7UHB05sc80HOy9CL1NZA5WVfC75AwAAAlRJREFUeNrVVml3qjAQDYtbl7cNkEBDWJTFaq1rXav//1+9AAERsdKPvefgiZzcmUlm5g4Ivgn0Ewj6qyQ1Ish4Svx2m+qCpysK/0nx/EeRMK4SqJS8ehEQL88rcOglQQFgi1No9PtGBtM0V6b5zhG+h6dllzstESgB1LK1L2B5CEhBIMBalnYH9iIJIyXo8MvU7mMQ8J0otX+wtSaw9njICTLsLa0ZTCAIZh/dkv2OZX3FHvGQEA6LIMMAyTJaeDc5HiAHHgqH8yL/kxsEg9tneUAtANfBmDrEB3i7cewdgvHZW5H23+gGw+J7VsIZI/hckzzzYS1hjXbigAug5SrGWB3Un2E0EKsKFOjVECaARKwtXa/0kbusIex5jWarMVQJMLqO6YlnenKD8Anzq/RZW/wtgqXyi0HH7M9blfAMo2o/qDADjJZ52qpnIMfL7ScGiZrk12qzyrW2odRTT49BBDRNFIqNPCa/vN+BeTlfMpBoKlTDEy43mF6UhlGJP8p1Sc2Lm0lKbn42y+0UjK2IAFGWx2oOgfgOpkTygV01hLHlvc9j4A2kFlYCWbgIakTEWDOahuSXvBve4+GwPBr1CtCFj1SXCDOaaYYxpBRzgoPjZrKkdSKWEPidr82GujSkWRvjyGuqZBlhimHc7CCBEApM4CUw7yvmQC2UJdGY+KHVC3udTmfFR0k6Vfp8wHDYtm1Z/Bm02HlkTX0nm1LlGszmlxwN43iz2UkxlAg8KzJBbVf/l+qB/ldp6+nqUyrP0Dtz+pWD01zXTR5X/yGfDnfwH2Oavv0HqhV5AAAAAElFTkSuQmCC'};
+document.querySelectorAll('image[data-logo]').forEach(im=>im.setAttribute('href',LOGO[im.dataset.logo]));
+const PV=[
+ ['OpenAI','GPT family','openai','The company behind GPT and ChatGPT. Its models are strong all-rounders: planning, writing, following instructions and calling tools reliably.',[['Best for','General agents, planning steps, structured output'],['Strengths','Tool calling, broad knowledge, fast small models'],['In Fablet','Available through OpenRouter; pick it for any task']]],
+ ['Anthropic','Claude family','anthropic','The company behind Claude. Its models are known for careful reasoning, coding and handling long documents without losing track.',[['Best for','Coding agents, long documents, careful review'],['Strengths','Reasoning, code quality, long context'],['In Fablet','Available through OpenRouter; pick it for any task']]],
+ ['Google Gemini','Gemini family','gemini','Google’s model family. Gemini handles very long context and works natively with images, audio and video, not just text.',[['Best for','Agents working across many files or mixed media'],['Strengths','Very long context, multimodal input'],['In Fablet','Available through OpenRouter; good where long context matters']]],
+ ['OpenRouter','Multi-model gateway','openrouter','A single API that routes to models from many providers. One key, one bill, and you can try new models the day they appear.',[['Best for','Trying and comparing lots of models'],['Strengths','Hundreds of models behind one key'],['In Fablet','The gateway Fablet uses for every model, with one key']]]];
+const prov=$('#prov'),pdet=$('#pdet'),pin=$('#pin');let pOpen=-1;
+prov.innerHTML=PV.map((p,i)=>`<li><button aria-expanded="false" aria-controls="pdet" data-i="${i}"><span class="pl"><span class="pi lg"><img src="${LOGO[p[2]]}" alt=""></span>${p[0]}</span><small>${p[1]}</small><span class="more">Learn more +</span></button></li>`).join('');
+const showP=i=>{pOpen=i;$$('#prov button').forEach(b=>{const on=+b.dataset.i===i;b.setAttribute('aria-expanded',on);b.querySelector('.more').textContent=on?'Close −':'Learn more +'});
+ if(i<0){pdet.classList.remove('open');return}
+ const p=PV[i];pin.innerHTML=`<div><h3>${p[0]}</h3><p>${p[3]}</p><button class="x" type="button">Close</button></div><ul>${p[4].map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span></li>`).join('')}</ul>`;
+ pdet.classList.add('open');pin.querySelector('.x').addEventListener('click',()=>showP(-1))};
+prov.addEventListener('click',e=>{const b=e.target.closest('button');if(b){const i=+b.dataset.i;showP(pOpen===i?-1:i)}});
+$('#hm').insertAdjacentHTML('beforeend',PV.map(p=>`<div class="hi"><img src="${LOGO[p[2]]}" alt="">${p[0]}</div>`).join(''));
+$('#ht').insertAdjacentHTML('beforeend',HT.map(t=>`<div class="hi"><svg viewBox="0 0 24 24">${t[1]}</svg>${t[0]}</div>`).join(''));
+const hubRO=new ResizeObserver(drawHub);hubRO.observe($('.hub'));addEventListener('load',drawHub);
+
+/* API base for the contact form: set to your server (same-origin '/api' is safest). Never put secret keys in this page. */
+const FABLET_API_BASE='/api';
+
+/* contact form: sends to {FABLET_API_BASE}/contact as JSON {name,email,topic,message}; no email address is shown anywhere */
+{const f=$('#cf'),st=$('#cfs'),bt=$('#cf-send');const say=(t,c)=>{st.textContent=t;st.className='cfs'+(c?' '+c:'')};
+ if(!FABLET_API_BASE){bt.disabled=true;say('The contact form goes live once the Fablet API is connected.')}
+ f.addEventListener('submit',async e=>{e.preventDefault();if(!FABLET_API_BASE)return;
+  const d={name:$('#cf-name').value.trim(),email:$('#cf-email').value.trim(),topic:$('#cf-topic').value,message:$('#cf-msg').value.trim(),website:$('#cf-website').value};
+  if(!d.name||!d.message||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){say('Please fill in your name, a valid email and a message.','err');return}
+  bt.disabled=true;say('Sending…');
+  try{const r=await fetch(FABLET_API_BASE.replace(/\/$/,'')+'/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+   if(!r.ok)throw 0;f.reset();say('Thanks, your message was sent. We’ll reply to the address you gave.','ok')}
+  catch(_){say('Your message could not be sent. Please try again in a moment.','err')}
+  bt.disabled=false})}
+
+/* timeline: what gets recorded per step */
+const TI={in:'<path d="M4 13h4l2 3h4l2-3h4M5 6l-1 7v5h16v-5l-1-7z"/>',plan:'<path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',search:'<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',proc:'<path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/>',out:'<path d="M6 3h8l4 4v14H6zM9 13l2 2 4-4"/>',done:'<path d="M5 12l4 4 10-10"/>'};
+const TL=[
+ ['in','Task received','input','Your request and its settings are saved first.',[['Input','The goal, files and options you sent'],['Agent','Which agent picked it up'],['Rules','Tool access and limits for this run']]],
+ ['plan','Planning','model','The model decides how to break the goal down.',[['Prompt','Exactly what the model saw'],['Plan','The steps it chose, in order'],['Model','Which model and settings']]],
+ ['search','Searching sources','tool','The agent looks things up on the web and in your docs.',[['Tool call','Tool name and arguments'],['Results','What came back, with sources'],['Permissions','Which network rules applied']]],
+ ['proc','Processing','code','Raw material becomes something usable.',[['Code','Any script the agent ran'],['Files','Tables and files it produced'],['Errors','What failed and any retries']]],
+ ['out','Writing the result','output','The answer is written and checked against your format.',[['Output','The result itself'],['Schema check','Whether it matched your format'],['Model','Which model wrote it']]],
+ ['done','Finished','done','The run closes and the sandbox is wiped.',[['Status','Finished, failed or stopped'],['Totals','Time, tool calls and cost'],['Artifacts','Everything kept for review']]]];
+const rt=$('#rt');
+rt.innerHTML=TL.map((t,i)=>`<li class="${t[0]==='done'?'done':''}" data-i="${i}"><span class="ico"><svg viewBox="0 0 24 24">${TI[t[0]]}</svg></span><button aria-expanded="false"><span class="top"><span class="t">${t[1]}</span><span class="ty">${t[2]}</span></span><span class="sub" style="display:block">${t[3]}</span></button><div class="rec"><div><div class="g">${t[4].map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span></div>`).join('')}</div></div></div></li>`).join('');
+const showTL=i=>$$('#rt li').forEach(li=>{const on=+li.dataset.i===i;li.classList.toggle('cur',on);li.querySelector('button').setAttribute('aria-expanded',on)});
+rt.addEventListener('click',e=>{const li=e.target.closest('li');if(li&&e.target.closest('button'))showTL(li.classList.contains('cur')?-1:+li.dataset.i)});showTL(2);
+
+/* orchestration */
+const OA=[['Orchestrator Agent','plans · delegates','Splits the goal into pieces and decides who does what.'],['Research Agent','web · kb','Finds sources on the web and in your docs, then passes them to the Data agent.'],['Coding Agent','python · shell','Writes the code that does the actual analysis.'],['Data Agent','extract · clean','Cleans up what was found and turns it into tables the Coding agent can use.'],['Execution Agent','run · verify','Runs the script in a sandbox and checks the result matches your format.'],['Final Output','consolidated','Everything gets merged into one report.']];
+const og=$('#og');
+og.innerHTML=`<div class="oc"><button class="on" data-a="0"><b>${OA[0][0]}</b><small>${OA[0][1]}</small><span class="ost"><span class="dot"></span><span>idle</span></span></button></div><div class="oc ol" id="ol1"><svg preserveAspectRatio="none" viewBox="0 0 100 30"><path d="M50 0V12M12.5 12H87.5M12.5 12V30M37.5 12V30M62.5 12V30M87.5 12V30" vector-effect="non-scaling-stroke"/></svg></div>`+[1,2,3,4].map(i=>`<button class="on" data-a="${i}"><b>${OA[i][0]}</b><small>${OA[i][1]}</small><span class="ost"><span class="dot"></span><span>idle</span></span></button>`).join('')+`<div class="oc ol" id="ol2"><svg preserveAspectRatio="none" viewBox="0 0 100 30"><path d="M12.5 0V18M37.5 0V18M62.5 0V18M87.5 0V18M12.5 18H87.5M50 18V30" vector-effect="non-scaling-stroke"/></svg></div><div class="oc"><button class="on" data-a="5"><b>${OA[5][0]}</b><small>${OA[5][1]}</small><span class="ost"><span class="dot"></span><span>waiting</span></span></button></div>`;
+const setA=(i,c,l)=>{const b=og.querySelector(`[data-a="${i}"]`);b.classList.remove('act','ok');if(c)b.classList.add(c);b.querySelector('.ost span:last-child').textContent=l};
+const oi=$('#oi');
+og.addEventListener('click',e=>{const b=e.target.closest('.on');if(!b)return;$$('.on').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const a=OA[b.dataset.a];oi.innerHTML=`<span style="color:var(--ink)">${a[0]}</span> — ${a[2]}`});
+const AK=['orchestrator','research','coding','data','execution','output'];
+const orun=$('#orun');let running=false;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=s=>oi.innerHTML=s;
+const paint=ag=>AK.forEach((k,i)=>{const v=String((ag||{})[k]||(i===5?'waiting':'idle'));const c=/done|ok|complete/i.test(v)?'ok':/fail|error/i.test(v)?'err':/idle|wait|queue/i.test(v)?'':'act';setA(i,c,v)});
+const lines=on=>{$('#ol1').classList.toggle('live',on);$('#ol2').classList.toggle('live',on)};
+const ORCH_LIVE=false;
+if(!ORCH_LIVE){orun.disabled=true;orun.title='Preview: not live yet';L('Preview of an upcoming feature. Tap an agent to see what it will do.')}
+orun.addEventListener('click',async()=>{if(running||!ORCH_LIVE||!FABLET_API_BASE)return;running=true;orun.disabled=true;orun.textContent='Running…';paint({});lines(true);L('Starting run…');
+ const base=FABLET_API_BASE.replace(/\/$/,'');
+ try{const r=await fetch(`${base}/workflows/quarterly-report/runs`,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'include'});
+  if(!r.ok)throw new Error(`Could not start the run (HTTP ${r.status}).`);
+  const {id}=await r.json();if(!id)throw new Error('The API did not return a run id.');
+  for(;;){await new Promise(res=>setTimeout(res,1500));
+   const q=await fetch(`${base}/runs/${encodeURIComponent(id)}`,{credentials:'include'});if(!q.ok)throw new Error(`Lost track of the run (HTTP ${q.status}).`);
+   const d=await q.json();paint(d.agents);if(d.message)L(esc(d.message));
+   if(/done|complete/i.test(d.status)){L(`<span style="color:var(--ok)">✓</span> ${esc(d.message||'Run finished.')}`);break}
+   if(/fail|error/i.test(d.status)){L(`<span style="color:var(--err)">✕</span> ${esc(d.message||'Run failed.')}`);break}}
+ }catch(err){L(`<span style="color:var(--err)">✕</span> ${esc(err.message||'Something went wrong.')}`)}
+ lines(false);running=false;orun.disabled=false;orun.textContent='Run workflow'});
+
+/* evaluation: what is scored */
+const EI={done:'<path d="M5 12l4 4 10-10"/>',time:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',tool:'<path d="M14 6l4 4-8 8H6v-4z"/>',err:'<path d="M12 4l9 16H3zM12 10v4M12 17v.5"/>',res:'<path d="M4 18V10M10 18V6M16 18v-5M22 18H2"/>',q:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>'};
+const EM=[['done','Task completion','Did it finish what it was asked to do?'],['time','Execution time','How long the run took, start to finish.'],['tool','Tool efficiency','Calls needed, and how many were wasted.'],['err','Errors','What failed, how often, and if it recovered.'],['res','Resource usage','Compute, tokens and cost per run.'],['q','Output quality','How good the result was against your rubric.']];
+$('#evm').innerHTML=EM.map((m,i)=>`<div class="edc"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${m[1]}</h3><p>${m[2]}</p></div>`).join('');
+
+/* use cases */
+const UC=[['Support','A customer asks something your docs already answer.','Fablet searches your help docs, writes the reply and shows which article it came from, ready for your team or your app to send.'],['Internal Q&A','Your team keeps asking where things are.','It answers questions from your handbooks, wikis and files, with a link back to the source every time.'],['Operations','Answering means checking three systems.','It calls your order, billing or inventory APIs, puts the facts together and returns one clear answer.'],['Research','You need a summary of many documents.','It reads across your files, pulls out what matters and returns a structured summary with sources.'],['Data','Messy text needs to become clean records.','It turns emails, notes or forms into the exact fields your database expects, checked against your schema.'],['Automation','A process needs a bit of judgement in the middle.','Your app sends Fablet the task, follows its live events, and gets back a result your code can act on.']];
+$('#ucl').innerHTML=UC.map((u,i)=>`<li><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${u[0]}</h3><p><b>${u[1]}</b> ${u[2]}</p></li>`).join('');
+
+/* faq */
+const FQ=[['What is Fablet?','A platform that connects leading AI models to your own APIs and documents. You send a task through one API, follow it live, and get back a result in the format you need.'],
+ ['Which AI models can I use?','Models from OpenAI, Anthropic, Google Gemini and many more, all reached through OpenRouter. You use your OpenRouter key and pick a model for each task.'],
+ ['Can it use my own APIs?','Yes. You register an internal API as a tool with a name and an input shape. The model calls it when it needs to, and your credentials stay on your server.'],
+ ['Can it answer from my documents?','Yes. Point Fablet at your documents and files. It searches them while it works, and every answer shows which source it came from.'],
+ ['How do I follow a task while it runs?','Each task streams live events, so your app can show progress, keep a log, or react as soon as something happens.'],
+ ['Can I control the shape of the answer?','Yes. Give a schema and the result is checked against it before it reaches your code.'],
+ ['Can I build my own agents or multi-agent workflows?','Not yet. Custom agents, multi-agent workflows, sandboxes, approvals and run history are on our roadmap.']];
+$('#fqs').innerHTML=FQ.map(q=>`<details><summary>${q[0]}<i></i></summary><p class="a">${q[1]}</p></details>`).join('');
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
