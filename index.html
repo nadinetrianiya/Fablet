@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 2026-12-20 00:55 -->
+<!-- build: 2026-12-20 01:20 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -488,11 +488,27 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 .rmn{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--run);border:1px solid rgba(242,193,78,.3);border-radius:999px;padding:6px 12px;margin-bottom:18px}
 @media(max-width:900px){.rml{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.rml{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section id="orchestration">
+  <div class="wrap split">
+    <div class="rv">
+      <span class="pvw live">Live · real agents</span>
+      <h2>Split the work across agents.</h2>
+      <p class="lede">Give each agent one job. The orchestrator splits your goal, two agents research it in parallel from the docs and tools, a writer drafts the result and a reviewer checks it.</p>
+      <p class="lede" style="margin-top:14px">Every agent is a real model call. Run it, then tap an agent to see exactly what it did.</p>
+    </div>
+    <div class="panel orc rv">
+      <div class="orh"><input id="ogoal" class="ogoal" maxlength="1000" value="Write a one-page brief on how a support team could use Fablet." aria-label="Goal for the agents"><button class="btn" id="orun" style="height:32px;font-size:12px">Run workflow</button></div>
+      <div class="og" id="og"></div>
+      <div class="oi" id="oi">Select an agent or run the workflow.</div>
+      <div class="oout" id="oout" hidden><div class="oom" id="oom"></div><div class="tab" id="oot"></div><div class="tsrc" id="oos" hidden></div></div>
+    </div>
+  </div>
+</section>
 <section id="roadmap">
   <div class="wrap">
     <div class="split" style="align-items:end">
       <div class="rv"><span class="rmn">Not available yet</span><h2>What we’re building next.</h2></div>
-      <p class="lede rv" style="margin:0">Everything above works today. These are the next things on our list, and the previews below show how some of them will work. None of them are live yet.</p>
+      <p class="lede rv" style="margin:0">Everything above works today, including the multi-agent workflow. These are the next things on our list, and the previews below show how some of them will work. None of them are live yet.</p>
     </div>
     <ol class="rml rv"><li><span class="rmd"></span><div><b>Custom agents</b><p>Create agents with their own instructions, model and tools.</p></div></li><li><span class="rmd"></span><div><b>Run timeline</b><p>A step-by-step record of every task: prompts, tool calls and results.</p></div></li><li><span class="rmd"></span><div><b>Sandboxes</b><p>Each task in its own isolated space, wiped when it ends.</p></div></li><li><span class="rmd"></span><div><b>Approval steps</b><p>Sensitive actions pause until you say yes.</p></div></li><li><span class="rmd"></span><div><b>Code execution</b><p>Run scripts and tests as part of a task.</p></div></li><li><span class="rmd"></span><div><b>Custom workflows</b><p>Design your own teams of agents, beyond the built-in workflow.</p></div></li><li><span class="rmd"></span><div><b>Memory</b><p>Context that carries over between tasks.</p></div></li><li><span class="rmd"></span><div><b>Evaluation</b><p>Score runs and compare models side by side.</p></div></li><li><span class="rmd"></span><div><b>Limits</b><p>Time and cost caps per task.</p></div></li></ol>
   </div>
@@ -612,22 +628,7 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 .oi{margin-top:18px;border-top:1px solid var(--line);padding-top:14px;font:12px/1.7 var(--mono);color:var(--mut);min-height:62px}
 @media(max-width:600px){.og{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section id="orchestration">
-  <div class="wrap split">
-    <div class="rv">
-      <span class="pvw live">Live · real agents</span>
-      <h2>Split the work across agents.</h2>
-      <p class="lede">Give each agent one job. The orchestrator splits your goal, two agents research it in parallel from the docs and tools, a writer drafts the result and a reviewer checks it.</p>
-      <p class="lede" style="margin-top:14px">Every agent is a real model call. Run it, then tap an agent to see exactly what it did.</p>
-    </div>
-    <div class="panel orc rv">
-      <div class="orh"><input id="ogoal" class="ogoal" maxlength="1000" value="Write a one-page brief on how a support team could use Fablet." aria-label="Goal for the agents"><button class="btn" id="orun" style="height:32px;font-size:12px">Run workflow</button></div>
-      <div class="og" id="og"></div>
-      <div class="oi" id="oi">Select an agent or run the workflow.</div>
-      <div class="oout" id="oout" hidden><div class="oom" id="oom"></div><div class="tab" id="oot"></div><div class="tsrc" id="oos" hidden></div></div>
-    </div>
-  </div>
-</section>
+
 
 <!-- EVALUATION -->
 <style>
@@ -1073,7 +1074,7 @@ const FABLET_SIGNUP_URL='';
 if(FABLET_SIGNUP_URL){const s=document.createElement('a');s.className='btn pri';s.href=FABLET_SIGNUP_URL;s.textContent='Create your account';$('#gsa').prepend(s)}
 
 /* footer links open their section as its own page, without moving the main page */
-const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['try','Live demo'],['developers','Developers'],['roadmap','Roadmap'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['orchestration','Orchestration'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
+const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['try','Live demo'],['developers','Developers'],['orchestration','Orchestration'],['roadmap','Roadmap'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
 const pv=$('#pv'),pvb=$('#pvb'),pvt=$('#pvt');let pvCur=null,pvHome=null,pvLast=null,pvY=0;
 pvt.innerHTML=PAGES.map(([id,n])=>`<button type="button" data-v="${id}">${n}</button>`).join('');
 const putBack=()=>{if(pvCur&&pvHome){pvHome.parent.insertBefore(pvCur,pvHome.next)}pvCur=null;pvHome=null};
