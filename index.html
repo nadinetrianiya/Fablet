@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 2026-12-19 20:45 -->
+<!-- build: 2026-12-20 00:55 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -157,11 +157,11 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a>
     </nav>
     <span class="sp"></span>
-    <a class="hdl" href="#docs" data-view>Docs</a>
+    <a class="hdl" href="/docs">Docs</a>
     <button class="mt" id="mt" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 9h14M5 15h14"/></svg></button>
   </div>
   <div class="mm" id="mm">
-    <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it live</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a><a href="#docs" data-view>Docs</a>
+    <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it live</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a><a href="/docs">Docs</a>
   </div>
 </header>
 
@@ -319,10 +319,12 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
         <span class="tst" id="ts"><i></i><span>Checking connection…</span></span>
       </div>
       <textarea class="tryq" id="tq" maxlength="2000" placeholder="Ask anything, for example: Explain what an API is in two sentences."></textarea>
-      <div class="tryx" id="tx"><button type="button">Explain what an API is in two sentences.</button><button type="button">Write a polite reply to a late-delivery complaint.</button><button type="button">Give me 3 ideas to automate support tickets.</button><button type="button">Write a SQL query that counts orders per customer.</button><button type="button">Turn these notes into a short update: launch moved to Friday, all tests passing.</button><button type="button">Translate “Your order has shipped” into Spanish and French.</button></div>
+      <div class="tryx" id="tx"><button type="button">How do I call Fablet from my app?</button><button type="button">Which AI models are switched on right now?</button><button type="button">Explain what an API is in two sentences.</button><button type="button">Write a polite reply to a late-delivery complaint.</button><button type="button">Write a SQL query that counts orders per customer.</button><button type="button">Translate “Your order has shipped” into Spanish and French.</button></div>
+      <div class="tryo" id="to"><label class="tgl"><input type="checkbox" id="o-docs" checked><span></span>Search docs</label><label class="tgl"><input type="checkbox" id="o-tools" checked><span></span>Use tools</label><label class="tgl"><input type="checkbox" id="o-json"><span></span>JSON output</label></div>
+      <pre class="tsch" id="tsch" hidden><code>{ "summary": string, "priority": "low" | "medium" | "high", "tags": string[] }</code></pre>
       <div class="tryf"><span class="tcc"><span id="tc">0</span>/2000</span><button class="btn pri" id="tgo" disabled>Send <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
-      <div class="tra" id="ta" hidden><div class="tam" id="tam"></div><div class="tab" id="tab"></div></div>
-      <p class="tnote">Answers come from AI models and can be wrong. Don’t share passwords or private data here. There’s a limit on questions per hour.</p>
+      <div class="tra" id="ta" hidden><ol class="tsteps" id="tst"></ol><div class="tam" id="tam"></div><div class="tab" id="tab"></div><div class="tjs" id="tjs" hidden></div><div class="tsrc" id="tsrc" hidden></div></div>
+      <p class="tnote">Answers come from AI models and can be wrong. Don’t share passwords or private data here. There’s a limit on questions per hour. Everything you see, including the steps, comes from the same <a href="/docs#api" class="ilink">API</a> your apps use.</p>
     </div>
   </div>
 </section>
@@ -470,7 +472,7 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <p><b>Your own tools.</b> Wrap any internal API as a tool with a name, an input shape and the permissions it needs.</p>
       <p><b>Live events.</b> Every step streams out as it happens, so you can show progress, log it or react to it.</p>
       <p><b>Checked output.</b> Give a schema and results that don’t match it are caught before they reach you.</p>
-            <div class="ctas" style="margin-top:28px"><a class="btn pri" href="#docs" data-view>Read the docs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+            <div class="ctas" style="margin-top:28px"><a class="btn pri" href="/docs">Read the docs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
 </section>
@@ -492,7 +494,7 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <div class="rv"><span class="rmn">Not available yet</span><h2>What we’re building next.</h2></div>
       <p class="lede rv" style="margin:0">Everything above works today. These are the next things on our list, and the previews below show how some of them will work. None of them are live yet.</p>
     </div>
-    <ol class="rml rv"><li><span class="rmd"></span><div><b>Custom agents</b><p>Create agents with their own instructions, model and tools.</p></div></li><li><span class="rmd"></span><div><b>Run timeline</b><p>A step-by-step record of every task: prompts, tool calls and results.</p></div></li><li><span class="rmd"></span><div><b>Sandboxes</b><p>Each task in its own isolated space, wiped when it ends.</p></div></li><li><span class="rmd"></span><div><b>Approval steps</b><p>Sensitive actions pause until you say yes.</p></div></li><li><span class="rmd"></span><div><b>Code execution</b><p>Run scripts and tests as part of a task.</p></div></li><li><span class="rmd"></span><div><b>Multi-agent workflows</b><p>Several specialised agents working on one goal.</p></div></li><li><span class="rmd"></span><div><b>Memory</b><p>Context that carries over between tasks.</p></div></li><li><span class="rmd"></span><div><b>Evaluation</b><p>Score runs and compare models side by side.</p></div></li><li><span class="rmd"></span><div><b>Limits</b><p>Time and cost caps per task.</p></div></li></ol>
+    <ol class="rml rv"><li><span class="rmd"></span><div><b>Custom agents</b><p>Create agents with their own instructions, model and tools.</p></div></li><li><span class="rmd"></span><div><b>Run timeline</b><p>A step-by-step record of every task: prompts, tool calls and results.</p></div></li><li><span class="rmd"></span><div><b>Sandboxes</b><p>Each task in its own isolated space, wiped when it ends.</p></div></li><li><span class="rmd"></span><div><b>Approval steps</b><p>Sensitive actions pause until you say yes.</p></div></li><li><span class="rmd"></span><div><b>Code execution</b><p>Run scripts and tests as part of a task.</p></div></li><li><span class="rmd"></span><div><b>Custom workflows</b><p>Design your own teams of agents, beyond the built-in workflow.</p></div></li><li><span class="rmd"></span><div><b>Memory</b><p>Context that carries over between tasks.</p></div></li><li><span class="rmd"></span><div><b>Evaluation</b><p>Score runs and compare models side by side.</p></div></li><li><span class="rmd"></span><div><b>Limits</b><p>Time and cost caps per task.</p></div></li></ol>
   </div>
 </section>
 
@@ -613,15 +615,16 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 <section id="orchestration">
   <div class="wrap split">
     <div class="rv">
-      <span class="pvw">Preview · not live yet</span>
+      <span class="pvw live">Live · real agents</span>
       <h2>Split the work across agents.</h2>
-      <p class="lede">Give each agent one job. The orchestrator splits the goal, hands out the pieces, and stitches the results back together.</p>
-      <p class="lede" style="margin-top:14px">Tap an agent to see what it will do.</p>
+      <p class="lede">Give each agent one job. The orchestrator splits your goal, two agents research it in parallel from the docs and tools, a writer drafts the result and a reviewer checks it.</p>
+      <p class="lede" style="margin-top:14px">Every agent is a real model call. Run it, then tap an agent to see exactly what it did.</p>
     </div>
     <div class="panel orc rv">
-      <div class="orh"><span class="lab" style="text-transform:none;letter-spacing:0;font-size:12px">quarterly-report</span><button class="btn" id="orun" style="height:32px;font-size:12px">Run workflow</button></div>
+      <div class="orh"><input id="ogoal" class="ogoal" maxlength="1000" value="Write a one-page brief on how a support team could use Fablet." aria-label="Goal for the agents"><button class="btn" id="orun" style="height:32px;font-size:12px">Run workflow</button></div>
       <div class="og" id="og"></div>
       <div class="oi" id="oi">Select an agent or run the workflow.</div>
+      <div class="oout" id="oout" hidden><div class="oom" id="oom"></div><div class="tab" id="oot"></div><div class="tsrc" id="oos" hidden></div></div>
     </div>
   </div>
 </section>
@@ -739,27 +742,15 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 @media(max-width:900px){.dwrap{grid-template-columns:minmax(0,1fr);gap:24px}.dtoc{position:static;flex-direction:row;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:16px}.dtoc .lab2{width:100%;margin-left:0}.dtoc a{border:1px solid var(--line);border-radius:999px;padding:6px 12px}.dtoc a.cur{border-color:#7aa7ff}.dtoc .dapi{margin-top:0}}
 @media(max-width:600px){.pt{display:block;overflow-x:auto;white-space:nowrap}.pt td:last-child{white-space:normal;min-width:180px}}
 </style>
-<section id="docs" class="legal">
-  <div class="wrap dwrap">
-    <aside class="dtoc"><span class="lab2">Docs</span><a href="#doc-overview">Overview</a><a href="#doc-quickstart">Quick start</a><a href="#doc-models">Models and OpenRouter</a><a href="#doc-tools">Your APIs as tools</a><a href="#doc-knowledge">Answers from your docs</a><a href="#doc-events">Live events</a><a href="#doc-output">Output in your format</a><a href="#doc-api">Call Fablet from your app</a><a href="#doc-roadmap">What’s not available yet</a></aside>
-    <div class="dmain lg">
-      <h2>Fablet documentation</h2>
-      <p class="lu">How models, your APIs, your documents and the API fit together.</p>
-      <section class="dsec" id="doc-overview"><h3>Overview</h3><p>Fablet connects leading AI models to your own APIs and documents. You send a task through the API, follow it with live events, and get back a result checked against the format you asked for.</p></section><section class="dsec" id="doc-quickstart"><h3>Quick start</h3><ol class="dl"><li><b>Add your OpenRouter key.</b> One key reaches OpenAI, Anthropic, Google Gemini and more.</li><li><b>Register your APIs.</b> Add the services Fablet may call as tools.</li><li><b>Add your documents.</b> Point Fablet at the files it should search.</li><li><b>Send a task.</b> Call the API, follow the live events and use the result.</li></ol></section><section class="dsec" id="doc-models"><h3>Models and OpenRouter</h3><p>Every model is reached through OpenRouter. You use your own OpenRouter key, and usage is billed by OpenRouter to your account. Pick a model per task: a fast one for simple work and a stronger one where quality matters.</p><p>Keep your key on the server. Never put it in a web page.</p></section><section class="dsec" id="doc-tools"><h3>Your APIs as tools</h3><p>Register an internal service as a tool with a name, a short description and an input shape. When a task needs data or an action from that service, the model calls the tool and Fablet makes the request.</p><p>Credentials are added on your server when the call is made, so the model never sees them.</p></section><section class="dsec" id="doc-knowledge"><h3>Answers from your docs</h3><p>Point Fablet at your documents and files. While a task runs, it searches them for what it needs, and the result lists the sources it used so anyone can check them.</p></section><section class="dsec" id="doc-events"><h3>Live events</h3><p>Every task streams events while it runs: when it starts, when it calls a tool or searches your docs, and when it finishes. Use them to show progress in your app, keep a log, or react right away.</p></section><section class="dsec" id="doc-output"><h3>Output in your format</h3><p>Send a schema with your task and Fablet checks the result against it. Your code receives exactly the fields it expects, or a clear error if the result doesn’t fit.</p></section><section class="dsec" id="doc-api"><h3>Call Fablet from your app</h3><p>Your own apps and bots can use the same connection as the live demo, with higher limits. Send your access token in the <code>Authorization</code> header. The token is set by the site owner on the server and must never be put in a web page.</p><pre class="dcode"><code>curl https://fablet.run/api/ask \
-  -H "Authorization: Bearer YOUR_ACCESS_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{"prompt":"Summarise this ticket in one line","model":"MODEL_ID"}'</code></pre><p>The answer comes back as JSON: <code>{"answer": "...", "model": "...", "usage": {...}}</code>. Leave out <code>model</code> to use the default one, and add <code>system</code> to give the model standing instructions.</p><p>To see which models are switched on, send a plain <code>GET</code> to <code>/api/ask</code>. It returns the list of allowed model ids and the default, and never any keys.</p></section><section class="dsec" id="doc-roadmap"><h3>What’s not available yet</h3><p>Custom agents, multi-agent workflows, sandboxes, approval steps, code execution, memory, run history and evaluation are on the <a href="#roadmap" class="ilink">roadmap</a>.</p></section>
-    </div>
-  </div>
-</section>
+
 <section id="getting-started" class="legal">
   <div class="wrap lg">
     <h2>Get started with Fablet</h2>
     <p class="lu">Four steps from a fresh workspace to your first result.</p>
     <ol class="gs">
       <li><span class="n">01</span><div><h3>Add your OpenRouter key</h3><p>Every model in Fablet is reached through OpenRouter, so one key gives you OpenAI, Anthropic, Google Gemini and more.</p></div></li>
-      <li><span class="n">02</span><div><h3>Register your APIs</h3><p>Add the internal services Fablet may call as tools, each with a name and an input shape. Credentials stay on your server.</p></div></li>
-      <li><span class="n">03</span><div><h3>Add your documents</h3><p>Point Fablet at the docs and files it should search. Answers will cite where they came from.</p></div></li>
+      <li><span class="n">02</span><div><h3>Register your APIs</h3><p>List the APIs Fablet may call in tools.json, each with a name and an input shape. Keys stay in Cloudflare secrets.</p></div></li>
+      <li><span class="n">03</span><div><h3>Add your documents</h3><p>Add Markdown files to the knowledge folder. Answers cite the passages they came from.</p></div></li>
       <li><span class="n">04</span><div><h3>Send your first task</h3><p>Call the API with a task, a model and, if you like, a schema. Follow the live events and use the checked result in your app.</p></div></li>
     </ol>
     <div class="gsa" id="gsa"><a class="btn" href="#faq" data-view>Read the FAQ</a></div>
@@ -778,71 +769,8 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 @media(max-width:600px){.cf .btn{align-self:stretch}}
 </style>
 
-<section id="privacy" class="legal">
-  <div class="wrap lg">
-    <h2>Privacy Policy</h2>
-    <p class="lu">Last updated: 19 December 2026</p>
-    <p>This policy explains what information Fablet collects, why, and what you can do about it. “Fablet”, “we” and “us” mean <mark class="fill">Company legal name</mark>, <mark class="fill">business address</mark>.</p>
-    <h3>1. What we collect</h3>
-    <ul>
-      <li><b>Account details.</b> Your name, email address and login information.</li>
-      <li><b>What you send us.</b> Tasks, documents and files, tool settings, and the results Fablet produces for you.</li>
-      <li><b>Model provider keys.</b> The OpenRouter API key you add to reach AI models.</li>
-      <li><b>Usage and technical data.</b> Logs, IP address, browser and device type, and how you use the product, so we can keep it running and fix problems.</li>
-    </ul>
-    <h3>2. How we use it</h3>
-    <p>To run the service you asked for: process your tasks, call the tools and models you chose, and return results to you. We also use it to secure the service, prevent abuse, provide support, and tell you about important changes. We do not sell your personal information.</p>
-    <h3>3. AI model providers</h3>
-    <p>When a task runs, the content it needs is sent through OpenRouter to the model you selected, using your key. OpenRouter and the model provider handle it under their own terms and privacy policies, so please review theirs as well.</p>
-    <h3>4. Who we share it with</h3>
-    <p>Only with service providers that help us run Fablet (such as hosting and email), under agreements that protect your data; when the law requires it; or as part of a merger or sale of the business, in which case this policy continues to apply.</p>
-    <h3>5. How long we keep it</h3>
-    <p>We keep your data while your account is active. When you delete content or close your account, we delete it or make it anonymous, except where we must keep it longer to meet legal obligations or resolve disputes.</p>
-    <h3>6. Security</h3>
-    <p>We use reasonable technical and organisational measures to protect your data. No system is perfectly secure, so we can’t guarantee absolute security.</p>
-    <h3>7. Your rights</h3>
-    <p>Depending on where you live, including under Indonesia’s Personal Data Protection Law, you may have the right to access, correct, delete or export your personal data, and to withdraw consent. To make a request, contact us at <mark class="fill">how people can reach you (for example a support page)</mark>.</p>
-    <h3>8. Children</h3>
-    <p>Fablet is not meant for anyone under 18, and we don’t knowingly collect their data.</p>
-    <h3>9. Changes</h3>
-    <p>We may update this policy. If the changes are significant, we’ll let you know before they take effect.</p>
-    <h3>10. Contact</h3>
-    <p>Questions about privacy? Contact us at <mark class="fill">how people can reach you (for example a support page)</mark>.</p>
-  </div>
-</section>
-<section id="terms" class="legal">
-  <div class="wrap lg">
-    <h2>Terms of Service</h2>
-    <p class="lu">Last updated: 19 December 2026</p>
-    <p>These terms are an agreement between you and <mark class="fill">Company legal name</mark> (“Fablet”, “we”) for your use of Fablet. By using Fablet, you agree to them.</p>
-    <h3>1. Your account</h3>
-    <p>You must be at least 18 and give accurate information. You’re responsible for keeping your login secure and for everything that happens in your account.</p>
-    <h3>2. Your content and keys</h3>
-    <p>You own the content you put into Fablet and the results it produces for you. You give us permission to process it only as needed to run the service for you. You’re responsible for having the rights to anything you upload and for the model provider keys you add.</p>
-    <h3>3. Acceptable use</h3>
-    <p>Don’t use Fablet to break the law, harm others, send spam, attack other systems, get around security, or break the terms of the model providers you connect. We may suspend accounts that do.</p>
-    <h3>4. What Fablet does for you</h3>
-    <p>Fablet acts on your tasks with the tools and access you give it. AI can make mistakes, so review important results before relying on them. You are responsible for how the results and any actions taken through your tools are used.</p>
-    <h3>5. Third-party services</h3>
-    <p>Models and tools from other companies are governed by their own terms. We’re not responsible for their availability, output or charges.</p>
-    <h3>6. Fees</h3>
-    <p>If a plan has a fee, the price and billing terms are shown before you pay. Charges from model providers are billed by them to your own account.</p>
-    <h3>7. Changes and availability</h3>
-    <p>We keep improving Fablet and may change or remove features. We aim to keep the service running, but we can’t promise it will always be available or error-free.</p>
-    <h3>8. Ending</h3>
-    <p>You can stop using Fablet and close your account at any time. We may suspend or end access if you break these terms. Sections that by their nature should survive, like ownership and liability limits, still apply.</p>
-    <h3>9. Disclaimer</h3>
-    <p>Fablet is provided “as is” and “as available”, without warranties of any kind, to the extent the law allows.</p>
-    <h3>10. Limitation of liability</h3>
-    <p>To the extent the law allows, we aren’t liable for indirect or consequential losses, or for lost profits or data, and our total liability is limited to the amount you paid us in the 12 months before the claim.</p>
-    <h3>11. Governing law</h3>
-    <p>These terms are governed by the laws of <mark class="fill">country of governing law</mark>.</p>
-    <h3>12. Changes to these terms</h3>
-    <p>We may update these terms. If changes are significant, we’ll tell you before they take effect. Continuing to use Fablet means you accept them.</p>
-    <h3>13. Contact</h3>
-    <p>Questions about these terms? Contact us at <mark class="fill">how people can reach you (for example a support page)</mark>.</p>
-  </div>
-</section>
+
+
 
 <!-- FOOTER -->
 <style>
@@ -859,13 +787,13 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;font-size:14px}
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div class="fbr"><div><span class="brand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="cbL3" x1="3.34" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#5a6cff"/></linearGradient><linearGradient id="cbR3" x1="20.66" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#9a7bff"/><stop offset="1" stop-color="#6b4cff"/></linearGradient></defs><path class="cbt" d="M12 2L20.66 7L12 12L3.34 7Z" fill="#c9d8ff"/><path class="cbl" d="M3.34 7L12 12L12 22L3.34 17Z" fill="url(#cbL3)"/><path class="cbr" d="M20.66 7L12 12L12 22L20.66 17Z" fill="url(#cbR3)"/><path d="M12 12L3.34 7M12 12L20.66 7M12 12V22" stroke="#fff" stroke-opacity=".3" stroke-width=".5"/></svg>Fablet</span><p>Leading AI models, your APIs and your docs, behind one API.</p></div><div class="fbtns"><a class="btn pri" href="#docs">Read the docs <span aria-hidden="true">→</span></a><a class="btn" href="#faq">Read the FAQ</a></div></div>
+      <div class="fbr"><div><span class="brand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="cbL3" x1="3.34" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#5a6cff"/></linearGradient><linearGradient id="cbR3" x1="20.66" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#9a7bff"/><stop offset="1" stop-color="#6b4cff"/></linearGradient></defs><path class="cbt" d="M12 2L20.66 7L12 12L3.34 7Z" fill="#c9d8ff"/><path class="cbl" d="M3.34 7L12 12L12 22L3.34 17Z" fill="url(#cbL3)"/><path class="cbr" d="M20.66 7L12 12L12 22L20.66 17Z" fill="url(#cbR3)"/><path d="M12 12L3.34 7M12 12L20.66 7M12 12V22" stroke="#fff" stroke-opacity=".3" stroke-width=".5"/></svg>Fablet</span><p>Leading AI models, your APIs and your docs, behind one API.</p></div><div class="fbtns"><a class="btn pri" href="/docs">Read the docs <span aria-hidden="true">→</span></a><a class="btn" href="#faq">Read the FAQ</a></div></div>
       <div class="fgrp"><div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>Platform</h4><ul><li><a href="#models">Models</a></li><li><a href="#features">Tools</a></li><li><a href="#how">How it works</a></li></ul></div>
-      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Product</h4><ul><li><a href="#use-cases">Use cases</a></li><li><a href="#try">Live demo</a></li><li><a href="#roadmap">Roadmap</a></li></ul></div>
-      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Previews</h4><ul><li><a href="#platform">Timeline</a></li><li><a href="#environments">Sandbox</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#evaluation">Evaluation</a></li></ul></div>
-      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>Developers</h4><ul><li><a href="#docs">Docs</a></li><li><a href="#developers">API and tools</a></li></ul></div>
+      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Product</h4><ul><li><a href="#use-cases">Use cases</a></li><li><a href="#try">Live demo</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#roadmap">Roadmap</a></li></ul></div>
+      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Previews</h4><ul><li><a href="#platform">Timeline</a></li><li><a href="#environments">Sandbox</a></li><li><a href="#evaluation">Evaluation</a></li></ul></div>
+      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>Developers</h4><ul><li><a href="/docs">Docs</a></li><li><a href="#developers">API and tools</a></li></ul></div>
       <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Help</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#getting-started">Getting started</a></li></ul></div>
-      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg>Legal</h4><ul><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms of Service</a></li></ul></div></div>
+      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg>Legal</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li></ul></div></div>
     </div>
     <div class="fb2"><span>© 2026 Fablet</span><span class="fchip"><i></i>Models via OpenRouter</span></div>
     <div class="fwmw"><div class="fwm fwmg" aria-hidden="true">Fablet</div><div class="fwm" aria-hidden="true">Fablet</div></div>
@@ -1078,6 +1006,47 @@ header .brand svg .cbt{animation:cubeTop 4s ease-in-out infinite}
 @media (prefers-reduced-motion:reduce){header .brand svg,header .brand svg .cbt{animation:none}}
 .dcode{background:rgba(0,0,0,.45);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow:auto;margin-top:12px}.dcode code{font:13px/1.6 var(--mono);color:#cfe0ff;white-space:pre}.dsec p code{font:13px var(--mono);background:rgba(255,255,255,.06);padding:1px 6px;border-radius:6px}
 @media(max-width:600px){.tryx{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-16px;margin-right:-16px;padding:2px 16px 4px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 24px),transparent)}.tryx::-webkit-scrollbar{display:none}.tryx button{flex:none;white-space:nowrap}}
+
+/* live demo v2: options, steps, sources, checked JSON */
+.tryo{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px}
+.tgl{display:inline-flex;align-items:center;gap:9px;font-size:13.5px;color:var(--mut);cursor:pointer;user-select:none}
+.tgl input{position:absolute;opacity:0;pointer-events:none}
+.tgl span{width:34px;height:20px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid var(--line2);position:relative;transition:background .2s,border-color .2s}
+.tgl span::after{content:"";position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#bbb;transition:transform .2s,background .2s}
+.tgl input:checked+span{background:rgba(122,167,255,.35);border-color:rgba(122,167,255,.7)}
+.tgl input:checked+span::after{transform:translateX(14px);background:#fff}
+.tgl input:focus-visible+span{outline:2px solid #7aa7ff;outline-offset:2px}
+.tsch{margin-top:12px;background:rgba(0,0,0,.4);border:1px dashed var(--line2);border-radius:10px;padding:10px 12px;overflow:auto}
+.tsch code{font:12.5px var(--mono);color:#cfe0ff;white-space:pre-wrap}
+.tsteps{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:6px}
+.tsteps li{display:flex;align-items:center;gap:8px;font:12.5px var(--mono);color:var(--mut);animation:stepin .35s ease both}
+.tsteps li i{width:16px;height:16px;border-radius:50%;flex:none;display:grid;place-items:center;font-style:normal;font-size:10px;background:rgba(122,167,255,.18);color:#9cc0ff}
+.tsteps li.ok i{background:rgba(94,224,170,.18);color:#5ee0aa}
+.tsteps li.bad i{background:rgba(242,193,78,.18);color:#f2c14e}
+.tsteps li b{color:var(--ink);font-weight:500}
+@keyframes stepin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.tjs{margin-top:12px}
+.tjs .tv{display:inline-flex;align-items:center;gap:6px;font:12px var(--mono);padding:4px 10px;border-radius:999px;margin-bottom:8px}
+.tjs .tv.ok{color:#5ee0aa;background:rgba(94,224,170,.1);border:1px solid rgba(94,224,170,.35)}
+.tjs .tv.bad{color:#f2c14e;background:rgba(242,193,78,.1);border:1px solid rgba(242,193,78,.35)}
+.tjs pre{background:rgba(0,0,0,.45);border:1px solid var(--line);border-radius:12px;padding:12px 14px;overflow:auto;margin:0}
+.tjs pre code{font:13px/1.55 var(--mono);color:#cfe0ff;white-space:pre}
+.tsrc{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12.5px;color:var(--dim)}
+.tsrc a{display:inline-flex;gap:6px;align-items:center;padding:5px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--ink);font-size:12.5px;background:rgba(255,255,255,.03)}
+.tsrc a b{font:11px var(--mono);color:#9cc0ff}
+.tcur::after{content:"▍";color:#9cc0ff;animation:blink 1s steps(2) infinite;margin-left:1px}
+@keyframes blink{50%{opacity:0}}
+
+/* orchestration live */
+.pvw.live{color:#5ee0aa;border-color:rgba(94,224,170,.45);background:rgba(94,224,170,.08)}
+.pvw.live::before{background:#5ee0aa!important}
+.ogoal{flex:1;min-width:0;margin-right:10px;background:rgba(0,0,0,.35);border:1px solid var(--line2);border-radius:8px;color:var(--ink);font:13px var(--sans);padding:7px 10px;outline:none}
+.ogoal:focus{border-color:rgba(122,167,255,.6)}
+#og .on.err{border-color:rgba(242,193,78,.5)}#og .on.err .dot{background:#f2c14e}
+.oio{margin-top:8px;color:var(--mut);font-size:13.5px;line-height:1.6;max-height:220px;overflow:auto}
+.oout{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.oom{font:12px var(--mono);color:var(--dim);margin-bottom:10px}.oom b{color:#9cc0ff;font-weight:500}
+.oout .tab{font-size:14.5px;line-height:1.7;color:var(--ink)}
 </style>
 <div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="Section">
   <div class="pvh"><div class="wrap">
@@ -1104,7 +1073,7 @@ const FABLET_SIGNUP_URL='';
 if(FABLET_SIGNUP_URL){const s=document.createElement('a');s.className='btn pri';s.href=FABLET_SIGNUP_URL;s.textContent='Create your account';$('#gsa').prepend(s)}
 
 /* footer links open their section as its own page, without moving the main page */
-const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['try','Live demo'],['developers','Developers'],['roadmap','Roadmap'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['orchestration','Orchestration (preview)'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
+const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['try','Live demo'],['developers','Developers'],['roadmap','Roadmap'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['orchestration','Orchestration'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
 const pv=$('#pv'),pvb=$('#pvb'),pvt=$('#pvt');let pvCur=null,pvHome=null,pvLast=null,pvY=0;
 pvt.innerHTML=PAGES.map(([id,n])=>`<button type="button" data-v="${id}">${n}</button>`).join('');
 const putBack=()=>{if(pvCur&&pvHome){pvHome.parent.insertBefore(pvCur,pvHome.next)}pvCur=null;pvHome=null};
@@ -1225,31 +1194,42 @@ const showTL=i=>$$('#rt li').forEach(li=>{const on=+li.dataset.i===i;li.classLis
 rt.addEventListener('click',e=>{const li=e.target.closest('li');if(li&&e.target.closest('button'))showTL(li.classList.contains('cur')?-1:+li.dataset.i)});showTL(2);
 
 /* orchestration */
-const OA=[['Orchestrator Agent','plans · delegates','Splits the goal into pieces and decides who does what.'],['Research Agent','web · kb','Finds sources on the web and in your docs, then passes them to the Data agent.'],['Coding Agent','python · shell','Writes the code that does the actual analysis.'],['Data Agent','extract · clean','Cleans up what was found and turns it into tables the Coding agent can use.'],['Execution Agent','run · verify','Runs the script in a sandbox and checks the result matches your format.'],['Final Output','consolidated','Everything gets merged into one report.']];
+const OA=[['Orchestrator Agent','plans · delegates','Splits your goal into two research questions and hands them out.'],['Research Agent','docs · tools','Answers the first question from the docs and any tools it needs.'],['Analyst Agent','docs · tools','Answers the second question at the same time, in parallel.'],['Writer Agent','drafts · streams','Turns both findings into one result, word by word, keeping the citations.'],['Reviewer Agent','checks · scores','Checks the draft against the findings and gives it a score.'],['Final Output','consolidated','The approved result, with its sources.']];
 const og=$('#og');
 og.innerHTML=`<div class="oc"><button class="on" data-a="0"><b>${OA[0][0]}</b><small>${OA[0][1]}</small><span class="ost"><span class="dot"></span><span>idle</span></span></button></div><div class="oc ol" id="ol1"><svg preserveAspectRatio="none" viewBox="0 0 100 30"><path d="M50 0V12M12.5 12H87.5M12.5 12V30M37.5 12V30M62.5 12V30M87.5 12V30" vector-effect="non-scaling-stroke"/></svg></div>`+[1,2,3,4].map(i=>`<button class="on" data-a="${i}"><b>${OA[i][0]}</b><small>${OA[i][1]}</small><span class="ost"><span class="dot"></span><span>idle</span></span></button>`).join('')+`<div class="oc ol" id="ol2"><svg preserveAspectRatio="none" viewBox="0 0 100 30"><path d="M12.5 0V18M37.5 0V18M62.5 0V18M87.5 0V18M12.5 18H87.5M50 18V30" vector-effect="non-scaling-stroke"/></svg></div><div class="oc"><button class="on" data-a="5"><b>${OA[5][0]}</b><small>${OA[5][1]}</small><span class="ost"><span class="dot"></span><span>waiting</span></span></button></div>`;
-const setA=(i,c,l)=>{const b=og.querySelector(`[data-a="${i}"]`);b.classList.remove('act','ok');if(c)b.classList.add(c);b.querySelector('.ost span:last-child').textContent=l};
-const oi=$('#oi');
-og.addEventListener('click',e=>{const b=e.target.closest('.on');if(!b)return;$$('.on').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const a=OA[b.dataset.a];oi.innerHTML=`<span style="color:var(--ink)">${a[0]}</span> — ${a[2]}`});
-const AK=['orchestrator','research','coding','data','execution','output'];
-const orun=$('#orun');let running=false;
+const AK=['orchestrator','research','analyst','writer','reviewer','output'];
+const setA=(i,c,l)=>{const b=og.querySelector(`[data-a="${i}"]`);b.classList.remove('act','ok','err');if(c)b.classList.add(c);b.querySelector('.ost span:last-child').textContent=l};
+const oi=$('#oi'),oout=$('#oout'),oom=$('#oom'),oot=$('#oot'),oos=$('#oos'),ogoal=$('#ogoal');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const omd=t=>esc(t).replace(/^#{1,3} (.+)$/gm,'<b>$1</b>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>').replace(/^\s*[-*] (.+)$/gm,'• $1').replace(/\n{2,}/g,'<br><br>').replace(/\n/g,'<br>');
+const AO={};
+og.addEventListener('click',e=>{const b=e.target.closest('.on');if(!b)return;$$('#og .on').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const i=+b.dataset.a,a=OA[i],o=AO[AK[i]];
+ oi.innerHTML=o?`<span style="color:var(--ink)">${a[0]}</span><div class="oio">${omd(o)}</div>`:`<span style="color:var(--ink)">${a[0]}</span> — ${a[2]}`});
+const orun=$('#orun');let running=false;
 const L=s=>oi.innerHTML=s;
-const paint=ag=>AK.forEach((k,i)=>{const v=String((ag||{})[k]||(i===5?'waiting':'idle'));const c=/done|ok|complete/i.test(v)?'ok':/fail|error/i.test(v)?'err':/idle|wait|queue/i.test(v)?'':'act';setA(i,c,v)});
 const lines=on=>{$('#ol1').classList.toggle('live',on);$('#ol2').classList.toggle('live',on)};
-const ORCH_LIVE=false;
-if(!ORCH_LIVE){orun.disabled=true;orun.title='Preview: not live yet';L('Preview of an upcoming feature. Tap an agent to see what it will do.')}
-orun.addEventListener('click',async()=>{if(running||!ORCH_LIVE||!FABLET_API_BASE)return;running=true;orun.disabled=true;orun.textContent='Running…';paint({});lines(true);L('Starting run…');
- const base=FABLET_API_BASE.replace(/\/$/,'');
- try{const r=await fetch(`${base}/workflows/quarterly-report/runs`,{method:'POST',headers:{'Content-Type':'application/json'},credentials:'include'});
-  if(!r.ok)throw new Error(`Could not start the run (HTTP ${r.status}).`);
-  const {id}=await r.json();if(!id)throw new Error('The API did not return a run id.');
-  for(;;){await new Promise(res=>setTimeout(res,1500));
-   const q=await fetch(`${base}/runs/${encodeURIComponent(id)}`,{credentials:'include'});if(!q.ok)throw new Error(`Lost track of the run (HTTP ${q.status}).`);
-   const d=await q.json();paint(d.agents);if(d.message)L(esc(d.message));
-   if(/done|complete/i.test(d.status)){L(`<span style="color:var(--ok)">✓</span> ${esc(d.message||'Run finished.')}`);break}
-   if(/fail|error/i.test(d.status)){L(`<span style="color:var(--err)">✕</span> ${esc(d.message||'Run failed.')}`);break}}
- }catch(err){L(`<span style="color:var(--err)">✕</span> ${esc(err.message||'Something went wrong.')}`)}
+const reset=()=>{AK.forEach((k,i)=>{setA(i,'',i===5?'waiting':'idle');delete AO[k]})};
+const flowBase=(typeof FABLET_API_BASE==='string')?FABLET_API_BASE:'';
+if(!flowBase){orun.disabled=true;orun.title='Runs on the live site';L('The agents run on the live site (fablet.run). Tap an agent to see what it does.')}
+orun.addEventListener('click',async()=>{const goal=ogoal.value.trim();if(running||!flowBase)return;if(goal.length<5){L('Describe the goal in a few words first.');return}
+ running=true;orun.disabled=true;orun.textContent='Running…';reset();lines(true);L('Starting the agents…');oout.hidden=false;oom.textContent='Waiting for the writer…';oot.innerHTML='';oos.hidden=true;oos.innerHTML='';
+ let text='',raf=0;const t0=performance.now();
+ try{const r=await fetch(flowBase+'/workflow',{method:'POST',headers:{'Content-Type':'application/json',Accept:'text/event-stream'},body:JSON.stringify({goal})});
+  if(!r.ok||!r.body){const d=await r.json().catch(()=>({}));throw new Error(d.error||('Could not start the run (HTTP '+r.status+').'))}
+  const rd=r.body.getReader(),dec=new TextDecoder();let buf='';
+  const on=(ev,d)=>{
+   if(ev==='agent'){const i=AK.indexOf(d.id);if(i<0)return;setA(i,d.status==='done'?'ok':d.status==='error'?'err':'act',d.status==='working'?'working':d.status==='done'?'done':'needs review');if(d.output)AO[d.id]=d.output;L(`<span style="color:var(--ink)">${esc(OA[i][0])}</span> · ${esc(d.note||'')}`)}
+   else if(ev==='plan'){AO.orchestrator=d.questions.map((q,i)=>(i+1)+'. '+q).join('\n')}
+   else if(ev==='delta'){text+=d.text;oom.textContent='Writer Agent · streaming';if(!raf)raf=requestAnimationFrame(()=>{raf=0;oot.innerHTML=omd(text)})}
+   else if(ev==='review'){AO.reviewer=`Score ${d.score}/10 · ${d.ok?'approved':'not approved'}\n${d.notes}`}
+   else if(ev==='done'){const sec=((performance.now()-t0)/1000).toFixed(1),tok=d.usage&&d.usage.total_tokens;oom.innerHTML=`<b>${esc(d.model||'')}</b> · ${sec}s${tok?' · '+tok+' tokens':''}`;AO.output=text;
+    if(d.sources&&d.sources.length){oos.hidden=false;oos.innerHTML='<span>Sources</span>'+d.sources.map(s=>`<a href="/docs#${esc(s.id)}"><b>[${s.n}]</b>${esc(s.title)}</a>`).join('')}
+    L(`<span style="color:var(--ok)">✓</span> Run finished. Tap any agent to see what it did.`)}
+   else if(ev==='error')throw new Error(d.error||'Something went wrong.')};
+  for(;;){const {done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});let i;
+   while((i=buf.indexOf('\n\n'))>=0){const blk=buf.slice(0,i);buf=buf.slice(i+2);const em=blk.match(/^event: (.+)$/m),dm=blk.match(/^data: (.*)$/m);if(em&&dm){let d;try{d=JSON.parse(dm[1])}catch(_){continue}on(em[1].trim(),d)}}}
+  oot.innerHTML=omd(text);
+ }catch(err){L(`<span style="color:var(--err)">✕</span> ${esc(err.message||'Something went wrong.')}`);AK.forEach((k,i)=>{const b=og.querySelector(`[data-a="${i}"]`);if(b.classList.contains('act'))setA(i,'err','stopped')})}
  lines(false);running=false;orun.disabled=false;orun.textContent='Run workflow'});
 
 /* evaluation: what is scored */
@@ -1263,12 +1243,12 @@ $('#ucl').innerHTML=UC.map((u,i)=>`<li><span class="n">${String(i+1).padStart(2,
 
 /* faq */
 const FQ=[['What is Fablet?','A platform that connects leading AI models to your own APIs and documents. You send a task through one API, follow it live, and get back a result in the format you need.'],
- ['Which AI models can I use?','Models from OpenAI, Anthropic, Google Gemini and many more, all reached through OpenRouter. You use your OpenRouter key and pick a model for each task.'],
- ['Can it use my own APIs?','Yes. You register an internal API as a tool with a name and an input shape. The model calls it when it needs to, and your credentials stay on your server.'],
- ['Can it answer from my documents?','Yes. Point Fablet at your documents and files. It searches them while it works, and every answer shows which source it came from.'],
- ['How do I follow a task while it runs?','Each task streams live events, so your app can show progress, keep a log, or react as soon as something happens.'],
- ['Can I control the shape of the answer?','Yes. Give a schema and the result is checked against it before it reaches your code.'],
- ['Can I build my own agents or multi-agent workflows?','Not yet. Custom agents, multi-agent workflows, sandboxes, approvals and run history are on our roadmap.']];
+ ['Which AI models can I use?','Any model on OpenRouter, including OpenAI, Anthropic and Google Gemini. The server owner switches models on with their own OpenRouter key, and each request can pick one of them. The live demo shows which ones are on right now.'],
+ ['Can it use my own APIs?','Yes. Each API is listed in tools.json with a name, a description and an input schema. The model calls it when it needs to, and any keys stay in Cloudflare secrets. Ask the live demo “Which AI models are switched on right now?” to watch a real tool call.'],
+ ['Can it answer from my documents?','Yes. Put Markdown files in the knowledge folder. Fablet searches them for each question and every answer lists the passages it used. The live demo answers from Fablet’s own docs, so you can check the sources yourself.'],
+ ['How do I follow a task while it runs?','Send stream: true and you receive every step as an event while it happens: documents found, tool calls, tool results, then the answer word by word.'],
+ ['Can I control the shape of the answer?','Yes. Send a JSON Schema and the result is validated against it. If it doesn’t match, Fablet asks the model to fix it once, then tells you whether the final result is valid. Turn on “JSON output” in the live demo to try it.'],
+ ['Can several agents work on one goal?','Yes. The built-in workflow runs five real agents: an orchestrator plans, two agents research in parallel, a writer drafts and a reviewer checks and scores the result. Try it in the Orchestration section. Designing your own agents and workflows, sandboxes, approvals and run history are still on the roadmap.']];
 $('#fqs').innerHTML=FQ.map(q=>`<details><summary>${q[0]}<i></i></summary><p class="a">${q[1]}</p></details>`).join('');
 }
 
@@ -1385,11 +1365,13 @@ $('#fqs').innerHTML=FQ.map(q=>`<details><summary>${q[0]}<i></i></summary><p clas
  if(document.readyState==='complete')go();else addEventListener('load',go);
 })();
 
-/* ===== live demo: real calls to /api/ask ===== */
-(()=>{const $i=id=>document.getElementById(id);const tm=$i('tm'),ts=$i('ts'),tq=$i('tq'),tgo=$i('tgo'),ta=$i('ta'),tam=$i('tam'),tab=$i('tab'),tc=$i('tc'),tx=$i('tx');if(!tm||!tq)return;
+/* ===== live demo: real calls to /api/ask (live events) ===== */
+(()=>{const $i=id=>document.getElementById(id);const tm=$i('tm'),ts=$i('ts'),tq=$i('tq'),tgo=$i('tgo'),ta=$i('ta'),tam=$i('tam'),tab=$i('tab'),tc=$i('tc'),tx=$i('tx'),tst=$i('tst'),tjs=$i('tjs'),tsrc=$i('tsrc'),tsch=$i('tsch');if(!tm||!tq)return;
+ const oD=$i('o-docs'),oT=$i('o-tools'),oJ=$i('o-json');
+ const SCHEMA={type:'object',properties:{summary:{type:'string'},priority:{type:'string',enum:['low','medium','high']},tags:{type:'array',items:{type:'string'}}},required:['summary','priority','tags']};
  const base=(typeof FABLET_API_BASE==='string')?FABLET_API_BASE:'';let ready=false,busy=false;
  const status=(cls,txt)=>{ts.className='tst '+cls;ts.querySelector('span').textContent=txt};
- const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const inl=t=>esc(t).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
  const md=t=>{const out=[];const parts=t.split(/```[a-zA-Z0-9]*\n?/);parts.forEach((p,i)=>{if(i%2){out.push('<pre><code>'+esc(p.replace(/\n$/,''))+'</code></pre>');return}
    p.split(/\n{2,}/).forEach(b=>{b=b.trim();if(!b)return;const ls=b.split('\n');if(ls.every(l=>/^\s*([-*•]|\d+[.)])\s+/.test(l)))out.push('<ul>'+ls.map(l=>'<li>'+inl(l.replace(/^\s*([-*•]|\d+[.)])\s+/,''))+'</li>').join('')+'</ul>');else out.push('<p>'+ls.map(inl).join('<br>')+'</p>')})});return out.join('')};
@@ -1397,23 +1379,42 @@ $('#fqs').innerHTML=FQ.map(q=>`<details><summary>${q[0]}<i></i></summary><p clas
  tq.addEventListener('input',sync);
  tq.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.metaKey||e.ctrlKey)){e.preventDefault();send()}});
  tx.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tq.value=b.textContent;sync();tq.focus()});
+ oJ.addEventListener('change',()=>{tsch.hidden=!oJ.checked});
+ const addStep=(icon,html,cls='')=>{const li=document.createElement('li');li.className=cls;li.innerHTML='<i>'+icon+'</i><span>'+html+'</span>';tst.appendChild(li);return li};
  async function init(){
   if(!base){status('off','Preview: the live demo runs on the published site');tm.innerHTML='<option>Available on the live site</option>';return}
   try{const r=await fetch(base+'/ask',{headers:{Accept:'application/json'}});const d=await r.json();
    if(!d.ready){status('off','Not connected yet');tm.innerHTML='<option>No model set</option>';return}
    if(!d.demo){status('off','Live demo is turned off');tm.innerHTML='<option>'+esc(d.default||'')+'</option>';return}
    tm.innerHTML=d.models.map(m=>'<option value="'+esc(m)+'"'+(m===d.default?' selected':'')+'>'+esc(m)+'</option>').join('');tm.disabled=d.models.length<2;
-   ready=true;status('ok','Live · connected to OpenRouter');sync()}
+   ready=true;const nd=d.documents||0,nt=(d.tools||[]).length;status('ok','Live · '+nd+(nd===1?' doc':' docs')+' · '+nt+(nt===1?' tool':' tools')+' · OpenRouter');sync()}
   catch(e){status('off','Demo is offline right now')}}
  async function send(){const q=tq.value.trim();if(!ready||busy||!q)return;busy=true;sync();
-  ta.hidden=false;ta.classList.remove('err');tam.innerHTML='<span class="tdots"><i></i><i></i><i></i></span> Asking <b>'+esc(tm.value)+'</b>…';tab.innerHTML='';const t0=performance.now();
-  try{const r=await fetch(base+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:q,model:tm.value})});const d=await r.json().catch(()=>({error:'Unexpected response from the server.'}));
-   if(!r.ok||d.error)throw new Error(d.error||('Request failed ('+r.status+').'));
-   const sec=((performance.now()-t0)/1000).toFixed(1);const tok=d.usage&&d.usage.total_tokens;
-   tam.innerHTML='<b>'+esc(d.model||tm.value)+'</b><span>· '+sec+'s</span>'+(tok?'<span>· '+tok+' tokens</span>':'');
-   tab.innerHTML=md(String(d.answer||'(The model returned an empty answer.)'))}
+  ta.hidden=false;ta.classList.remove('err');tst.innerHTML='';tab.innerHTML='';tab.classList.add('tcur');tjs.hidden=true;tjs.innerHTML='';tsrc.hidden=true;tsrc.innerHTML='';
+  tam.innerHTML='<span class="tdots"><i></i><i></i><i></i></span> Asking <b>'+esc(tm.value)+'</b>…';const t0=performance.now();let text='',sources=[],raf=0;
+  const paint=()=>{raf=0;tab.innerHTML=md(text)};
+  const body={prompt:q,model:tm.value,docs:oD.checked,tools:oT.checked,stream:true};if(oJ.checked)body.schema=SCHEMA;
+  try{const r=await fetch(base+'/ask',{method:'POST',headers:{'Content-Type':'application/json',Accept:'text/event-stream'},body:JSON.stringify(body)});
+   if(!r.ok||!r.body){const d=await r.json().catch(()=>({}));throw new Error(d.error||('Request failed ('+r.status+').'))}
+   const rd=r.body.getReader(),dec=new TextDecoder();let buf='',done=false;
+   const handle=(ev,d)=>{
+    if(ev==='step'){
+     if(d.type==='docs')addStep('✓',d.sources.length?'Searched docs · <b>'+d.sources.length+' passages</b> found':'Searched docs · nothing relevant',d.sources.length?'ok':'');
+     else if(d.type==='tool_call')addStep('→','Calling tool <b>'+esc(d.name)+'</b>');
+     else if(d.type==='tool_result')addStep(d.ok?'✓':'!','<b>'+esc(d.name)+'</b> '+(d.ok?'replied':'failed'),d.ok?'ok':'bad');
+     else if(d.type==='schema_retry')addStep('!','JSON didn’t match the schema · asking the model to fix it','bad')}
+    else if(ev==='delta'){text+=d.text;if(!oJ.checked&&!raf)raf=requestAnimationFrame(paint)}
+    else if(ev==='result'){tab.innerHTML='';tjs.hidden=false;tjs.innerHTML='<span class="tv '+(d.valid?'ok':'bad')+'">'+(d.valid?'✓ Matches the schema':'✗ Does not match: '+esc((d.errors||[]).join('; ')))+'</span><pre><code>'+esc(d.data!=null?JSON.stringify(d.data,null,2):text)+'</code></pre>'}
+    else if(ev==='done'){done=true;sources=d.sources||[];const sec=((performance.now()-t0)/1000).toFixed(1);const tok=d.usage&&d.usage.total_tokens;
+     tam.innerHTML='<b>'+esc(d.model||tm.value)+'</b><span>· '+sec+'s</span>'+(tok?'<span>· '+tok+' tokens</span>':'')}
+    else if(ev==='error')throw new Error(d.error||'Something went wrong.')};
+   for(;;){const {done:end,value}=await rd.read();if(end)break;buf+=dec.decode(value,{stream:true});let i;
+    while((i=buf.indexOf('\n\n'))>=0){const blk=buf.slice(0,i);buf=buf.slice(i+2);const em=blk.match(/^event: (.+)$/m),dm=blk.match(/^data: (.*)$/m);if(em&&dm){let d;try{d=JSON.parse(dm[1])}catch(e){continue}handle(em[1].trim(),d)}}}
+   if(!oJ.checked)paint();
+   if(!done&&!text)throw new Error('The answer was cut off. Please try again.');
+   if(sources.length){tsrc.hidden=false;tsrc.innerHTML='<span>Sources</span>'+sources.map(s=>'<a href="/docs#'+esc(s.id)+'"><b>['+s.n+']</b>'+esc(s.title)+'</a>').join('')}}
   catch(e){ta.classList.add('err');tam.textContent='Something went wrong';tab.textContent=e.message||'Please try again.'}
-  finally{busy=false;sync()}}
+  finally{tab.classList.remove('tcur');busy=false;sync()}}
  tgo.addEventListener('click',send);
  if(document.readyState==='complete')init();else addEventListener('load',init);
 })();

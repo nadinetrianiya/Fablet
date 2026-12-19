@@ -1,0 +1,9 @@
+[
+  {
+    "name": "fablet_status",
+    "description": "Get the live status of this Fablet server: the AI models that are switched on, the default model, how many documents are loaded and the current server time.",
+    "method": "GET",
+    "url": "{origin}/api/status",
+    "parameters": {"type": "object", "properties": {}}
+  }
+]
