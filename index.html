@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 2026-12-20 01:20 -->
+<!-- build: 2026-12-20 01:40 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -154,14 +154,14 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       Fablet
     </a>
     <nav class="pn" aria-label="Primary">
-      <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a>
+      <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it</a><a href="#roadmap">Available now</a><a href="#faq">FAQ</a>
     </nav>
     <span class="sp"></span>
     <a class="hdl" href="/docs">Docs</a>
     <button class="mt" id="mt" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 9h14M5 15h14"/></svg></button>
   </div>
   <div class="mm" id="mm">
-    <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it live</a><a href="#roadmap">Roadmap</a><a href="#faq">FAQ</a><a href="/docs">Docs</a>
+    <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it live</a><a href="#roadmap">Available now</a><a href="#faq">FAQ</a><a href="/docs">Docs</a>
   </div>
 </header>
 
@@ -507,10 +507,12 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 <section id="roadmap">
   <div class="wrap">
     <div class="split" style="align-items:end">
-      <div class="rv"><span class="rmn">Not available yet</span><h2>What we’re building next.</h2></div>
-      <p class="lede rv" style="margin:0">Everything above works today, including the multi-agent workflow. These are the next things on our list, and the previews below show how some of them will work. None of them are live yet.</p>
+      <div class="rv"><span class="rmn ok"><span class="rdot"></span>Available now</span><h2>Ready to use.</h2></div>
+      <p class="lede rv" style="margin:0">Everything in this list is live on this site right now, including the multi-agent workflow. Try any of it.</p>
     </div>
-    <ol class="rml rv"><li><span class="rmd"></span><div><b>Custom agents</b><p>Create agents with their own instructions, model and tools.</p></div></li><li><span class="rmd"></span><div><b>Run timeline</b><p>A step-by-step record of every task: prompts, tool calls and results.</p></div></li><li><span class="rmd"></span><div><b>Sandboxes</b><p>Each task in its own isolated space, wiped when it ends.</p></div></li><li><span class="rmd"></span><div><b>Approval steps</b><p>Sensitive actions pause until you say yes.</p></div></li><li><span class="rmd"></span><div><b>Code execution</b><p>Run scripts and tests as part of a task.</p></div></li><li><span class="rmd"></span><div><b>Custom workflows</b><p>Design your own teams of agents, beyond the built-in workflow.</p></div></li><li><span class="rmd"></span><div><b>Memory</b><p>Context that carries over between tasks.</p></div></li><li><span class="rmd"></span><div><b>Evaluation</b><p>Score runs and compare models side by side.</p></div></li><li><span class="rmd"></span><div><b>Limits</b><p>Time and cost caps per task.</p></div></li></ol>
+    <ol class="rml rv"><li class="avl"><span class="rmd ok"></span><div><b>Multi-agent workflow</b><p>An orchestrator, two research agents, a writer and a reviewer work on one goal.</p><a class="avg" href="#orchestration">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Live demo</b><p>Ask any switched-on model and watch the answer stream in.</p><a class="avg" href="#try">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Answers from your docs</b><p>Searches your knowledge files and cites the passages it used.</p><a class="avg" href="/docs#knowledge">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Tools</b><p>Models call the HTTP tools you list in tools.json.</p><a class="avg" href="/docs#tools">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Checked output</b><p>Give a JSON schema and results that don’t match are caught.</p><a class="avg" href="/docs#output">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>One API, many models</b><p>Switch models through OpenRouter without changing your code.</p><a class="avg" href="/docs#models">Open →</a></div></li></ol>
+    <div class="rmsoon rv"><span class="rmn">Coming next</span><p class="lede" style="margin:0">On our list, not live yet. The previews below show how some of them will work.</p></div>
+    <ol class="rml rv"><li><span class="rmd"></span><div><b>Custom agents</b><p>Create agents with their own instructions, model and tools.</p></div></li><li><span class="rmd"></span><div><b>Custom workflows</b><p>Design your own teams of agents, beyond the built-in workflow.</p></div></li><li><span class="rmd"></span><div><b>Run timeline</b><p>A step-by-step record of every task: prompts, tool calls and results.</p></div></li><li><span class="rmd"></span><div><b>Sandboxes</b><p>Each task in its own isolated space, wiped when it ends.</p></div></li><li><span class="rmd"></span><div><b>Approval steps</b><p>Sensitive actions pause until you say yes.</p></div></li><li><span class="rmd"></span><div><b>Code execution</b><p>Run scripts and tests as part of a task.</p></div></li><li><span class="rmd"></span><div><b>Memory</b><p>Context that carries over between tasks.</p></div></li><li><span class="rmd"></span><div><b>Evaluation</b><p>Score runs and compare models side by side.</p></div></li><li><span class="rmd"></span><div><b>Limits</b><p>Time and cost caps per task.</p></div></li></ol>
   </div>
 </section>
 
@@ -790,7 +792,7 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;font-size:14px}
     <div class="ft">
       <div class="fbr"><div><span class="brand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="cbL3" x1="3.34" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#7aa7ff"/><stop offset="1" stop-color="#5a6cff"/></linearGradient><linearGradient id="cbR3" x1="20.66" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#9a7bff"/><stop offset="1" stop-color="#6b4cff"/></linearGradient></defs><path class="cbt" d="M12 2L20.66 7L12 12L3.34 7Z" fill="#c9d8ff"/><path class="cbl" d="M3.34 7L12 12L12 22L3.34 17Z" fill="url(#cbL3)"/><path class="cbr" d="M20.66 7L12 12L12 22L20.66 17Z" fill="url(#cbR3)"/><path d="M12 12L3.34 7M12 12L20.66 7M12 12V22" stroke="#fff" stroke-opacity=".3" stroke-width=".5"/></svg>Fablet</span><p>Leading AI models, your APIs and your docs, behind one API.</p></div><div class="fbtns"><a class="btn pri" href="/docs">Read the docs <span aria-hidden="true">→</span></a><a class="btn" href="#faq">Read the FAQ</a></div></div>
       <div class="fgrp"><div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>Platform</h4><ul><li><a href="#models">Models</a></li><li><a href="#features">Tools</a></li><li><a href="#how">How it works</a></li></ul></div>
-      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Product</h4><ul><li><a href="#use-cases">Use cases</a></li><li><a href="#try">Live demo</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#roadmap">Roadmap</a></li></ul></div>
+      <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Product</h4><ul><li><a href="#use-cases">Use cases</a></li><li><a href="#try">Live demo</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#roadmap">Available now</a></li></ul></div>
       <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Previews</h4><ul><li><a href="#platform">Timeline</a></li><li><a href="#environments">Sandbox</a></li><li><a href="#evaluation">Evaluation</a></li></ul></div>
       <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>Developers</h4><ul><li><a href="/docs">Docs</a></li><li><a href="#developers">API and tools</a></li></ul></div>
       <div class="fcol"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Help</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#getting-started">Getting started</a></li></ul></div>
@@ -1048,6 +1050,14 @@ header .brand svg .cbt{animation:cubeTop 4s ease-in-out infinite}
 .oout{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
 .oom{font:12px var(--mono);color:var(--dim);margin-bottom:10px}.oom b{color:#9cc0ff;font-weight:500}
 .oout .tab{font-size:14.5px;line-height:1.7;color:var(--ink)}
+
+/* available now */
+.rmn.ok{color:#5ee0aa;border-color:rgba(94,224,170,.4);background:rgba(94,224,170,.07)}
+.rdot{width:7px;height:7px;border-radius:50%;background:#5ee0aa;box-shadow:0 0 10px #5ee0aa;animation:rmp 2.6s ease-out infinite}
+.rml li.avl{border:1px solid rgba(94,224,170,.28);background:linear-gradient(160deg,rgba(94,224,170,.07),rgba(255,255,255,.01))}
+.rmd.ok{border-color:#5ee0aa;background:#5ee0aa}.rmd.ok::after{border-color:rgba(94,224,170,.45)}
+.avg{display:inline-block;margin-top:10px;font-size:13px;color:#5ee0aa;text-decoration:none}.avg:hover{text-decoration:underline}
+.rmsoon{margin-top:64px;display:flex;flex-direction:column;gap:0}
 </style>
 <div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="Section">
   <div class="pvh"><div class="wrap">
@@ -1074,7 +1084,7 @@ const FABLET_SIGNUP_URL='';
 if(FABLET_SIGNUP_URL){const s=document.createElement('a');s.className='btn pri';s.href=FABLET_SIGNUP_URL;s.textContent='Create your account';$('#gsa').prepend(s)}
 
 /* footer links open their section as its own page, without moving the main page */
-const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['try','Live demo'],['developers','Developers'],['orchestration','Orchestration'],['roadmap','Roadmap'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
+const PAGES=[['models','Models'],['features','Tools'],['how','How it works'],['use-cases','Use cases'],['try','Live demo'],['developers','Developers'],['orchestration','Orchestration'],['roadmap','Available now'],['platform','Timeline (preview)'],['environments','Sandbox (preview)'],['evaluation','Evaluation (preview)'],['faq','FAQ']];
 const pv=$('#pv'),pvb=$('#pvb'),pvt=$('#pvt');let pvCur=null,pvHome=null,pvLast=null,pvY=0;
 pvt.innerHTML=PAGES.map(([id,n])=>`<button type="button" data-v="${id}">${n}</button>`).join('');
 const putBack=()=>{if(pvCur&&pvHome){pvHome.parent.insertBefore(pvCur,pvHome.next)}pvCur=null;pvHome=null};
