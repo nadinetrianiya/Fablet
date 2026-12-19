@@ -1,0 +1,47 @@
+[
+  {
+    "id": "overview",
+    "title": "Overview",
+    "file": "overview.md"
+  },
+  {
+    "id": "quickstart",
+    "title": "Quick start",
+    "file": "quickstart.md"
+  },
+  {
+    "id": "api",
+    "title": "The API",
+    "file": "api.md"
+  },
+  {
+    "id": "models",
+    "title": "Models and OpenRouter",
+    "file": "models.md"
+  },
+  {
+    "id": "tools",
+    "title": "Your APIs as tools",
+    "file": "tools.md"
+  },
+  {
+    "id": "knowledge",
+    "title": "Answers from your documents",
+    "file": "knowledge.md"
+  },
+  {
+    "id": "workflows",
+    "title": "Multi-agent workflows",
+    "file": "workflows.md"
+  },
+  {
+    "id": "output",
+    "title": "Checked output",
+    "file": "output.md"
+  },
+  {
+    "id": "roadmap",
+    "title": "Not available yet",
+    "file": "roadmap.md"
+  }
+]
