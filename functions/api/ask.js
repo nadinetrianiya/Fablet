@@ -18,6 +18,7 @@
 //   FABLET_TOOLS         Text     optional  - JSON list of tools, overrides /tools.json
 //   DEMO_ENABLED / DEMO_PER_HOUR / DEMO_PER_DAY / DEMO_MAX_TOKENS / MAX_TOKENS / SITE_URL   optional
 // Bindings: RATE (KV namespace) - required for the demo. MESSAGES also works.
+import { startRun } from '../_lib/runs.js';
 import { json, bad, readJson, rateLimit, dailyCap } from '../_lib/util.js';
 import { loadKnowledge, searchKnowledge } from '../_lib/knowledge.js';
 import { loadTools, toolSpecs, runTool } from '../_lib/tools.js';
@@ -152,8 +153,11 @@ export async function onRequestGet({ request, env }) {
     demo: env.DEMO_ENABLED !== 'false' && !!(env.RATE || env.MESSAGES),
     documents: kb.docs.length,
     tools: tools.map((t) => t.name),
+    sandbox: !!env.E2B_API_KEY,
   });
 }
+
+const runOptions = (b) => [b.docs === false ? 'docs off' : 'docs on', b.tools === false ? 'tools off' : 'tools on', b.schema ? 'schema' : '', b.stream ? 'stream' : ''].filter(Boolean).join(', ');
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -197,13 +201,17 @@ export async function onRequestPost(context) {
     const { readable, writable } = new TransformStream();
     const w = writable.getWriter();
     const enc = new TextEncoder();
-    const emit = (event, data) => w.write(enc.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`));
+    const send = (event, data) => w.write(enc.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`));
+    const rec = startRun('ask', { input: prompt, model, options: runOptions(body) });
+    const emit = (event, data) => { rec.observe(event, data); return send(event, data); };
     const job = (async () => {
       try {
         const r = await run(ctx, emit);
-        await emit('done', { model: r.model, usage: r.usage, sources: r.sources });
+        const run_id = await rec.finish(kv, { status: 'done', usage: r.usage, model: r.model });
+        await send('done', { model: r.model, usage: r.usage, sources: r.sources, run_id });
       } catch (e) {
-        await emit('error', { error: e.message || 'Something went wrong.' });
+        const run_id = await rec.finish(kv, { status: 'error', error: e.message || 'Something went wrong.' });
+        await send('error', { error: e.message || 'Something went wrong.', run_id });
       } finally {
         await w.close();
       }
@@ -212,11 +220,15 @@ export async function onRequestPost(context) {
     return new Response(readable, { headers: { 'Content-Type': 'text/event-stream; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no' } });
   }
 
+  const rec = startRun('ask', { input: prompt, model, options: runOptions(body) });
   try {
-    const r = await run(ctx, async () => {});
-    return json(r);
+    const r = await run(ctx, async (event, data) => rec.observe(event, data));
+    if (typeof r.answer === 'string' && !rec.rec.output) rec.rec.output = r.answer;
+    const run_id = await rec.finish(kv, { status: 'done', usage: r.usage, model: r.model });
+    return json({ ...r, run_id });
   } catch (e) {
-    return bad(e.message || 'Something went wrong.', 502);
+    const run_id = await rec.finish(kv, { status: 'error', error: e.message || 'Something went wrong.' });
+    return json({ error: e.message || 'Something went wrong.', run_id }, 502);
   }
 }
 

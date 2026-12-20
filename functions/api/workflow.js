@@ -9,6 +9,7 @@
 //   reviewer      checks the result against the findings and scores it
 // Events: agent {id,status,note,output?} · plan {questions} · delta {text} · review {ok,score,notes} · done {model,usage,sources} · error {error}
 // Same access rules as /api/ask: the website demo (strict limits) or Authorization: Bearer <FABLET_ACCESS_TOKEN>.
+import { startRun } from '../_lib/runs.js';
 import { json, bad, readJson, rateLimit, dailyCap } from '../_lib/util.js';
 import { loadKnowledge, searchKnowledge } from '../_lib/knowledge.js';
 import { loadTools, toolSpecs, runTool } from '../_lib/tools.js';
@@ -193,13 +194,17 @@ export async function onRequestPost(context) {
   const { readable, writable } = new TransformStream();
   const w = writable.getWriter();
   const enc = new TextEncoder();
-  const emit = (event, data) => w.write(enc.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`));
+  const send = (event, data) => w.write(enc.encode(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`));
+  const rec = startRun('workflow', { input: goal, model, options: 'orchestrator, 2 research agents, writer, reviewer' });
+  const emit = (event, data) => { rec.observe(event, data); return send(event, data); };
   const job = (async () => {
     try {
       const r = await run({ env, origin: new URL(request.url).origin, goal, model, demo }, emit);
-      await emit('done', r);
+      const run_id = await rec.finish(kv, { status: 'done', usage: r.usage, model: r.model });
+      await send('done', { ...r, run_id });
     } catch (e) {
-      await emit('error', { error: e.message || 'Something went wrong.' });
+      const run_id = await rec.finish(kv, { status: 'error', error: e.message || 'Something went wrong.' });
+      await send('error', { error: e.message || 'Something went wrong.', run_id });
     } finally {
       await w.close();
     }
