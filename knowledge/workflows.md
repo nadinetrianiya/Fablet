@@ -13,4 +13,4 @@ Events: `agent` with `{"id", "status", "note", "output"}` for each agent as it w
 
 A run makes about six model calls, so the website demo allows only a few runs per visitor per hour. Your own apps use the same access token as `/api/ask`.
 
-Designing your own agents and workflows is not available yet.
+To design your own agents and workflows, see Your own agents and workflows.

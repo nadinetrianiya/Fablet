@@ -33,3 +33,9 @@
 **Limits:** the demo allows a few questions per visitor per hour and a total per day. Apps with a token get higher limits. Errors come back as `{"error": "..."}` with a matching HTTP status.
 
 **Workflows:** `POST /api/workflow` runs the built-in multi-agent workflow. See Multi-agent workflows.
+
+**Runs:** every response includes a `run_id`. `GET /api/runs?ids=<id>` returns the recorded timeline and measurements. See Run timeline and evaluation.
+
+**Your own agents:** `POST /api/agent` runs agents and workflows you define, with approvals, memory and limits. See Your own agents and workflows.
+
+**Sandboxes:** `POST /api/sandbox` runs Python or Bash in a fresh isolated machine. Agents can use the built-in `run_code` tool. See Sandboxes and code execution.

@@ -35,13 +35,23 @@
     "file": "workflows.md"
   },
   {
+    "id": "agents",
+    "title": "Your own agents and workflows",
+    "file": "agents.md"
+  },
+  {
+    "id": "sandbox",
+    "title": "Sandboxes and code execution",
+    "file": "sandbox.md"
+  },
+  {
+    "id": "runs",
+    "title": "Run timeline and evaluation",
+    "file": "runs.md"
+  },
+  {
     "id": "output",
     "title": "Checked output",
     "file": "output.md"
-  },
-  {
-    "id": "roadmap",
-    "title": "Not available yet",
-    "file": "roadmap.md"
   }
 ]

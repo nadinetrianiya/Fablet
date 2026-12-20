@@ -9,6 +9,9 @@ What works today:
 - **Answers from your documents, with sources.** Markdown files in the `knowledge` folder are searched for each question. The model answers from the best matching passages and the response lists the sources it used.
 - **Live events.** With `stream: true` you receive each step as it happens: documents found, tool calls, tool results, then the answer word by word.
 - **Multi-agent workflows.** An orchestrator, two research agents, a writer and a reviewer work on one goal together, live.
+- **Your own agents.** Build agents and workflows with their own instructions, models and tools, with approval steps, memory and limits.
+- **Sandboxes.** Run Python or Bash in a fresh, isolated machine with no internet access, deleted after each run. Agents can use it with the run_code tool.
+- **Run timeline and evaluation.** Every run is recorded step by step and measured: time, tool calls, tokens, cost and review score.
 - **Checked output.** Send a JSON Schema and Fablet returns JSON that is validated against it. If the first answer does not match, Fablet asks the model to fix it once, then reports whether the final result is valid.
 
 The live demo on the homepage uses exactly the same endpoint as your apps, with stricter limits.
