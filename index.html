@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 20e450d0 -->
+<!-- build: 6eb8b7fb -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -59,6 +59,16 @@ section{border-top:1px solid var(--line);padding:112px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Fablet?", "acceptedAnswer": {"@type": "Answer", "text": "A platform that connects leading AI models to your own APIs and documents. You send a task through one API, follow it live, and get back a result in the format you need."}}, {"@type": "Question", "name": "Which AI models can I use?", "acceptedAnswer": {"@type": "Answer", "text": "Any model on OpenRouter, including OpenAI, Anthropic and Google Gemini. The server owner switches models on with their own OpenRouter key, and each request can pick one of them. The live demo shows which ones are on right now."}}, {"@type": "Question", "name": "Can it use my own APIs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each API is listed in tools.json with a name, a description and an input schema. The model calls it when it needs to, and any keys stay in Cloudflare secrets. Ask the live demo “Which AI models are switched on right now?” to watch a real tool call."}}, {"@type": "Question", "name": "Can it answer from my documents?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Put Markdown files in the knowledge folder. Fablet searches them for each question and every answer lists the passages it used. The live demo answers from Fablet’s own docs, so you can check the sources yourself."}}, {"@type": "Question", "name": "How do I follow a task while it runs?", "acceptedAnswer": {"@type": "Answer", "text": "Send stream: true and you receive every step as an event while it happens: documents found, tool calls, tool results, then the answer word by word."}}, {"@type": "Question", "name": "Can I control the shape of the answer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send a JSON Schema and the result is validated against it. If it doesn’t match, Fablet asks the model to fix it once, then tells you whether the final result is valid. Turn on “JSON output” in the live demo to try it."}}, {"@type": "Question", "name": "Can several agents work on one goal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The built-in workflow runs five real agents: an orchestrator plans, two agents research in parallel, a writer drafts and a reviewer checks and scores the result. Try it in the Orchestration section, then see every step in the Run timeline and the scores in Evaluation. You can also build your own agents and workflows in “Build an agent”, with approvals, memory and limits. Agents can also run Python or Bash in their own sandbox."}}]}</script>
+<style id="ca-css">
+html body .cabox{display:flex;align-items:center;gap:0;margin-top:22px;max-width:640px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.03)}
+html body .calab{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 14px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;color:#09090b;background:#fafafa}
+html body .caaddr{flex:1;min-width:0;padding:12px 14px;font:500 13.5px/1.45 "JetBrains Mono",ui-monospace,monospace;color:#e4e4e7;background:none;border:0;word-break:break-all;user-select:all;-webkit-user-select:all}
+html body .cacp{flex:none;align-self:stretch;display:flex;align-items:center;gap:7px;padding:0 16px;border:0;border-left:1px solid rgba(255,255,255,.18);background:none;color:#fafafa;font:500 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer}
+html body .cacp svg{width:15px;height:15px}
+html body .cacp:hover{background:rgba(255,255,255,.08)}
+html body .cacp.ok{background:#fafafa;color:#09090b}
+@media (min-width:900px){html body .caaddr{white-space:nowrap;word-break:normal}}@media (max-width:520px){html body .caaddr{font-size:12px;padding:11px 12px}html body .cacp{padding:0 13px}html body .cacp span{display:none}}
+</style>
 </head>
 <body>
 
@@ -222,6 +232,11 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <div class="ctas">
         <a class="btn pri" href="#try">Try it live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="#how">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="cabox" id="ca">
+        <span class="calab">CA</span>
+        <code class="caaddr" id="caaddr">0x441b629474e7a1c059de1dac7019f6eb817fa955</code>
+        <button type="button" class="cacp" id="cacp" aria-label="Copy contract address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></svg><span>Copy</span></button>
       </div>
       
     </div>
@@ -1841,5 +1856,11 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-focus]');
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+(function(){var b=document.getElementById('cacp'),a=document.getElementById('caaddr');if(!b||!a)return;var t=b.querySelector('span');
+function done(ok){b.classList.toggle('ok',ok);t.textContent=ok?'Copied':'Select';b.setAttribute('aria-label',ok?'Copied':'Copy contract address');setTimeout(function(){b.classList.remove('ok');t.textContent='Copy';b.setAttribute('aria-label','Copy contract address')},1600)}
+function fallback(){try{var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);done(document.execCommand('copy'))}catch(e){done(false)}}
+b.addEventListener('click',function(){var v=a.textContent.trim();if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(function(){done(true)},fallback)}else fallback()});})();
+</script>
 </body>
 </html>
