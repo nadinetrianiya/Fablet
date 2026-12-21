@@ -7,12 +7,12 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:#060608;color:#ededed;font:16px/1.65 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(900px 500px at 50% -20%,rgba(255,255,255,.045),transparent)}
-a{color:#9cc0ff;text-decoration:none}a:hover{text-decoration:underline}
+a{color:#e4e4e7;text-decoration:none}main p a,main li a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:3px}a:hover{text-decoration:underline}
 header{position:sticky;top:0;z-index:10;background:rgba(8,8,12,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.07)}
 .hd{max-width:1120px;margin:0 auto;padding:0 20px;height:60px;display:flex;align-items:center;gap:20px}
-.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:19px;letter-spacing:-.02em}.brand:hover{text-decoration:none}.brand svg{width:26px;height:26px;filter:drop-shadow(0 4px 12px rgba(122,140,255,.4))}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:19px;letter-spacing:-.02em}.brand:hover{text-decoration:none}.brand svg{width:26px;height:26px;flex:none}
 .nav{margin-left:auto;display:flex;gap:18px;font-size:14px}.nav a{color:#b4b4be}.nav a.on{color:#fff}
-.try{padding:7px 14px;border-radius:999px;border:1px solid rgba(156,192,255,.6);color:#fff!important}
+.try{padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);color:#fff!important;text-decoration:none}
 main{max-width:1120px;margin:0 auto;padding:48px 20px 80px}
 .lay{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}.lay>div{min-width:0}
 .toc{position:sticky;top:84px;align-self:start;display:flex;flex-direction:column;gap:8px;font-size:14px}.toc span{font:12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#7c7c88;margin-bottom:6px}.toc a{color:#b4b4be}
@@ -26,7 +26,7 @@ pre{background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.08);border-radi
 .fill{background:rgba(242,193,78,.18);color:#f2c14e;padding:1px 6px;border-radius:5px}
 footer{border-top:1px solid rgba(255,255,255,.07);padding:28px 20px;text-align:center;color:#7c7c88;font-size:14px}footer a{color:#b4b4be;margin:0 10px}
 @media(max-width:820px){.lay{grid-template-columns:1fr;gap:24px}.toc{position:static;flex-direction:row;flex-wrap:wrap;gap:8px 14px}.toc span{width:100%}.nav a:not(.try){display:none}}html body *{border-radius:0!important}h1,h2,h3{font-family:"DM Sans",system-ui,sans-serif!important;font-weight:500!important;letter-spacing:-.03em}</style></head><body>
-<header><div class="hd"><a class="brand" href="/"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="cL" x1="3.34" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#d4d4d8"/><stop offset="1" stop-color="#5a6cff"/></linearGradient><linearGradient id="cR" x1="20.66" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#9a7bff"/><stop offset="1" stop-color="#6b4cff"/></linearGradient></defs><path d="M12 2L20.66 7L12 12L3.34 7Z" fill="#c9d8ff"/><path d="M3.34 7L12 12L12 22L3.34 17Z" fill="url(#cL)"/><path d="M20.66 7L12 12L12 22L20.66 17Z" fill="url(#cR)"/></svg>Fablet</a><nav class="nav"><a href="/">Home</a><a href="/docs">Docs</a><a class="try" href="/#try">Try it live</a></nav></div></header>
+<header><div class="hd"><a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 20.66,7 12,12 3.34,7" fill="#f4f4f5"/><polygon points="3.34,7 12,12 12,22 3.34,17" fill="#a1a1aa"/><polygon points="20.66,7 12,12 12,22 20.66,17" fill="#52525b"/></svg>Fablet</a><nav class="nav"><a href="/">Home</a><a href="/docs">Docs</a><a class="try" href="/#try">Try it live</a></nav></div></header>
 <main><div style="max-width:760px"><h1>Privacy Policy</h1>
 <p>This policy explains what information Fablet handles when you visit fablet.run, use the live demo or call the Fablet API. “Fablet”, “we” and “us” mean the Fablet team.</p>
 <h3>1. No accounts</h3>
