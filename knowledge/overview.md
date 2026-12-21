@@ -2,7 +2,7 @@
 
 Fablet is one API that connects leading AI models to your own systems. You send a task to a single endpoint, Fablet calls the model you pick through OpenRouter, and you get the answer back as plain text or as JSON that has been checked against a schema you provide.
 
-What works today:
+What works:
 
 - **Any OpenRouter model.** OpenAI, Anthropic, Google Gemini and many more, picked per request.
 - **Your own APIs as tools.** The site owner lists HTTP APIs in `tools.json`. The model can call them while it works, and every call is reported as a live event.
