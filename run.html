@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A live run on Fablet</title>
+<meta name="description" content="A real run on Fablet: the task, every step it took and the result.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#09090b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="A live run on Fablet">
+<meta property="og:description" content="The task, every step it took and the result. One API for AI on your own systems.">
+<meta property="og:image" content="https://fablet.run/og-mono.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@fabletrun">
+<meta name="twitter:image" content="https://fablet.run/og-mono.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpolygon points='12,2 20.66,7 12,12 3.34,7' fill='%23f4f4f5'/%3E%3Cpolygon points='3.34,7 12,12 12,22 3.34,17' fill='%23a1a1aa'/%3E%3Cpolygon points='20.66,7 12,12 12,22 20.66,17' fill='%2352525b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#09090b;color:#e4e4e7;font-family:"DM Sans",system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column;
+background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:22px 22px}
+a{color:#e4e4e7;text-decoration:none}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+header{border-bottom:1px solid rgba(255,255,255,.07);background:rgba(9,9,11,.9);position:sticky;top:0;z-index:5}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hd{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:19px;letter-spacing:-.02em}
+.brand svg{width:26px;height:26px}
+.try{padding:8px 14px;border:1px solid rgba(255,255,255,.25);color:#fff;font-size:15px}
+main{flex:1;padding:40px 0 64px}
+.tag{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#a1a1aa}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ade80;position:relative}
+.dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #4ade80;animation:p 2s ease-out infinite}
+@keyframes p{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+h1{margin-top:16px;font-size:clamp(26px,5.5vw,40px);line-height:1.15;font-weight:600;letter-spacing:-.03em;color:#fafafa;word-break:break-word}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);margin-top:26px;border:1px solid rgba(255,255,255,.1)}
+.meta div{padding:16px 18px;border-right:1px solid rgba(255,255,255,.1)}
+.meta div:last-child{border-right:0}
+.meta span{display:block;font-size:12.5px;color:#71717a}
+.meta b{display:block;margin-top:6px;font-size:22px;font-weight:600;letter-spacing:-.02em;color:#fafafa;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lab{margin:34px 0 12px;font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#71717a}
+.out{border:1px solid rgba(255,255,255,.12);border-left:2px solid #e4e4e7;background:rgba(255,255,255,.025);padding:20px 22px;font-size:16px;line-height:1.7;color:#f4f4f5;white-space:pre-wrap;word-break:break-word}
+.out.err{border-left-color:#f87171;color:#fca5a5}
+.steps{list-style:none;border:1px solid rgba(255,255,255,.1)}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:12px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.07);opacity:0;transform:translateY(6px);animation:in .4s ease forwards}
+.steps li:last-child{border-bottom:0}
+@keyframes in{to{opacity:1;transform:none}}
+.steps .t{font:500 12px/1.6 "JetBrains Mono",monospace;color:#71717a}
+.steps .l{font-size:14.5px;color:#fafafa}
+.steps .k{display:inline-block;margin-right:8px;padding:2px 6px;border:1px solid rgba(255,255,255,.15);font:500 10.5px/1.4 "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:#a1a1aa}
+.steps .d{margin-top:4px;font:12.5px/1.55 "JetBrains Mono",monospace;color:#a1a1aa;white-space:pre-wrap;word-break:break-word}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 18px;border:1px solid rgba(255,255,255,.18);background:none;color:#fafafa;font:500 15px/1 "DM Sans",sans-serif;cursor:pointer}
+.btn svg{width:16px;height:16px}
+.btn.pri{background:#fafafa;color:#09090b;border-color:#fafafa}
+.btn:hover{border-color:rgba(255,255,255,.45)}
+.btn.ok{background:#4ade80;border-color:#4ade80;color:#09090b}
+.note{margin-top:18px;font-size:13.5px;color:#71717a;line-height:1.6}
+.empty{padding:60px 0;text-align:center}
+.empty p{color:#a1a1aa;margin:14px auto 26px;max-width:420px;line-height:1.6}
+.sk{height:18px;background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(255,255,255,.09),rgba(255,255,255,.04));background-size:200% 100%;animation:sk 1.2s linear infinite;margin-top:12px}
+@keyframes sk{to{background-position:-200% 0}}
+footer{border-top:1px solid rgba(255,255,255,.07);color:#71717a;font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;padding:20px}
+footer a{color:#a1a1aa}
+@media (max-width:640px){.meta{grid-template-columns:1fr 1fr}.meta div:nth-child(2){border-right:0}.meta div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}.steps li{grid-template-columns:52px 1fr;padding:12px}.out{padding:16px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.dot::after,.sk{animation:none}.steps li{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap hd">
+<a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 20.66,7 12,12 3.34,7" fill="#f4f4f5"/><polygon points="3.34,7 12,12 12,22 3.34,17" fill="#a1a1aa"/><polygon points="20.66,7 12,12 12,22 20.66,17" fill="#52525b"/></svg>Fablet</a>
+<a class="try" href="/#try">Try it live</a>
+</div></header>
+<main><div class="wrap" id="app">
+<div class="tag"><span class="dot"></span>Loading run</div>
+<div class="sk" style="height:38px;width:80%;margin-top:20px"></div><div class="sk" style="width:60%"></div><div class="sk" style="height:120px;margin-top:30px"></div>
+</div></main>
+<footer><div class="wrap"><span>© Fablet</span><a href="/">Home</a><a href="/docs">Docs</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="https://x.com/fabletrun" target="_blank" rel="noopener">X</a></div></footer>
+<script>
+(function(){
+var app=document.getElementById('app');
+var KN={workflow:'Multi-agent workflow',agent:'Agent','custom-workflow':'Agent workflow',ask:'Live demo',sandbox:'Sandbox'};
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function secs(ms){return ms==null?'–':(ms/1000).toFixed(1)+'s'}
+var id=(new URLSearchParams(location.search).get('id')||'').toLowerCase();
+function empty(msg){document.title='Run not found · Fablet';app.innerHTML='<div class="empty"><div class="tag" style="justify-content:center"><span class="dot" style="background:#71717a"></span>Run not found</div><h1>This run isn’t here.</h1><p>'+esc(msg)+'</p><a class="btn pri" href="/#try">Start your own run</a></div>'}
+if(!/^[a-f0-9]{24}$/.test(id)){empty('The link is missing a valid run id.');return}
+fetch('/api/runs?ids='+id,{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+var r=j&&j.runs&&j.runs[0];if(!r){empty('Runs are kept for 7 days and then deleted, so this one may have expired.');return}
+var kind=KN[r.kind]||'Run',m=r.metrics||{};
+document.title=kind+' on Fablet';
+var tools=(m.tool_calls||0)+(m.tool_errors?' ('+m.tool_errors+' failed)':'');
+var html='<div class="tag"><span class="dot"'+(r.status==='error'?' style="background:#f87171"':'')+'></span>'+esc(kind)+' · '+esc(r.status==='done'?'finished':r.status)+'</div>'+
+'<h1>'+esc(r.input||'(no input)')+'</h1>'+
+'<div class="meta"><div><span>Time</span><b>'+secs(r.duration_ms)+'</b></div><div><span>Model</span><b class="mono" style="font-size:14px;margin-top:10px">'+esc(r.model||'–')+'</b></div><div><span>Tool calls</span><b>'+esc(tools)+'</b></div><div><span>'+(m.score!=null?'Review score':'Tokens')+'</span><b>'+(m.score!=null?esc(m.score)+'/10':esc(m.tokens||0))+'</b></div></div>'+
+'<div class="lab">Result</div><div class="out'+(r.status==='error'?' err':'')+'">'+esc(r.output||r.error||'No output.')+'</div>';
+var st=(r.steps||[]);if(st.length){html+='<div class="lab">Every step · '+st.length+'</div><ol class="steps">'+st.map(function(s,i){return '<li style="animation-delay:'+Math.min(i*60,900)+'ms"><span class="t">+'+secs(s.t)+'</span><div><div class="l"><span class="k">'+esc(s.type)+'</span>'+esc(s.label)+'</div>'+(s.detail?'<div class="d">'+esc(s.detail)+'</div>':'')+'</div></li>'}).join('')+'</ol>'}
+var url=location.origin+'/run?id='+id;
+html+='<div class="acts"><a class="btn pri" href="/#try">Try it yourself <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>'+
+'<a class="btn" target="_blank" rel="noopener" href="https://x.com/intent/post?text='+encodeURIComponent('Look what this '+kind.toLowerCase()+' did on Fablet, step by step 👇')+'&url='+encodeURIComponent(url)+'"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Share on X</a>'+
+'<button class="btn" id="cp" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></svg><span>Copy link</span></button></div>'+
+'<p class="note">This is a real run, recorded by Fablet’s server. Anyone with this link can see it. Runs are deleted automatically after 7 days.</p>';
+app.innerHTML=html;
+var cp=document.getElementById('cp');cp.addEventListener('click',function(){var ok=function(){cp.classList.add('ok');cp.querySelector('span').textContent='Copied';setTimeout(function(){cp.classList.remove('ok');cp.querySelector('span').textContent='Copy link'},1500)};
+if(navigator.clipboard)navigator.clipboard.writeText(url).then(ok,function(){prompt('Copy this link',url)});else prompt('Copy this link',url)});
+}).catch(function(){empty('The run couldn’t be loaded. Try again in a moment.')});
+})();
+</script>
+</body>
+</html>

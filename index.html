@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: f66f973d -->
+<!-- build: 5e2910be -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -127,6 +127,54 @@ html body .cacp.ok{background:#fafafa;color:#09090b}
 @media (min-width:900px){html body .caaddr{white-space:nowrap;word-break:normal}}
 @media (max-width:520px){html body .caaddr{font-size:12px;padding:11px 12px}html body .cacp{padding:0 13px}html body .cacp span{display:none}}
 </style>
+<style id="fx2-css">
+html body .hx{display:flex;align-items:center;justify-content:center;width:40px;height:40px;margin-right:8px;border:1px solid rgba(255,255,255,.14);color:#e4e4e7;flex:none}
+html body .hx svg{width:15px;height:15px}html body .hx:hover{border-color:rgba(255,255,255,.4);color:#fff}
+html body .fxsoc{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+html body .fxlike,html body .fxsh{flex:none;width:auto;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.02);color:#d4d4d8;font:500 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;text-decoration:none;transition:border-color .2s,color .2s,background .2s}
+html body .fxlike:hover,html body .fxsh:hover{border-color:rgba(255,255,255,.4);color:#fff}
+html body .fxsh svg{width:15px;height:15px}
+html body .fxlike svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;transition:transform .25s}
+html body .fxlike b{font-weight:600;color:#fafafa;font-variant-numeric:tabular-nums;padding-left:8px;border-left:1px solid rgba(255,255,255,.14)}
+html body .fxlike b:empty{display:none}
+html body .fxlike.on{color:#fafafa;border-color:rgba(248,113,113,.5);background:rgba(248,113,113,.08)}
+html body .fxlike.on svg{fill:#f87171;stroke:#f87171}
+html body .fxlike.pop svg{animation:fxheart .5s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes fxheart{30%{transform:scale(1.45)}60%{transform:scale(.9)}}
+html body i.fxburst{position:fixed;pointer-events:none;z-index:9999;width:8px;height:8px;border-radius:50%!important;background:#f87171;animation:fxb .7s ease-out forwards}
+@keyframes fxb{to{transform:translate(var(--dx),var(--dy)) scale(.2);opacity:0}}
+html body .fxtoast{position:fixed;left:50%;bottom:20px;z-index:9000;display:flex;align-items:center;gap:12px;padding:12px 12px 12px 16px;background:#18181b;border:1px solid rgba(255,255,255,.16);color:#e4e4e7;font:500 14px/1.3 "DM Sans",system-ui,sans-serif;box-shadow:0 18px 40px rgba(0,0,0,.5);transform:translate(-50%,140%);transition:transform .45s cubic-bezier(.2,.9,.2,1);max-width:calc(100vw - 24px)}
+html body .fxtoast.show{transform:translate(-50%,0)}
+html body .fxtoast a{padding:8px 12px;background:#fafafa;color:#09090b;text-decoration:none;font-weight:600;white-space:nowrap}
+html body .fxtoast .fxtcp{padding:8px 12px;border:1px solid rgba(255,255,255,.2);color:#fafafa;font:600 14px/1.3 "DM Sans",system-ui,sans-serif;white-space:nowrap;font-size:14px}html body .fxtoast button{background:none;border:0;color:#71717a;font-size:20px;line-height:1;cursor:pointer;padding:0 4px}
+html body #fxtt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:520px){html body .fxsoc{gap:6px}html body .fxlike,html body .fxsh{height:38px;padding:0 11px;font-size:13px}html body .hx{width:38px;height:38px;margin-right:6px}}
+@media (prefers-reduced-motion:reduce){html body .fxtoast{transition:none}}
+</style>
+<style id="cmd-css">
+html body .hk{display:none;align-items:center;gap:8px;height:40px;padding:0 10px 0 12px;margin-right:8px;border:1px solid rgba(255,255,255,.14);background:none;color:#a1a1aa;font:500 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer}
+html body .hk svg{width:15px;height:15px}html body .hk:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+html body .hk kbd,html body .cmd kbd{font:500 11px/1 "JetBrains Mono",ui-monospace,monospace;padding:4px 6px;border:1px solid rgba(255,255,255,.15);color:#a1a1aa;background:rgba(255,255,255,.04)}
+@media (min-width:1100px){html body .hk{display:inline-flex}}
+html body .cmd{position:fixed;inset:0;z-index:10000;display:flex;align-items:flex-start;justify-content:center;padding:12vh 16px 16px}
+html body .cmd[hidden]{display:none}
+html body .cmdb{position:absolute;inset:0;background:rgba(0,0,0,.6);animation:cmdf .2s ease}
+html body .cmdp{position:relative;width:100%;max-width:580px;background:#111113;border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 80px rgba(0,0,0,.6);animation:cmdin .22s cubic-bezier(.2,.9,.2,1)}
+@keyframes cmdf{from{opacity:0}}@keyframes cmdin{from{opacity:0;transform:translateY(-10px) scale(.98)}}
+html body .cmdi{display:flex;align-items:center;gap:12px;padding:0 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+html body .cmdi svg{width:18px;height:18px;color:#71717a;flex:none}
+html body .cmdi input{flex:1;min-width:0;height:56px;background:none;border:0;outline:0;color:#fafafa;font:400 16px "DM Sans",system-ui,sans-serif}
+html body .cmdl{list-style:none;max-height:min(52vh,420px);overflow:auto;padding:6px}
+html body .cmdl .g{padding:10px 10px 6px;font:500 11px/1 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#52525b}
+html body .cmdl li.it{display:flex;align-items:center;gap:12px;padding:11px 10px;color:#d4d4d8;font-size:15px;cursor:pointer}
+html body .cmdl li.it i{width:28px;height:28px;flex:none;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.1);font-style:normal;font-size:13px;color:#a1a1aa}
+html body .cmdl li.it span{flex:1;font-family:"DM Sans",system-ui,sans-serif}html body .cmdl li.it small{color:#52525b;font:400 12.5px/1.3 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-align:right}@media (max-width:520px){html body .cmdl li.it small{display:none}}
+html body .cmdl li.it.on{background:rgba(255,255,255,.07);color:#fff}html body .cmdl li.it.on i{border-color:rgba(255,255,255,.3);color:#fff}
+html body .cmdl .none{padding:28px 10px;text-align:center;color:#71717a;font-size:14px}
+html body .cmdf{display:flex;gap:18px;padding:10px 16px;border-top:1px solid rgba(255,255,255,.08);font-size:12.5px;color:#52525b}
+html body .cmdf span{display:flex;align-items:center;gap:5px}
+@media (max-width:520px){html body .cmd{padding-top:10vh}html body .cmdf{display:none}}
+</style>
 </head>
 <body>
 
@@ -226,6 +274,8 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <a href="#how">How it works</a><a href="#models">Models</a><a href="#features">Tools</a><a href="#use-cases">Use cases</a><a href="#try">Try it</a><a href="#roadmap">Available now</a><a href="#faq">FAQ</a>
     </nav>
     <span class="sp"></span>
+    <button type="button" class="hk" id="hk" aria-label="Search the site (Ctrl K)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd id="hkk">Ctrl K</kbd></button>
+    <a class="hx" href="https://x.com/fabletrun" target="_blank" rel="noopener" aria-label="Follow Fablet on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
     <a class="hdl" href="/docs">Docs</a>
     <button class="mt" id="mt" aria-label="Open menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 9h14M5 15h14"/></svg></button>
   </div>
@@ -296,6 +346,11 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
         <span class="calab">CA</span>
         <code class="caaddr" id="caaddr">0x8605779792edAE095E7bd1Cda3987c3f209BCccc</code>
         <button type="button" class="cacp" id="cacp" aria-label="Copy contract address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></svg><span>Copy</span></button>
+      </div>
+      <div class="fxsoc">
+        <button type="button" class="fxlike" id="fxlike" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 7 4.5c2 0 3.5 1.1 5 3 1.5-1.9 3-3 5-3 3.6 0 5.6 3.5 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2z"/></svg><span class="fxlt">Like</span><b id="fxlc"></b></button>
+        <a class="fxsh" id="fxshare" href="https://x.com/intent/post?text=One%20API%20for%20AI%20on%20your%20own%20systems%3A%20agents%2C%20sandboxes%20and%20tools%2C%20all%20live.&amp;url=https%3A%2F%2Ffablet.run" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 3v13M7 8l5-5 5 5"/></svg>Share</a>
+        <a class="fxsh" href="https://x.com/fabletrun" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Follow @fabletrun</a>
       </div>
       
     </div>
@@ -1967,13 +2022,13 @@ var origin=/^https?:/.test(location.origin)?location.origin:'https://fablet.run'
 var lines=[['k','curl '],['s',origin+base+'/ask'],['k',' \\\n  -H '],['s','"Content-Type: application/json"'],['k',' \\\n  -H '],['s','"Accept: text/event-stream"'],['k',' \\\n  -d '],['s',"'"+JSON.stringify({prompt:prompt,docs:true,tools:true,stream:true})+"'"]];
 function esc(t){return t.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
 function full(){pre.innerHTML=lines.map(function(x){return '<span class="'+x[0]+'">'+esc(x[1])+'</span>'}).join('')}
-var typed=false;function type(){if(typed)return;typed=true;if(RM){full();return}var all=lines.map(function(x){return x[1]}).join(''),i=0;
-(function step(){i=Math.min(all.length,i+3);var html='',k=0;lines.forEach(function(x){var take=Math.max(0,Math.min(x[1].length,i-k));if(take)html+='<span class="'+x[0]+'">'+esc(x[1].slice(0,take))+'</span>';k+=x[1].length});
-pre.innerHTML=html+'<span class="cur"></span>';if(i<all.length)setTimeout(step,16);else setTimeout(function(){pre.innerHTML=html+'<span class="cur"></span>'},10)})()}
+var typed=false,stopT=false;function type(){if(typed)return;typed=true;if(RM){full();return}var all=lines.map(function(x){return x[1]}).join(''),i=0;
+(function step(){if(stopT)return;i=Math.min(all.length,i+3);var html='',k=0;lines.forEach(function(x){var take=Math.max(0,Math.min(x[1].length,i-k));if(take)html+='<span class="'+x[0]+'">'+esc(x[1].slice(0,take))+'</span>';k+=x[1].length});
+pre.innerHTML=html+'<span class="cur"></span>';if(i<all.length)setTimeout(step,16);else setTimeout(function(){if(!stopT)pre.innerHTML=html+'<span class="cur"></span>'},10)})()}
 if('IntersectionObserver'in window)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();type()}},{threshold:.3}).observe(pre);else full();
 function line(html){var s=document.createElement('span');s.className='ln';s.innerHTML=html;out.appendChild(s);out.scrollTop=out.scrollHeight;return s}
 function short(o){var t=JSON.stringify(o);return esc(t.length>150?t.slice(0,150)+'…':t)}
-btn.addEventListener('click',function(){if(btn.disabled)return;typed=true;full();btn.disabled=true;btn.querySelector('span').textContent='Running…';out.innerHTML='';
+btn.addEventListener('click',function(){if(btn.disabled)return;typed=true;stopT=true;full();btn.disabled=true;btn.querySelector('span').textContent='Running…';out.innerHTML='';
 var t0=performance.now(),ans=null,deltas=0,dl=null;line('<span class="fxmut">→ sending request…</span>');
 function fin(){btn.disabled=false;btn.querySelector('span').textContent='Run again'}
 fetch(base+'/ask',{method:'POST',headers:{'Content-Type':'application/json',Accept:'text/event-stream'},body:JSON.stringify({prompt:prompt,docs:true,tools:true,stream:true})}).then(function(r){
@@ -2004,6 +2059,101 @@ b.addEventListener('pointerleave',function(){b.style.transform=''})})})();
 function done(ok){b.classList.toggle('ok',ok);t.textContent=ok?'Copied':'Select';b.setAttribute('aria-label',ok?'Copied':'Copy contract address');setTimeout(function(){b.classList.remove('ok');t.textContent='Copy';b.setAttribute('aria-label','Copy contract address')},1600)}
 function fallback(){try{var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);done(document.execCommand('copy'))}catch(e){done(false)}}
 b.addEventListener('click',function(){var v=a.textContent.trim();if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(function(){done(true)},fallback)}else fallback()});})();
+</script>
+<div class="fxtoast" id="fxtoast" role="status" aria-live="polite"><span class="fxdot"></span><span id="fxtt">Run finished</span><button type="button" id="fxtcp" class="fxtcp">Copy link</button><a id="fxtsh" href="#" target="_blank" rel="noopener">Share on X</a><button type="button" id="fxtx" aria-label="Close">×</button></div>
+<script>
+(function(){
+var base=(typeof FABLET_API_BASE==='string')?FABLET_API_BASE:'';
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var b=document.getElementById('fxlike'),c=document.getElementById('fxlc');
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function fmt(n){return n>=10000?(n/1000).toFixed(n>=100000?0:1).replace(/\.0$/,'')+'k':String(n)}
+function set(n){if(typeof n==='number'&&n>0)c.textContent=fmt(n)}
+function mark(){b.classList.add('on');b.setAttribute('aria-pressed','true');b.querySelector('.fxlt').textContent='Liked'}
+if(b){if(ls('fablet_liked')==='1')mark();
+fetch(base+'/like',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)set(j.likes)}).catch(function(){});
+b.addEventListener('click',function(){
+b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');burst(b);
+if(ls('fablet_liked')==='1')return;ls('fablet_liked','1');mark();
+var cur=parseInt((c.dataset.n||c.textContent||'0'),10)||0;
+fetch(base+'/like',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)set(j.likes)}).catch(function(){});
+});}
+function burst(el){if(RM)return;var r=el.getBoundingClientRect(),x=r.left+22,y=r.top+r.height/2;for(var i=0;i<10;i++){var d=document.createElement('i');d.className='fxburst';var a=Math.PI*2*i/10,dist=26+Math.random()*18;
+d.style.left=x-4+'px';d.style.top=y-4+'px';d.style.setProperty('--dx',Math.cos(a)*dist+'px');d.style.setProperty('--dy',Math.sin(a)*dist+'px');if(i%2)d.style.background='#fafafa';document.body.appendChild(d);setTimeout(function(n){n.remove()}.bind(null,d),750)}}
+/* share toast after each finished run */
+var T=document.getElementById('fxtoast'),tt=document.getElementById('fxtt'),ts=document.getElementById('fxtsh'),hide=null;
+var NAMES={workflow:'multi-agent workflow',agent:'agent','custom-workflow':'agent workflow',ask:'demo',sandbox:'sandbox'};
+var lastUrl='https://fablet.run';function toast(kind,id){if(!T)return;var n=NAMES[kind]||'run';tt.textContent='✓ '+n.charAt(0).toUpperCase()+n.slice(1)+' finished';
+lastUrl=/^[a-f0-9]{24}$/.test(id||'')?'https://fablet.run/run?id='+id:'https://fablet.run';
+ts.href='https://x.com/intent/post?text='+encodeURIComponent('Just ran a live '+n+' on Fablet, see every step 👇')+'&url='+encodeURIComponent(lastUrl);
+T.classList.add('show');clearTimeout(hide);hide=setTimeout(function(){T.classList.remove('show')},7000)}
+document.getElementById('fxtx').addEventListener('click',function(){T.classList.remove('show')});
+var tc=document.getElementById('fxtcp');tc.addEventListener('click',function(){clearTimeout(hide);var ok=function(){tc.textContent='Copied';setTimeout(function(){tc.textContent='Copy link'},1500);hide=setTimeout(function(){T.classList.remove('show')},4000)};if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(lastUrl).then(ok,function(){prompt('Copy this link',lastUrl)});else prompt('Copy this link',lastUrl)});
+ts.addEventListener('click',function(){setTimeout(function(){T.classList.remove('show')},300)});
+var orig=window.fabletSaveRun;if(typeof orig==='function'){window.fabletSaveRun=function(id,kind,input){var r=orig.apply(this,arguments);try{toast(kind,id)}catch(e){}return r}}
+})();
+</script>
+<div class="cmd" id="cmd" hidden><div class="cmdb" id="cmdb"></div><div class="cmdp" role="dialog" aria-modal="true" aria-label="Search Fablet"><div class="cmdi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="cmdq" type="text" placeholder="Jump to a section or run an action…" autocomplete="off" spellcheck="false" aria-label="Search"><kbd>Esc</kbd></div><ul class="cmdl" id="cmdl" role="listbox"></ul><div class="cmdf"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span></div></div></div>
+<script>
+(function(){
+var C=document.getElementById('cmd'),q=document.getElementById('cmdq'),L=document.getElementById('cmdl'),btn=document.getElementById('hk');if(!C)return;
+if(/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent))document.getElementById('hkk').textContent='⌘K';
+function go(h){return function(){var el=document.querySelector(h);if(el){var y=el.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});history.replaceState(null,'',h)}}}
+function clk(sel,h){return function(){go(h)();setTimeout(function(){var b=document.querySelector(sel);if(b)b.click()},500)}}
+function open(u){return function(){window.open(u,u.charAt(0)==='/'?'_self':'_blank','noopener')}}
+var items=[
+['Sections','◆','Live demo','Ask a real model','#try',go('#try')],
+['Sections','◆','Models','Pick the right model','#models',go('#models')],
+['Sections','◆','Tools and docs','Your APIs and documents','#features',go('#features')],
+['Sections','◆','How it works','Three steps','#how',go('#how')],
+['Sections','◆','Use cases','Where teams start','#use-cases',go('#use-cases')],
+['Sections','◆','Developers','API and live console','#developers',go('#developers')],
+['Sections','◆','Multi-agent workflow','Orchestration','#orchestration',go('#orchestration')],
+['Sections','◆','Build an agent','Your own agents','#agents',go('#agents')],
+['Sections','◆','Available now','Everything that is live','#roadmap',go('#roadmap')],
+['Sections','◆','Run timeline','What your runs did','#platform',go('#platform')],
+['Sections','◆','Sandbox','Run Python or Bash','#environments',go('#environments')],
+['Sections','◆','Evaluation','Score and compare runs','#evaluation',go('#evaluation')],
+['Sections','◆','FAQ','Questions, answered','#faq',go('#faq')],
+['Actions','▶','Run a live API request','Streams real events','api console',clk('#fxrun','#developers')],
+['Actions','▶','Run the agent workflow','Five real agents','agents',clk('#orun','#orchestration')],
+['Actions','▶','Run code in a sandbox','Python or Bash','code',clk('#sbgo','#environments')],
+['Actions','⧉','Copy the CA','Contract address','contract ca address',function(){var b=document.getElementById('cacp');if(b){go('#top')();b.click()}}],
+['Actions','♥','Like Fablet','Add your like','heart',function(){go('#top')();setTimeout(function(){var b=document.getElementById('fxlike');if(b)b.click()},400)}],
+['Links','𝕏','Follow @fabletrun','Opens X','twitter x social',open('https://x.com/fabletrun')],
+['Links','↗','Share Fablet on X','Opens X','twitter post',open('https://x.com/intent/post?text='+encodeURIComponent('One API for AI on your own systems: agents, sandboxes and tools, all live.')+'&url='+encodeURIComponent('https://fablet.run'))],
+['Links','≡','Docs','The full documentation','documentation api reference',open('/docs')],
+['Links','≡','Privacy Policy','','legal',open('/privacy')],
+['Links','≡','Terms of Service','','legal',open('/terms')]
+].filter(function(x){return x[4].charAt(0)!=='#'||document.querySelector(x[4])});
+if(!document.getElementById('cacp'))items=items.filter(function(x){return x[2]!=='Copy the CA'});
+var shown=[],sel=0,last=null;
+function score(it,t){if(!t)return 1;var h=(it[2]+' '+it[3]+' '+it[4]).toLowerCase();if(h.indexOf(t)>=0)return 3-(h.indexOf(t)===0?0:1);var i=0;for(var k=0;k<h.length&&i<t.length;k++)if(h[k]===t[i])i++;return i===t.length?1:0}
+function esc(t){return t.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function render(){var t=q.value.trim().toLowerCase();shown=items.map(function(x){return [score(x,t),x]}).filter(function(a){return a[0]>0}).sort(function(a,b){return t?b[0]-a[0]:0}).map(function(a){return a[1]});
+if(sel>=shown.length)sel=0;var g=null,html='';
+shown.forEach(function(x,i){if(!t&&x[0]!==g){g=x[0];html+='<li class="g">'+g+'</li>'}html+='<li class="it'+(i===sel?' on':'')+'" role="option" data-i="'+i+'"><i>'+x[1]+'</i><span>'+esc(x[2])+'</span><small>'+esc(x[3])+'</small></li>'});
+L.innerHTML=html||'<li class="none">Nothing found for “'+esc(q.value)+'”</li>';var on=L.querySelector('.on');if(on)on.scrollIntoView({block:'nearest'})}
+function show(){last=document.activeElement;C.hidden=false;q.value='';sel=0;render();document.documentElement.style.overflow='hidden';try{q.focus({preventScroll:true})}catch(e){q.focus()}}
+function hide(){C.hidden=true;document.documentElement.style.overflow='';if(last&&last.focus)try{last.focus()}catch(e){}}
+function run(i){var x=shown[i];if(!x)return;hide();setTimeout(x[5],30)}
+window.fabletPalette=show;
+if(btn)btn.addEventListener('click',show);
+document.getElementById('cmdb').addEventListener('click',hide);
+q.addEventListener('input',function(){sel=0;render()});
+L.addEventListener('click',function(e){var li=e.target.closest('.it');if(li)run(+li.dataset.i)});
+L.addEventListener('mousemove',function(e){var li=e.target.closest('.it');if(li&&+li.dataset.i!==sel){sel=+li.dataset.i;L.querySelectorAll('.it').forEach(function(n){n.classList.toggle('on',+n.dataset.i===sel)})}});
+document.addEventListener('keydown',function(e){
+if((e.key==='k'||e.key==='K')&&(e.metaKey||e.ctrlKey)){e.preventDefault();C.hidden?show():hide();return}
+if(C.hidden){if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||'')&&!(document.activeElement||{}).isContentEditable){e.preventDefault();show()}return}
+if(e.key==='Escape'){e.preventDefault();hide()}
+else if(e.key==='ArrowDown'){e.preventDefault();sel=(sel+1)%Math.max(1,shown.length);render()}
+else if(e.key==='ArrowUp'){e.preventDefault();sel=(sel-1+shown.length)%Math.max(1,shown.length);render()}
+else if(e.key==='Enter'){e.preventDefault();run(sel)}
+else if(e.key==='Tab'){e.preventDefault();q.focus()}});
+/* mobile menu entry */
+var mm=document.getElementById('mm');if(mm){var a=document.createElement('a');a.href='#';a.textContent='Search…';a.addEventListener('click',function(e){e.preventDefault();var mt=document.getElementById('mt');if(mt&&mt.getAttribute('aria-expanded')==='true')mt.click();setTimeout(show,120)});mm.insertBefore(a,mm.firstChild)}
+})();
 </script>
 </body>
 </html>
