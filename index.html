@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 5f7a4a54 -->
+<!-- build: f66f973d -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -115,6 +115,17 @@ html body .fxmag{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
 html body .hero .btn.pri::after{background:linear-gradient(110deg,transparent 35%,rgba(9,9,11,.13) 50%,transparent 65%)!important;animation:fxsh 5s ease-in-out 2s infinite}
 @keyframes fxsh{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
 @media (prefers-reduced-motion:reduce){html body .fxdot::after,html body .hero .btn.pri::after,html body .fxreq .cur{animation:none}}
+</style>
+<style id="ca-css">
+html body .cabox{display:flex;align-items:center;gap:0;margin-top:22px;max-width:640px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.03)}
+html body .calab{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 14px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;color:#09090b;background:#fafafa}
+html body .caaddr{flex:1;min-width:0;padding:12px 14px;font:500 13.5px/1.45 "JetBrains Mono",ui-monospace,monospace;color:#e4e4e7;background:none;border:0;word-break:break-all;user-select:all;-webkit-user-select:all}
+html body .cacp{flex:none;align-self:stretch;display:flex;align-items:center;gap:7px;padding:0 16px;border:0;border-left:1px solid rgba(255,255,255,.18);background:none;color:#fafafa;font:500 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer}
+html body .cacp svg{width:15px;height:15px}
+html body .cacp:hover{background:rgba(255,255,255,.08)}
+html body .cacp.ok{background:#fafafa;color:#09090b}
+@media (min-width:900px){html body .caaddr{white-space:nowrap;word-break:normal}}
+@media (max-width:520px){html body .caaddr{font-size:12px;padding:11px 12px}html body .cacp{padding:0 13px}html body .cacp span{display:none}}
 </style>
 </head>
 <body>
@@ -280,6 +291,11 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <div class="ctas">
         <a class="btn pri" href="#try">Try it live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="#how">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="cabox" id="ca">
+        <span class="calab">CA</span>
+        <code class="caaddr" id="caaddr">0x8605779792edAE095E7bd1Cda3987c3f209BCccc</code>
+        <button type="button" class="cacp" id="cacp" aria-label="Copy contract address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></svg><span>Copy</span></button>
       </div>
       
     </div>
@@ -1982,6 +1998,12 @@ if(RM)return;document.querySelectorAll('.btn.pri,.fxrun').forEach(function(b){b.
 b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.12).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.2).toFixed(1)+'px)'});
 b.addEventListener('pointerleave',function(){b.style.transform=''})})})();
 })();
+</script>
+<script>
+(function(){var b=document.getElementById('cacp'),a=document.getElementById('caaddr');if(!b||!a)return;var t=b.querySelector('span');
+function done(ok){b.classList.toggle('ok',ok);t.textContent=ok?'Copied':'Select';b.setAttribute('aria-label',ok?'Copied':'Copy contract address');setTimeout(function(){b.classList.remove('ok');t.textContent='Copy';b.setAttribute('aria-label','Copy contract address')},1600)}
+function fallback(){try{var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);done(document.execCommand('copy'))}catch(e){done(false)}}
+b.addEventListener('click',function(){var v=a.textContent.trim();if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(function(){done(true)},fallback)}else fallback()});})();
 </script>
 </body>
 </html>
