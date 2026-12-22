@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 6eb8b7fb -->
+<!-- build: 5f7a4a54 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -59,15 +59,62 @@ section{border-top:1px solid var(--line);padding:112px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Fablet?", "acceptedAnswer": {"@type": "Answer", "text": "A platform that connects leading AI models to your own APIs and documents. You send a task through one API, follow it live, and get back a result in the format you need."}}, {"@type": "Question", "name": "Which AI models can I use?", "acceptedAnswer": {"@type": "Answer", "text": "Any model on OpenRouter, including OpenAI, Anthropic and Google Gemini. The server owner switches models on with their own OpenRouter key, and each request can pick one of them. The live demo shows which ones are on right now."}}, {"@type": "Question", "name": "Can it use my own APIs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Each API is listed in tools.json with a name, a description and an input schema. The model calls it when it needs to, and any keys stay in Cloudflare secrets. Ask the live demo “Which AI models are switched on right now?” to watch a real tool call."}}, {"@type": "Question", "name": "Can it answer from my documents?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Put Markdown files in the knowledge folder. Fablet searches them for each question and every answer lists the passages it used. The live demo answers from Fablet’s own docs, so you can check the sources yourself."}}, {"@type": "Question", "name": "How do I follow a task while it runs?", "acceptedAnswer": {"@type": "Answer", "text": "Send stream: true and you receive every step as an event while it happens: documents found, tool calls, tool results, then the answer word by word."}}, {"@type": "Question", "name": "Can I control the shape of the answer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send a JSON Schema and the result is validated against it. If it doesn’t match, Fablet asks the model to fix it once, then tells you whether the final result is valid. Turn on “JSON output” in the live demo to try it."}}, {"@type": "Question", "name": "Can several agents work on one goal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The built-in workflow runs five real agents: an orchestrator plans, two agents research in parallel, a writer drafts and a reviewer checks and scores the result. Try it in the Orchestration section, then see every step in the Run timeline and the scores in Evaluation. You can also build your own agents and workflows in “Build an agent”, with approvals, memory and limits. Agents can also run Python or Bash in their own sandbox."}}]}</script>
-<style id="ca-css">
-html body .cabox{display:flex;align-items:center;gap:0;margin-top:22px;max-width:640px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.03)}
-html body .calab{flex:none;align-self:stretch;display:flex;align-items:center;padding:0 14px;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;color:#09090b;background:#fafafa}
-html body .caaddr{flex:1;min-width:0;padding:12px 14px;font:500 13.5px/1.45 "JetBrains Mono",ui-monospace,monospace;color:#e4e4e7;background:none;border:0;word-break:break-all;user-select:all;-webkit-user-select:all}
-html body .cacp{flex:none;align-self:stretch;display:flex;align-items:center;gap:7px;padding:0 16px;border:0;border-left:1px solid rgba(255,255,255,.18);background:none;color:#fafafa;font:500 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer}
-html body .cacp svg{width:15px;height:15px}
-html body .cacp:hover{background:rgba(255,255,255,.08)}
-html body .cacp.ok{background:#fafafa;color:#09090b}
-@media (min-width:900px){html body .caaddr{white-space:nowrap;word-break:normal}}@media (max-width:520px){html body .caaddr{font-size:12px;padding:11px 12px}html body .cacp{padding:0 13px}html body .cacp span{display:none}}
+<style id="fx-css">
+/* hero badge */
+html body .fxbadge{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:7px 12px 7px 10px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03);font:500 13px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em;color:#d4d4d8}
+html body .fxbadge i{width:1px;height:12px;background:rgba(255,255,255,.2)}
+html body .fxrot{display:inline-block;color:#fafafa;transition:opacity .3s,transform .3s}
+html body .fxrot.out{opacity:0;transform:translateY(-6px)}
+html body span.fxdot{position:relative;width:8px;height:8px;border-radius:50%!important;background:#4ade80;flex:none}
+html body span.fxdot::after{content:"";position:absolute;inset:-4px;border-radius:50%!important;border:1px solid #4ade80;animation:fxping 2s ease-out infinite}
+@keyframes fxping{0%{transform:scale(.5);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+/* live stats */
+html body .fxs{padding:56px 0 8px}
+html body .fxhd{display:flex;align-items:center;gap:10px;font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#a1a1aa;margin-bottom:16px}
+html body .fxago{margin-left:auto;letter-spacing:.04em;text-transform:none;color:#71717a}
+html body .fxgrid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid rgba(255,255,255,.1)}
+html body .fxt{position:relative;padding:22px 22px 20px;border-right:1px solid rgba(255,255,255,.1);overflow:hidden;min-height:150px}
+html body .fxt:last-child{border-right:0}
+html body .fxl{font-size:13px;color:#a1a1aa}
+html body .fxv{display:flex;align-items:baseline;gap:6px;margin-top:10px}
+html body .fxv b{font-size:44px;line-height:1;font-weight:600;letter-spacing:-.04em;color:#fafafa;font-variant-numeric:tabular-nums}
+html body .fxv i{font-style:normal;font-size:15px;color:#71717a}
+html body .fxs2{margin-top:10px;font-size:13px;color:#71717a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .fxsp{position:absolute;right:16px;top:20px;width:90px;height:26px;overflow:visible}
+html body #fxspa{fill:rgba(255,255,255,.06)}
+html body #fxspl{fill:none;stroke:#e4e4e7;stroke-width:1.4;vector-effect:non-scaling-stroke}
+html body .fxt.pulse b{animation:fxpop .5s ease}
+@keyframes fxpop{40%{color:#4ade80}}
+@media (max-width:860px){html body .fxgrid{grid-template-columns:1fr 1fr}html body .fxt:nth-child(2){border-right:0}html body .fxt:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}}
+@media (max-width:860px){html body .fxs2{white-space:normal;overflow:visible}html body pre.fxreq{font-size:11.5px;padding:14px 14px 6px}html body div.fxout{font-size:11.5px;padding-left:14px;padding-right:14px}html body .fxout span.ev{display:block;min-width:0}}
+@media (max-width:420px){html body .fxt{padding:18px 16px;min-height:132px}html body .fxv b{font-size:36px}html body .fxsp{width:56px;right:12px}}
+/* console */
+html body .fxterm{margin-top:48px;border:1px solid rgba(255,255,255,.14);background:#0c0c0e;font-family:"JetBrains Mono",ui-monospace,monospace}
+html body .fxbar{display:flex;align-items:center;gap:14px;padding:10px 10px 10px 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+html body .fxw{display:flex;gap:7px}html body .fxw i.fxw,html body .fxw i{width:10px;height:10px;border-radius:50%!important;background:#27272a}
+html body .fxtt{font-size:12.5px;color:#a1a1aa;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;flex:1}
+html body .fxrun{display:flex;align-items:center;gap:8px;padding:9px 14px;background:#fafafa;color:#09090b;border:0;font:600 13px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;flex:none}
+html body .fxrun svg{width:12px;height:12px}
+html body .fxrun:focus{outline:none;box-shadow:none}html body .fxrun:focus-visible{outline:2px solid #fafafa;outline-offset:2px}html body .fxrun .rip{display:none}html body .fxrun:disabled{opacity:.5;cursor:default}
+html body .fxreq{margin:0;padding:18px 18px 6px;font-size:13px;line-height:1.7;color:#d4d4d8;white-space:pre-wrap;word-break:break-all;min-height:118px}
+html body .fxreq .k{color:#71717a}html body .fxreq .s{color:#fafafa}
+html body .fxreq .cur{display:inline-block;width:8px;height:15px;background:#e4e4e7;vertical-align:-2px;animation:fxblink 1s steps(1) infinite}
+@keyframes fxblink{50%{opacity:0}}
+html body .fxout{padding:6px 18px 18px;font-size:12.5px;line-height:1.7;color:#a1a1aa;max-height:340px;overflow:auto;border-top:1px dashed rgba(255,255,255,.08);padding-top:14px}
+html body .fxout .ln{display:block;animation:fxin .25s ease;white-space:pre-wrap;word-break:break-word}
+html body .fxout .ev{display:inline-block;min-width:96px;color:#fafafa}
+html body .fxout .ok{color:#4ade80}html body .fxout .er{color:#f87171}html body .fxmut{color:#71717a}
+html body .fxout .ans{display:block;margin:6px 0;padding:10px 12px;border-left:2px solid #e4e4e7;background:rgba(255,255,255,.03);color:#e4e4e7;font-family:"DM Sans",system-ui,sans-serif;font-size:14px;line-height:1.6;white-space:pre-wrap}
+@keyframes fxin{from{opacity:0;transform:translateY(4px)}}
+/* spotlight on cards (mouse only) */
+@media (hover:hover) and (pointer:fine){
+html body .fxsl{background-image:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.07),transparent 65%)!important}
+html body .btn.pri::after{background:linear-gradient(110deg,transparent 35%,rgba(9,9,11,.14) 50%,transparent 65%)!important}
+html body .fxmag{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+}
+html body .hero .btn.pri::after{background:linear-gradient(110deg,transparent 35%,rgba(9,9,11,.13) 50%,transparent 65%)!important;animation:fxsh 5s ease-in-out 2s infinite}
+@keyframes fxsh{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@media (prefers-reduced-motion:reduce){html body .fxdot::after,html body .hero .btn.pri::after,html body .fxreq .cur{animation:none}}
 </style>
 </head>
 <body>
@@ -227,16 +274,12 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
   <div class="wrap split">
     <div>
       <div class="isow"><svg class="iso" viewBox="0 0 540 400" role="img" aria-label="Stacked cubes: one Fablet core connected to models, tools and docs"><circle class="dt" cx="30" cy="20" r="1.2"/><circle class="dt" cx="30" cy="64" r="1.2"/><circle class="dt" cx="30" cy="108" r="1.2"/><circle class="dt" cx="30" cy="152" r="1.2"/><circle class="dt" cx="30" cy="196" r="1.2"/><circle class="dt" cx="30" cy="240" r="1.2"/><circle class="dt" cx="30" cy="284" r="1.2"/><circle class="dt" cx="30" cy="328" r="1.2"/><circle class="dt" cx="30" cy="372" r="1.2"/><circle class="dt" cx="30" cy="416" r="1.2"/><circle class="dt" cx="74" cy="20" r="1.2"/><circle class="dt" cx="74" cy="64" r="1.2"/><circle class="dt" cx="74" cy="108" r="1.2"/><circle class="dt" cx="74" cy="152" r="1.2"/><circle class="dt" cx="74" cy="196" r="1.2"/><circle class="dt" cx="74" cy="240" r="1.2"/><circle class="dt" cx="74" cy="284" r="1.2"/><circle class="dt" cx="74" cy="328" r="1.2"/><circle class="dt" cx="74" cy="372" r="1.2"/><circle class="dt" cx="74" cy="416" r="1.2"/><circle class="dt" cx="118" cy="20" r="1.2"/><circle class="dt" cx="118" cy="64" r="1.2"/><circle class="dt" cx="118" cy="108" r="1.2"/><circle class="dt" cx="118" cy="152" r="1.2"/><circle class="dt" cx="118" cy="196" r="1.2"/><circle class="dt" cx="118" cy="240" r="1.2"/><circle class="dt" cx="118" cy="284" r="1.2"/><circle class="dt" cx="118" cy="328" r="1.2"/><circle class="dt" cx="118" cy="372" r="1.2"/><circle class="dt" cx="118" cy="416" r="1.2"/><circle class="dt" cx="162" cy="20" r="1.2"/><circle class="dt" cx="162" cy="64" r="1.2"/><circle class="dt" cx="162" cy="108" r="1.2"/><circle class="dt" cx="162" cy="152" r="1.2"/><circle class="dt" cx="162" cy="196" r="1.2"/><circle class="dt" cx="162" cy="240" r="1.2"/><circle class="dt" cx="162" cy="284" r="1.2"/><circle class="dt" cx="162" cy="328" r="1.2"/><circle class="dt" cx="162" cy="372" r="1.2"/><circle class="dt" cx="162" cy="416" r="1.2"/><circle class="dt" cx="206" cy="20" r="1.2"/><circle class="dt" cx="206" cy="64" r="1.2"/><circle class="dt" cx="206" cy="108" r="1.2"/><circle class="dt" cx="206" cy="152" r="1.2"/><circle class="dt" cx="206" cy="196" r="1.2"/><circle class="dt" cx="206" cy="240" r="1.2"/><circle class="dt" cx="206" cy="284" r="1.2"/><circle class="dt" cx="206" cy="328" r="1.2"/><circle class="dt" cx="206" cy="372" r="1.2"/><circle class="dt" cx="206" cy="416" r="1.2"/><circle class="dt" cx="250" cy="20" r="1.2"/><circle class="dt" cx="250" cy="64" r="1.2"/><circle class="dt" cx="250" cy="108" r="1.2"/><circle class="dt" cx="250" cy="152" r="1.2"/><circle class="dt" cx="250" cy="196" r="1.2"/><circle class="dt" cx="250" cy="240" r="1.2"/><circle class="dt" cx="250" cy="284" r="1.2"/><circle class="dt" cx="250" cy="328" r="1.2"/><circle class="dt" cx="250" cy="372" r="1.2"/><circle class="dt" cx="250" cy="416" r="1.2"/><circle class="dt" cx="294" cy="20" r="1.2"/><circle class="dt" cx="294" cy="64" r="1.2"/><circle class="dt" cx="294" cy="108" r="1.2"/><circle class="dt" cx="294" cy="152" r="1.2"/><circle class="dt" cx="294" cy="196" r="1.2"/><circle class="dt" cx="294" cy="240" r="1.2"/><circle class="dt" cx="294" cy="284" r="1.2"/><circle class="dt" cx="294" cy="328" r="1.2"/><circle class="dt" cx="294" cy="372" r="1.2"/><circle class="dt" cx="294" cy="416" r="1.2"/><circle class="dt" cx="338" cy="20" r="1.2"/><circle class="dt" cx="338" cy="64" r="1.2"/><circle class="dt" cx="338" cy="108" r="1.2"/><circle class="dt" cx="338" cy="152" r="1.2"/><circle class="dt" cx="338" cy="196" r="1.2"/><circle class="dt" cx="338" cy="240" r="1.2"/><circle class="dt" cx="338" cy="284" r="1.2"/><circle class="dt" cx="338" cy="328" r="1.2"/><circle class="dt" cx="338" cy="372" r="1.2"/><circle class="dt" cx="338" cy="416" r="1.2"/><circle class="dt" cx="382" cy="20" r="1.2"/><circle class="dt" cx="382" cy="64" r="1.2"/><circle class="dt" cx="382" cy="108" r="1.2"/><circle class="dt" cx="382" cy="152" r="1.2"/><circle class="dt" cx="382" cy="196" r="1.2"/><circle class="dt" cx="382" cy="240" r="1.2"/><circle class="dt" cx="382" cy="284" r="1.2"/><circle class="dt" cx="382" cy="328" r="1.2"/><circle class="dt" cx="382" cy="372" r="1.2"/><circle class="dt" cx="382" cy="416" r="1.2"/><circle class="dt" cx="426" cy="20" r="1.2"/><circle class="dt" cx="426" cy="64" r="1.2"/><circle class="dt" cx="426" cy="108" r="1.2"/><circle class="dt" cx="426" cy="152" r="1.2"/><circle class="dt" cx="426" cy="196" r="1.2"/><circle class="dt" cx="426" cy="240" r="1.2"/><circle class="dt" cx="426" cy="284" r="1.2"/><circle class="dt" cx="426" cy="328" r="1.2"/><circle class="dt" cx="426" cy="372" r="1.2"/><circle class="dt" cx="426" cy="416" r="1.2"/><circle class="dt" cx="470" cy="20" r="1.2"/><circle class="dt" cx="470" cy="64" r="1.2"/><circle class="dt" cx="470" cy="108" r="1.2"/><circle class="dt" cx="470" cy="152" r="1.2"/><circle class="dt" cx="470" cy="196" r="1.2"/><circle class="dt" cx="470" cy="240" r="1.2"/><circle class="dt" cx="470" cy="284" r="1.2"/><circle class="dt" cx="470" cy="328" r="1.2"/><circle class="dt" cx="470" cy="372" r="1.2"/><circle class="dt" cx="470" cy="416" r="1.2"/><circle class="dt" cx="514" cy="20" r="1.2"/><circle class="dt" cx="514" cy="64" r="1.2"/><circle class="dt" cx="514" cy="108" r="1.2"/><circle class="dt" cx="514" cy="152" r="1.2"/><circle class="dt" cx="514" cy="196" r="1.2"/><circle class="dt" cx="514" cy="240" r="1.2"/><circle class="dt" cx="514" cy="284" r="1.2"/><circle class="dt" cx="514" cy="328" r="1.2"/><circle class="dt" cx="514" cy="372" r="1.2"/><circle class="dt" cx="514" cy="416" r="1.2"/><circle class="dt" cx="558" cy="20" r="1.2"/><circle class="dt" cx="558" cy="64" r="1.2"/><circle class="dt" cx="558" cy="108" r="1.2"/><circle class="dt" cx="558" cy="152" r="1.2"/><circle class="dt" cx="558" cy="196" r="1.2"/><circle class="dt" cx="558" cy="240" r="1.2"/><circle class="dt" cx="558" cy="284" r="1.2"/><circle class="dt" cx="558" cy="328" r="1.2"/><circle class="dt" cx="558" cy="372" r="1.2"/><circle class="dt" cx="558" cy="416" r="1.2"/><line class="lk" x1="270.0" y1="115.0" x2="138.4" y2="63.0"/><line class="lk" x1="270.0" y1="115.0" x2="394.7" y2="67.0"/><line class="lk" x1="270.0" y1="115.0" x2="339.3" y2="275.0"/><line class="lk" x1="270.0" y1="115.0" x2="76.0" y2="299.0"/><g class="ic sat s0"><polygon class="t" points="138.4,43.0 173.0,63.0 138.4,83.0 103.7,63.0"/><polygon class="l" points="103.7,63.0 138.4,83.0 138.4,123.0 103.7,103.0"/><polygon class="r" points="138.4,83.0 173.0,63.0 173.0,103.0 138.4,123.0"/></g><g class="ic sat s1"><polygon class="t" points="394.7,47.0 429.3,67.0 394.7,87.0 360.1,67.0"/><polygon class="l" points="360.1,67.0 394.7,87.0 394.7,127.0 360.1,107.0"/><polygon class="r" points="394.7,87.0 429.3,67.0 429.3,107.0 394.7,127.0"/></g><g class="ic sat s2"><polygon class="t" points="339.3,255.0 373.9,275.0 339.3,295.0 304.6,275.0"/><polygon class="l" points="304.6,275.0 339.3,295.0 339.3,335.0 304.6,315.0"/><polygon class="r" points="339.3,295.0 373.9,275.0 373.9,315.0 339.3,335.0"/></g><g class="ic sat s3"><polygon class="t" points="76.0,279.0 110.7,299.0 76.0,319.0 41.4,299.0"/><polygon class="l" points="41.4,299.0 76.0,319.0 76.0,359.0 41.4,339.0"/><polygon class="r" points="76.0,319.0 110.7,299.0 110.7,339.0 76.0,359.0"/></g><g class="ic cyc c0 "><polygon class="t" points="270.0,135.0 304.6,155.0 270.0,175.0 235.4,155.0"/><polygon class="l" points="235.4,155.0 270.0,175.0 270.0,215.0 235.4,195.0"/><polygon class="r" points="270.0,175.0 304.6,155.0 304.6,195.0 270.0,215.0"/></g><g class="ic cyc c1 "><polygon class="t" points="270.0,95.0 304.6,115.0 270.0,135.0 235.4,115.0"/><polygon class="l" points="235.4,115.0 270.0,135.0 270.0,175.0 235.4,155.0"/><polygon class="r" points="270.0,135.0 304.6,115.0 304.6,155.0 270.0,175.0"/></g><g class="ic cyc c2 "><polygon class="t" points="235.4,155.0 270.0,175.0 235.4,195.0 200.7,175.0"/><polygon class="l" points="200.7,175.0 235.4,195.0 235.4,235.0 200.7,215.0"/><polygon class="r" points="235.4,195.0 270.0,175.0 270.0,215.0 235.4,235.0"/></g><g class="ic cyc c3 "><polygon class="t" points="304.6,155.0 339.3,175.0 304.6,195.0 270.0,175.0"/><polygon class="l" points="270.0,175.0 304.6,195.0 304.6,235.0 270.0,215.0"/><polygon class="r" points="304.6,195.0 339.3,175.0 339.3,215.0 304.6,235.0"/></g><g class="ic cyc c4 hl"><polygon class="t" points="235.4,115.0 270.0,135.0 235.4,155.0 200.7,135.0"/><polygon class="l" points="200.7,135.0 235.4,155.0 235.4,195.0 200.7,175.0"/><polygon class="r" points="235.4,155.0 270.0,135.0 270.0,175.0 235.4,195.0"/></g><g class="ic cyc c5 "><polygon class="t" points="304.6,115.0 339.3,135.0 304.6,155.0 270.0,135.0"/><polygon class="l" points="270.0,135.0 304.6,155.0 304.6,195.0 270.0,175.0"/><polygon class="r" points="304.6,155.0 339.3,135.0 339.3,175.0 304.6,195.0"/></g><g class="ic cyc c6 "><polygon class="t" points="200.7,175.0 235.4,195.0 200.7,215.0 166.1,195.0"/><polygon class="l" points="166.1,195.0 200.7,215.0 200.7,255.0 166.1,235.0"/><polygon class="r" points="200.7,215.0 235.4,195.0 235.4,235.0 200.7,255.0"/></g><g class="ic cyc c7 "><polygon class="t" points="270.0,175.0 304.6,195.0 270.0,215.0 235.4,195.0"/><polygon class="l" points="235.4,195.0 270.0,215.0 270.0,255.0 235.4,235.0"/><polygon class="r" points="270.0,215.0 304.6,195.0 304.6,235.0 270.0,255.0"/></g><g class="ic cyc c8 "><polygon class="t" points="339.3,175.0 373.9,195.0 339.3,215.0 304.6,195.0"/><polygon class="l" points="304.6,195.0 339.3,215.0 339.3,255.0 304.6,235.0"/><polygon class="r" points="339.3,215.0 373.9,195.0 373.9,235.0 339.3,255.0"/></g><g class="ic cyc c9 "><polygon class="t" points="270.0,135.0 304.6,155.0 270.0,175.0 235.4,155.0"/><polygon class="l" points="235.4,155.0 270.0,175.0 270.0,215.0 235.4,195.0"/><polygon class="r" points="270.0,175.0 304.6,155.0 304.6,195.0 270.0,215.0"/></g><g class="ic cyc c10 "><polygon class="t" points="235.4,195.0 270.0,215.0 235.4,235.0 200.7,215.0"/><polygon class="l" points="200.7,215.0 235.4,235.0 235.4,275.0 200.7,255.0"/><polygon class="r" points="235.4,235.0 270.0,215.0 270.0,255.0 235.4,275.0"/></g><g class="ic cyc c11 hl2"><polygon class="t" points="304.6,195.0 339.3,215.0 304.6,235.0 270.0,215.0"/><polygon class="l" points="270.0,215.0 304.6,235.0 304.6,275.0 270.0,255.0"/><polygon class="r" points="304.6,235.0 339.3,215.0 339.3,255.0 304.6,275.0"/></g><g class="ic cyc c12 "><polygon class="t" points="270.0,215.0 304.6,235.0 270.0,255.0 235.4,235.0"/><polygon class="l" points="235.4,235.0 270.0,255.0 270.0,295.0 235.4,275.0"/><polygon class="r" points="270.0,255.0 304.6,235.0 304.6,275.0 270.0,295.0"/></g></svg></div>
+      <div class="fxbadge"><span class="fxdot"></span><span>Live</span><i></i><span class="fxrot" id="fxrot">Agents</span></div>
       <h1>One API for AI on your own&nbsp;systems.</h1>
       <p class="lede">Fablet connects leading AI models to your own APIs and documents. Send it a task through the API, follow it live, and get back an answer in the exact shape you asked for.</p>
       <div class="ctas">
         <a class="btn pri" href="#try">Try it live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="#how">See how it works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="cabox" id="ca">
-        <span class="calab">CA</span>
-        <code class="caaddr" id="caaddr">0x441b629474e7a1c059de1dac7019f6eb817fa955</code>
-        <button type="button" class="cacp" id="cacp" aria-label="Copy contract address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11"/><path d="M5 15V4h11"/></svg><span>Copy</span></button>
       </div>
       
     </div>
@@ -252,6 +295,18 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 </section>
 
 <div class="mq" aria-hidden="true"><div class="mqt"><span>OpenAI · Anthropic · Gemini via OpenRouter</span><span>Your own APIs as tools</span><span>Answers from your docs, with sources</span><span>Live progress events</span><span>Schema-checked output</span><span>One HTTP API</span><span>OpenAI · Anthropic · Gemini via OpenRouter</span><span>Your own APIs as tools</span><span>Answers from your docs, with sources</span><span>Live progress events</span><span>Schema-checked output</span><span>One HTTP API</span></div></div>
+<section id="live" class="fxs" aria-label="Live numbers from the Fablet API">
+  <div class="wrap">
+    <div class="fxhd"><span class="fxdot"></span><span>Live from the API</span><span class="fxago" id="fxago">Connecting…</span></div>
+    <div class="fxgrid">
+      <div class="fxt"><div class="fxl">API response</div><div class="fxv"><b id="fxlat">–</b><i>ms</i></div><svg class="fxsp" viewBox="0 0 120 30" preserveAspectRatio="none" aria-hidden="true"><path id="fxspa" d=""/><path id="fxspl" d=""/></svg><div class="fxs2" id="fxlat2">Measured from your browser</div></div>
+      <div class="fxt"><div class="fxl">Models on</div><div class="fxv"><b id="fxmod">–</b></div><div class="fxs2" id="fxmod2">Through OpenRouter</div></div>
+      <div class="fxt"><div class="fxl">Docs indexed</div><div class="fxv"><b id="fxdoc">–</b></div><div class="fxs2">Searched for every answer</div></div>
+      <div class="fxt"><div class="fxl">Sandbox</div><div class="fxv"><b id="fxsb">–</b></div><div class="fxs2" id="fxsb2">Isolated, no internet</div></div>
+    </div>
+  </div>
+</section>
+
 
 <!-- MULTI-MODEL -->
 <style>
@@ -490,6 +545,13 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
       <p><b>Live events.</b> Every step streams out as it happens, so you can show progress, log it or react to it.</p>
       <p><b>Checked output.</b> Give a schema and results that don’t match it are caught before they reach you.</p>
             <div class="ctas" style="margin-top:28px"><a class="btn pri" href="/docs">Read the docs <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="fxterm rv" id="fxterm">
+      <div class="fxbar"><span class="fxw"><i></i><i></i><i></i></span><span class="fxtt">POST /api/ask · live stream</span><button type="button" class="fxrun" id="fxrun"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5v14l12-7z"/></svg><span>Run request</span></button></div>
+      <pre class="fxreq" id="fxreq" aria-label="Request"></pre>
+      <div class="fxout" id="fxout" aria-live="polite"><span class="fxmut">Press Run request to send it to the live API. Every event shows up here the moment it arrives.</span></div>
     </div>
   </div>
 </section>
@@ -1857,10 +1919,69 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[data-focus]');
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>
-(function(){var b=document.getElementById('cacp'),a=document.getElementById('caaddr');if(!b||!a)return;var t=b.querySelector('span');
-function done(ok){b.classList.toggle('ok',ok);t.textContent=ok?'Copied':'Select';b.setAttribute('aria-label',ok?'Copied':'Copy contract address');setTimeout(function(){b.classList.remove('ok');t.textContent='Copy';b.setAttribute('aria-label','Copy contract address')},1600)}
-function fallback(){try{var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);done(document.execCommand('copy'))}catch(e){done(false)}}
-b.addEventListener('click',function(){var v=a.textContent.trim();if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(function(){done(true)},fallback)}else fallback()});})();
+(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var base=(typeof FABLET_API_BASE==='string')?FABLET_API_BASE:'';
+function $(i){return document.getElementById(i)}
+/* rotating word in the hero badge */
+(function(){var el=$('fxrot');if(!el||RM)return;var w=['Agents','Sandboxes','Workflows','Tools','Run timeline'],i=0;
+setInterval(function(){if(document.hidden||(window.__fs&&performance.now()-window.__fs<300))return;el.classList.add('out');setTimeout(function(){i=(i+1)%w.length;el.textContent=w[i];el.classList.remove('out')},300)},2400)})();
+/* count up */
+function count(el,to){if(!el)return;to=+to||0;var from=+(el.dataset.v||0);el.dataset.v=to;if(RM||from===to){el.textContent=to;return}var t0=performance.now(),d=700;
+(function f(t){var k=Math.min(1,(t-t0)/d);k=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*k);if(k<1)requestAnimationFrame(f)})(t0)}
+/* live stats */
+(function(){var sec=$('live');if(!sec)return;var lats=[],n=0,timer=null,last=0,on=false;
+function spark(){var p=$('fxspl'),a=$('fxspa');if(!p||lats.length<2)return;var mx=Math.max.apply(0,lats),mn=Math.min.apply(0,lats),r=Math.max(1,mx-mn),st=120/(lats.length-1);
+var d=lats.map(function(v,i){return (i?'L':'M')+(i*st).toFixed(1)+' '+(26-((v-mn)/r)*22).toFixed(1)}).join(' ');p.setAttribute('d',d);a.setAttribute('d',d+' L120 30 L0 30Z')}
+function ping(first){if(n>=40)return;n++;var t=performance.now();
+fetch(base+'/status',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var ms=Math.round(performance.now()-t);lats.push(ms);if(lats.length>20)lats.shift();
+count($('fxlat'),ms);spark();var tile=$('fxlat').closest('.fxt');tile.classList.remove('pulse');void tile.offsetWidth;tile.classList.add('pulse');
+var m=(j.models||[]);count($('fxmod'),m.length);$('fxmod2').textContent=j.default_model||'Through OpenRouter';count($('fxdoc'),j.documents||0);
+last=Date.now();$('fxago').textContent='Updated just now';
+if(first)fetch(base+'/sandbox',{cache:'no-store'}).then(function(r){return r.json()}).then(function(x){$('fxsb').textContent=x.ready?'Ready':'Off';$('fxsb2').textContent=x.ready?((x.languages||[]).join(' · ')+' · no internet'):'Not set up'}).catch(function(){$('fxsb').textContent='–'});
+}).catch(function(){$('fxago').textContent='API not reachable from here'})}
+setInterval(function(){if(last){var s=Math.round((Date.now()-last)/1000);$('fxago').textContent=s<2?'Updated just now':'Updated '+s+'s ago'}},1000);
+function start(){if(timer)return;ping(!n);timer=setInterval(function(){if(!document.hidden)ping(false)},5000)}
+function stop(){clearInterval(timer);timer=null}
+if('IntersectionObserver'in window)new IntersectionObserver(function(es){es[0].isIntersecting?start():stop()},{rootMargin:'100px'}).observe(sec);else start()})();
+/* live console */
+(function(){var pre=$('fxreq'),out=$('fxout'),btn=$('fxrun');if(!pre||!btn)return;
+var prompt='Which AI models are switched on right now?';
+var origin=/^https?:/.test(location.origin)?location.origin:'https://fablet.run';
+var lines=[['k','curl '],['s',origin+base+'/ask'],['k',' \\\n  -H '],['s','"Content-Type: application/json"'],['k',' \\\n  -H '],['s','"Accept: text/event-stream"'],['k',' \\\n  -d '],['s',"'"+JSON.stringify({prompt:prompt,docs:true,tools:true,stream:true})+"'"]];
+function esc(t){return t.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function full(){pre.innerHTML=lines.map(function(x){return '<span class="'+x[0]+'">'+esc(x[1])+'</span>'}).join('')}
+var typed=false;function type(){if(typed)return;typed=true;if(RM){full();return}var all=lines.map(function(x){return x[1]}).join(''),i=0;
+(function step(){i=Math.min(all.length,i+3);var html='',k=0;lines.forEach(function(x){var take=Math.max(0,Math.min(x[1].length,i-k));if(take)html+='<span class="'+x[0]+'">'+esc(x[1].slice(0,take))+'</span>';k+=x[1].length});
+pre.innerHTML=html+'<span class="cur"></span>';if(i<all.length)setTimeout(step,16);else setTimeout(function(){pre.innerHTML=html+'<span class="cur"></span>'},10)})()}
+if('IntersectionObserver'in window)new IntersectionObserver(function(es,o){if(es[0].isIntersecting){o.disconnect();type()}},{threshold:.3}).observe(pre);else full();
+function line(html){var s=document.createElement('span');s.className='ln';s.innerHTML=html;out.appendChild(s);out.scrollTop=out.scrollHeight;return s}
+function short(o){var t=JSON.stringify(o);return esc(t.length>150?t.slice(0,150)+'…':t)}
+btn.addEventListener('click',function(){if(btn.disabled)return;typed=true;full();btn.disabled=true;btn.querySelector('span').textContent='Running…';out.innerHTML='';
+var t0=performance.now(),ans=null,deltas=0,dl=null;line('<span class="fxmut">→ sending request…</span>');
+function fin(){btn.disabled=false;btn.querySelector('span').textContent='Run again'}
+fetch(base+'/ask',{method:'POST',headers:{'Content-Type':'application/json',Accept:'text/event-stream'},body:JSON.stringify({prompt:prompt,docs:true,tools:true,stream:true})}).then(function(r){
+line('<span class="ev '+(r.ok?'ok':'er')+'">HTTP '+r.status+'</span><span class="fxmut">'+Math.round(performance.now()-t0)+' ms · '+esc(r.headers.get('content-type')||'')+'</span>');
+if(!r.ok||!r.body){return r.text().then(function(t){var m=t;try{m=JSON.parse(t).error||t}catch(e){}line('<span class="ev er">error</span>'+esc(String(m).slice(0,200)));fin()})}
+var rd=r.body.getReader(),dec=new TextDecoder(),buf='';
+function handle(blk){var ev='message',data='';blk.split('\n').forEach(function(l){if(l.indexOf('event:')===0)ev=l.slice(6).trim();else if(l.indexOf('data:')===0)data+=l.slice(5).trim()});if(!data)return;var d;try{d=JSON.parse(data)}catch(e){d=data}
+var ms='<span class="fxmut"> +'+Math.round(performance.now()-t0)+'ms</span>';
+if(ev==='delta'){deltas++;if(!ans){dl=line('');ans=document.createElement('span');ans.className='ans';out.appendChild(ans)}ans.textContent+=(d&&d.text)||'';dl.innerHTML='<span class="ev">delta</span><span class="fxmut">×'+deltas+' pieces of the answer</span>';out.scrollTop=out.scrollHeight;return}
+if(ev==='done'){line('<span class="ev ok">done</span>'+short({model:d.model,usage:d.usage,run_id:d.run_id})+ms);if(d.run_id&&window.fabletSaveRun)try{window.fabletSaveRun(d.run_id,'ask',prompt)}catch(e){}return}
+line('<span class="ev'+(ev==='error'?' er':'')+'">'+esc(ev)+'</span>'+short(d)+ms)}
+(function pump(){rd.read().then(function(x){if(x.done){if(buf.trim())handle(buf);line('<span class="fxmut">stream closed · '+((performance.now()-t0)/1000).toFixed(1)+' s total</span>');fin();return}
+buf+=dec.decode(x.value,{stream:true}).replace(/\r/g,'');var parts=buf.split('\n\n');buf=parts.pop();parts.forEach(handle);pump()}).catch(function(){line('<span class="ev er">error</span>connection closed');fin()})})()
+}).catch(function(){line('<span class="ev er">error</span>The API can’t be reached from this page.');fin()})});
+})();
+/* spotlight + magnetic buttons, mouse only */
+(function(){if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+var SEL='.fxt,.fxterm,#use-cases li,#how li,#roadmap li,#models li button,#evaluation .wrap>div>div,#features dl>div';var cur=null,raf=0,ev=null;
+document.addEventListener('pointermove',function(e){ev=e;if(raf)return;raf=requestAnimationFrame(function(){raf=0;var el=ev.target.closest&&ev.target.closest(SEL);
+if(cur&&cur!==el){cur.classList.remove('fxsl');cur=null}if(!el)return;cur=el;var r=el.getBoundingClientRect();el.style.setProperty('--mx',(ev.clientX-r.left)+'px');el.style.setProperty('--my',(ev.clientY-r.top)+'px');el.classList.add('fxsl')})},{passive:true});
+if(RM)return;document.querySelectorAll('.btn.pri,.fxrun').forEach(function(b){b.classList.add('fxmag');
+b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.12).toFixed(1)+'px,'+((e.clientY-r.top-r.height/2)*.2).toFixed(1)+'px)'});
+b.addEventListener('pointerleave',function(){b.style.transform=''})})})();
+})();
 </script>
 </body>
 </html>
