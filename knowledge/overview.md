@@ -13,5 +13,9 @@ What works:
 - **Sandboxes.** Run Python or Bash in a fresh, isolated machine with no internet access, deleted after each run. Agents can use it with the run_code tool.
 - **Run timeline and evaluation.** Every run is recorded step by step and measured: time, tool calls, tokens, cost and review score.
 - **Checked output.** Send a JSON Schema and Fablet returns JSON that is validated against it. If the first answer does not match, Fablet asks the model to fix it once, then reports whether the final result is valid.
+- **Data extractor.** On the homepage, paste messy text such as an email, a receipt or a job post and get back JSON in a fixed shape, checked against its schema.
+- **Ask Fablet.** A chat assistant on every page of the homepage. It answers questions about Fablet from these docs and lists the sources it used.
+- **Web reader, batch runs and A/B tests.** Read any public web page and ask about it, run one instruction over up to five items at once, or score two sets of instructions against each other with a judge model.
+- **Shareable runs.** Every run has its own page at `/run?id=<run_id>` that shows the task, every step and the result. Anyone with the link can open it until the run is deleted after 7 days.
 
 The live demo on the homepage uses exactly the same endpoint as your apps, with stricter limits.

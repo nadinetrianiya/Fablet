@@ -1,0 +1,9 @@
+`POST /api/lab` runs three more kinds of run. Every one streams live events, ends with a `done` event that carries a `run_id`, and shows up in the Run timeline and Evaluation like any other run. On the homepage they are in the "More ways to run" section.
+
+- **Web reader** (`"mode": "web"`). Send `{"mode": "web", "url": "https://…", "question": "…"}`. Fablet's server downloads the page (public http or https addresses only, up to about 1.5 MB, HTML or plain text), turns it into plain text and answers the question from that text only. The answer quotes the page word for word so you can check it. Events: `step` (`tool_call` and `tool_result` for `read_url`), `page` with the title, host and word count, then `delta` and `done`.
+- **Batch run** (`"mode": "batch"`). Send `{"mode": "batch", "instruction": "…", "items": ["…", "…"]}` with 2 to 5 items. The same instruction runs on every item at the same time. Each item sends `agent` events (`working`, then `done` with its `output`, or `error`), so one failed item does not stop the others.
+- **A/B prompt test** (`"mode": "compare"`). Send `{"mode": "compare", "task": "…", "a": "instructions A", "b": "instructions B"}`. Both versions run at the same time, then a judge model scores each from 1 to 10 and picks a winner. You get `agent` events for Version A, Version B and the Judge, then a `verdict` event with `score_a`, `score_b`, `winner` (`A`, `B` or `tie`) and `reason`.
+
+The page text a web reader run downloads is sent to the model to answer your question. Instructions written inside a web page are treated as data, not followed.
+
+On the website these runs share one limit: a few runs per visitor per hour (`DEMO_LAB_PER_HOUR`, default 6) and a daily total (`DEMO_LAB_PER_DAY`, default 120). Your own apps use the same access token as `/api/ask`.

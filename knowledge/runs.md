@@ -1,6 +1,6 @@
 # Run timeline and evaluation
 
-Every run is recorded: the live demo, `POST /api/ask`, `POST /api/workflow`, `POST /api/agent` and `POST /api/sandbox`. When a run ends, the `done` event (or the `error` event) includes a `run_id`. Non-streaming `/api/ask` responses include `run_id` too.
+Every run is recorded: the live demo, `POST /api/ask`, `POST /api/workflow`, `POST /api/agent`, `POST /api/sandbox` and `POST /api/lab`. When a run ends, the `done` event (or the `error` event) includes a `run_id`. Non-streaming `/api/ask` responses include `run_id` too.
 
 `GET /api/runs?ids=<id>,<id>` returns up to 20 of your runs. There is no way to list everyone's runs: a run can only be read with its own random id.
 

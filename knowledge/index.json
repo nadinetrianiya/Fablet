@@ -45,6 +45,11 @@
     "file": "sandbox.md"
   },
   {
+    "id": "lab",
+    "title": "Web reader, batch runs and A/B tests",
+    "file": "lab.md"
+  },
+  {
     "id": "runs",
     "title": "Run timeline and evaluation",
     "file": "runs.md"
