@@ -45,6 +45,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);padding:28px 20px;text-align:c
 <p>When you ask a question, the question, any matching passages from our documentation and any tool results are sent through OpenRouter to the AI model that was selected. OpenRouter and the model provider handle that content under their own terms and privacy policies. Please don’t send passwords or private personal data in the demo.</p>
 <h3>4. Sandboxes</h3>
 <p>When you run code in the sandbox, or an agent uses the <code>run_code</code> tool, that code runs in an isolated machine provided by E2B (e2b.dev). The code and its output pass through E2B, which handles them under its own terms. Each sandbox has no internet access and is deleted when the run ends.</p>
+<p>When you use the web reader, Fablet’s server downloads the web page you give it. The page’s owner sees a request from Cloudflare, not from your browser. The page text and your question are sent to the AI model to answer you, and the address and answer are saved in the run record like any other run.</p>
 <h3>5. Other services</h3>
 <p>The site loads fonts from Google Fonts, which receives your IP address when the fonts are downloaded. We use no advertising or analytics trackers and set no cookies.</p>
 <h3>6. Sharing</h3>

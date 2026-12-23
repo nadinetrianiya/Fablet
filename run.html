@@ -83,7 +83,7 @@ footer a{color:#a1a1aa}
 <script>
 (function(){
 var app=document.getElementById('app');
-var KN={workflow:'Multi-agent workflow',agent:'Agent','custom-workflow':'Agent workflow',ask:'Live demo',sandbox:'Sandbox'};
+var KN={workflow:'Multi-agent workflow',agent:'Agent','custom-workflow':'Agent workflow',ask:'Live demo',sandbox:'Sandbox',web:'Web reader',batch:'Batch run',compare:'A/B test'};
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function secs(ms){return ms==null?'–':(ms/1000).toFixed(1)+'s'}
 var id=(new URLSearchParams(location.search).get('id')||'').toLowerCase();

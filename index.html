@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build: 5e2910be -->
+<!-- build: 67798331 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -174,6 +174,134 @@ html body .cmdl .none{padding:28px 10px;text-align:center;color:#71717a;font-siz
 html body .cmdf{display:flex;gap:18px;padding:10px 16px;border-top:1px solid rgba(255,255,255,.08);font-size:12.5px;color:#52525b}
 html body .cmdf span{display:flex;align-items:center;gap:5px}
 @media (max-width:520px){html body .cmd{padding-top:10vh}html body .cmdf{display:none}}
+</style>
+<style id="x-css">
+html body .xlive{display:inline-flex;margin-bottom:14px}
+html body .xg{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:40px;border:1px solid rgba(255,255,255,.12)}
+html body .xin{display:flex;flex-direction:column;border-right:1px solid rgba(255,255,255,.12);min-width:0}
+html body .xtabs{display:flex;gap:0;overflow-x:auto;border-bottom:1px solid rgba(255,255,255,.1);scrollbar-width:none}
+html body .xtabs::-webkit-scrollbar{display:none}
+html body .xtabs button{flex:none;padding:13px 16px;background:none;border:0;border-right:1px solid rgba(255,255,255,.08);color:#a1a1aa;font:500 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+html body .xtabs button[aria-selected=true]{color:#09090b;background:#fafafa}
+html body #xtext{flex:1;min-height:200px;resize:vertical;padding:16px 18px;background:none;border:0;outline:0;color:#e4e4e7;font:400 14.5px/1.65 "DM Sans",system-ui,sans-serif}
+html body .xsch{border-top:1px solid rgba(255,255,255,.08)}
+html body .xsch summary{padding:11px 18px;cursor:pointer;font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#71717a;list-style:none}
+html body .xsch summary::-webkit-details-marker{display:none}
+html body .xsch summary span{text-transform:none;letter-spacing:0;color:#a1a1aa;margin-left:6px}
+html body .xsch pre{margin:0;padding:0 18px 14px;max-height:200px;overflow:auto;font:12px/1.55 "JetBrains Mono",ui-monospace,monospace;color:#a1a1aa}
+html body .xbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 18px;border-top:1px solid rgba(255,255,255,.1)}
+html body .xmeta{font:12px "JetBrains Mono",monospace;color:#71717a}
+html body .xout{display:flex;flex-direction:column;background:#0c0c0e;min-width:0}
+html body .xhd{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.1);font:500 12px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#71717a}
+html body .xbad{text-transform:none;letter-spacing:0}
+html body .xbad.ok{color:#4ade80}html body .xbad.no{color:#fbbf24}html body .xbad.er{color:#f87171}
+html body .xcp{margin-left:auto;padding:6px 10px;background:none;border:1px solid rgba(255,255,255,.18);color:#fafafa;font:500 12.5px/1 "DM Sans",sans-serif;cursor:pointer;text-transform:none;letter-spacing:0}
+html body .xcp[hidden]{display:none}
+html body #xres{flex:1;margin:0;padding:16px 18px;min-height:260px;max-height:420px;overflow:auto;font:13px/1.65 "JetBrains Mono",ui-monospace,monospace;color:#d4d4d8;white-space:pre-wrap;word-break:break-word}
+html body #xres .k{color:#a1a1aa}html body #xres .s{color:#fafafa}html body #xres .n{color:#4ade80}html body #xres .b{color:#fbbf24}
+html body #xres .ln{display:block;animation:fxin .25s ease both}
+html body .xmut{color:#52525b}
+html body .xft{padding:10px 18px;border-top:1px solid rgba(255,255,255,.08);font:12px/1.5 "JetBrains Mono",monospace;color:#71717a;min-height:38px}
+html body .xft a{color:#e4e4e7;text-decoration:underline;text-underline-offset:3px}
+html body .xsk{display:block;height:14px;margin:8px 0;background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(255,255,255,.1),rgba(255,255,255,.04));background-size:200% 100%;animation:xsk 1.1s linear infinite}
+@keyframes xsk{to{background-position:-200% 0}}
+@media (max-width:860px){html body .xg{grid-template-columns:1fr}html body .xin{border-right:0;border-bottom:1px solid rgba(255,255,255,.12)}html body #xtext{min-height:170px;font-size:14px}html body #xres{min-height:200px;font-size:12px}}
+/* chat */
+html body .ab{position:fixed;right:20px;bottom:20px;z-index:9050;display:flex;align-items:center;gap:9px;height:48px;padding:0 18px 0 15px;background:#fafafa;color:#09090b;border:0;font:600 14.5px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.5);transition:transform .3s cubic-bezier(.2,.9,.2,1),bottom .35s}
+html body .ab svg{width:19px;height:19px}html body .ab .abx{display:none}
+html body .ab[aria-expanded=true] .abi,html body .ab[aria-expanded=true] span{display:none}html body .ab[aria-expanded=true] .abx{display:block}html body .ab[aria-expanded=true]{padding:0 14px}
+html body .ab:hover{transform:translateY(-2px)}
+html.fxt-up body .ab{bottom:86px}
+html body .ap{position:fixed;right:20px;bottom:80px;z-index:9100;width:380px;max-width:calc(100vw - 24px);height:min(560px,calc(100vh - 120px));display:flex;flex-direction:column;background:#111113;border:1px solid rgba(255,255,255,.16);box-shadow:0 30px 80px rgba(0,0,0,.6);animation:cmdin .25s cubic-bezier(.2,.9,.2,1)}
+html body .ap[hidden]{display:none}
+html body .aph{display:flex;align-items:center;gap:11px;padding:13px 12px 13px 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+html body .aph>svg{width:26px;height:26px;flex:none}
+html body .aph div{flex:1;min-width:0}html body .aph b{display:block;font-size:15px;color:#fafafa}
+html body .aph small{display:flex;align-items:center;gap:7px;margin-top:4px;font-size:12px;color:#71717a}
+html body .aph small .fxdot{width:6px;height:6px}
+html body .apc{background:none;border:1px solid rgba(255,255,255,.14);color:#a1a1aa;height:30px;padding:0 10px;font:500 13px/1 "DM Sans",sans-serif;cursor:pointer}
+html body #acls{font-size:18px;padding:0 9px}
+html body .apm{flex:1;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:12px;overscroll-behavior:contain}
+html body .am{max-width:88%;padding:10px 13px;font-size:14.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word;animation:fxin .25s ease}
+html body .am.u{align-self:flex-end;background:#fafafa;color:#09090b}
+html body .am.a{align-self:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:#e4e4e7}
+html body .am.e{align-self:flex-start;border:1px solid rgba(248,113,113,.4);color:#fca5a5}
+html body .am .src{display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#71717a}
+html body .am .cur{display:inline-block;width:7px;height:14px;background:#e4e4e7;vertical-align:-2px;margin-left:2px;animation:fxblink 1s steps(1) infinite}
+html body .dots3{display:inline-flex;gap:4px}html body .dots3 i{width:6px;height:6px;border-radius:50%!important;background:#a1a1aa;animation:d3 1s ease-in-out infinite}
+html body .dots3 i:nth-child(2){animation-delay:.15s}html body .dots3 i:nth-child(3){animation-delay:.3s}
+@keyframes d3{50%{opacity:.25;transform:translateY(-3px)}}
+html body .apw{color:#a1a1aa;font-size:14px;line-height:1.6}
+html body .apw b{color:#fafafa}
+html body .apch{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+html body .apch button{padding:8px 11px;background:none;border:1px solid rgba(255,255,255,.15);color:#d4d4d8;font:500 13px/1.2 "DM Sans",sans-serif;cursor:pointer;text-align:left}
+html body .apch button:hover{border-color:rgba(255,255,255,.4);color:#fff}
+html body .apf{display:flex;align-items:flex-end;gap:8px;padding:12px;border-top:1px solid rgba(255,255,255,.1)}
+html body #apq{flex:1;min-height:42px;max-height:120px;resize:none;padding:11px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);outline:0;color:#fafafa;font:400 14.5px/1.4 "DM Sans",sans-serif}
+html body #apq:focus{border-color:rgba(255,255,255,.4)}
+html body #aps{width:42px;height:42px;flex:none;display:flex;align-items:center;justify-content:center;background:#fafafa;color:#09090b;border:0;cursor:pointer}
+html body #aps:disabled{opacity:.4;cursor:default}html body #aps svg{width:18px;height:18px}
+@media (max-width:520px){html body .ab{right:14px;bottom:14px;height:46px;padding:0 14px}html body .ab span{display:none}html.fxt-up body .ab{bottom:84px}
+html body .ap{right:0;left:0;bottom:0;width:100%;max-width:none;height:min(78vh,600px);border-left:0;border-right:0;border-bottom:0}
+html body .ab[aria-expanded=true]{display:none}}
+@media (prefers-reduced-motion:reduce){html body .ap,html body .am{animation:none}}
+</style>
+<style id="lb-css">
+html body .lbtag{display:inline-flex;margin-bottom:14px}
+html body .lbx{margin-top:40px;border:1px solid rgba(255,255,255,.12)}
+html body .lbtabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(255,255,255,.1)}
+html body .lbtabs button{display:flex;flex-direction:column;gap:5px;align-items:flex-start;padding:16px 18px;background:none;border:0;border-right:1px solid rgba(255,255,255,.1);color:#a1a1aa;cursor:pointer;text-align:left;font-family:"DM Sans",system-ui,sans-serif;position:relative}
+html body .lbtabs button:last-child{border-right:0}
+html body .lbtabs b{font-size:16px;font-weight:600;color:#d4d4d8}html body .lbtabs small{font-size:13px;color:#71717a}
+html body .lbtabs button[aria-selected=true]{background:rgba(255,255,255,.04)}
+html body .lbtabs button[aria-selected=true] b{color:#fff}
+html body .lbtabs button[aria-selected=true]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#fafafa}
+html body .lbp{padding:20px 18px 6px;display:grid;gap:14px}
+html body .lbp[hidden]{display:none}
+html body .lbl{display:grid;gap:7px;font:500 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#71717a}
+html body .lbl span{text-transform:none;letter-spacing:0;color:#52525b;margin-left:6px}
+html body .lbl input,html body .lbl textarea{width:100%;padding:12px 13px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.14);outline:0;color:#fafafa;font:400 15px/1.5 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;resize:vertical}
+html body .lbl input:focus,html body .lbl textarea:focus{border-color:rgba(255,255,255,.45)}
+html body .lbchips{display:flex;flex-wrap:wrap;gap:7px}
+html body .lbchips button{padding:7px 11px;background:none;border:1px solid rgba(255,255,255,.14);color:#a1a1aa;font:500 13px/1 "DM Sans",sans-serif;cursor:pointer}
+html body .lbchips button:hover{color:#fff;border-color:rgba(255,255,255,.4)}
+html body .lbab{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+html body .lbv{display:inline-flex!important;align-items:center;justify-content:center;width:20px;height:20px;margin:0 8px 0 0!important;background:#fafafa;color:#09090b!important;font-weight:700}
+html body .lbbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px 18px}
+html body .lbnote{font-size:13px;color:#71717a}
+html body .lbo{border-top:1px solid rgba(255,255,255,.1);background:#0c0c0e;padding:18px}
+html body .lbo[hidden]{display:none}
+html body .lbst{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;font:12.5px/1.5 "JetBrains Mono",ui-monospace,monospace;color:#a1a1aa}
+html body .lbst span{animation:fxin .25s ease both}html body .lbst .ok{color:#4ade80}html body .lbst .er{color:#f87171}
+html body .lbpage{display:flex;align-items:center;gap:12px;padding:12px 14px;margin-bottom:14px;border:1px solid rgba(255,255,255,.12);animation:fxin .3s ease}
+html body .lbpage img{width:20px;height:20px;flex:none}
+html body .lbpage div{min-width:0}html body .lbpage b{display:block;color:#fafafa;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body .lbpage small{color:#71717a;font-size:12.5px}
+html body .lbans{font-size:15.5px;line-height:1.7;color:#e4e4e7;white-space:pre-wrap;word-break:break-word}
+html body .lbans q{color:#fafafa;background:rgba(255,255,255,.07);padding:0 3px;quotes:"“" "”"}
+html body .lbans .cur{display:inline-block;width:8px;height:16px;background:#e4e4e7;vertical-align:-3px;margin-left:2px;animation:fxblink 1s steps(1) infinite}
+html body .lbgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+html body .lbc{border:1px solid rgba(255,255,255,.12);padding:14px;display:flex;flex-direction:column;gap:9px;min-height:120px;animation:fxin .3s ease both}
+html body .lbc .h{display:flex;align-items:center;gap:8px;font:500 11.5px/1 "JetBrains Mono",monospace;letter-spacing:.06em;color:#71717a;text-transform:uppercase}
+html body .lbc .h i{width:8px;height:8px;border-radius:50%!important;background:#52525b;flex:none}
+html body .lbc.working .h i{background:#fbbf24;animation:d3 1s ease-in-out infinite}
+html body .lbc.done .h i{background:#4ade80}html body .lbc.error .h i{background:#f87171}
+html body .lbc .h em{margin-left:auto;font-style:normal}
+html body .lbc .in{font-size:13.5px;color:#a1a1aa;line-height:1.5}
+html body .lbc .out{font-size:14.5px;color:#f4f4f5;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+html body .lbc.win{border-color:#4ade80;box-shadow:inset 0 0 0 1px rgba(74,222,128,.3)}
+html body .lbsc{display:flex;align-items:center;gap:10px;margin-top:auto}
+html body .lbsc .bar{flex:1;height:6px;background:rgba(255,255,255,.08);overflow:hidden}
+html body .lbsc .bar i{display:block;height:100%;width:0;background:#fafafa;transition:width .9s cubic-bezier(.2,.9,.2,1)}
+html body .lbc.win .lbsc .bar i{background:#4ade80}
+html body .lbsc b{font:600 15px/1 "DM Sans",sans-serif;color:#fafafa;min-width:42px;text-align:right}
+html body .lbwin{display:inline-flex;align-items:center;padding:3px 8px;background:#4ade80;color:#09090b;font:700 11px/1.4 "JetBrains Mono",monospace;letter-spacing:.06em}
+html body .lbj{margin-top:12px;padding:14px;border:1px solid rgba(255,255,255,.12);font-size:14.5px;line-height:1.6;color:#d4d4d8;animation:fxin .3s ease}
+html body .lbj b{color:#fafafa}
+html body .lbf{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08);font:12px/1.6 "JetBrains Mono",monospace;color:#71717a}
+html body .lbf a{color:#e4e4e7;text-decoration:underline;text-underline-offset:3px}
+html body .lberr{color:#fca5a5;font-size:14.5px;line-height:1.6}
+@media (max-width:760px){html body .lbtabs{grid-template-columns:1fr 1fr 1fr}html body .lbtabs button{padding:13px 12px}html body .lbtabs b{font-size:14px}html body .lbtabs small{display:none}html body .lbab{grid-template-columns:1fr}html body .lbbar{flex-direction:column;align-items:stretch}html body .lbbar .btn{justify-content:center}html body .lbnote{font-size:12.5px}html body .lbo{padding:14px}}
 </style>
 </head>
 <body>
@@ -607,6 +735,27 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
 </section>
 
 <!-- DEVELOPERS -->
+<section id="extract">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div><span class="pvw live rv xlive">Live · checked output</span><h2 class="rv">Turn messy text into clean data.</h2></div>
+      <p class="lede rv" style="margin:0">Paste an email, a receipt or a job post. Fablet asks the model for JSON in the exact shape below, checks it against the schema and tells you if anything is off.</p>
+    </div>
+    <div class="xg rv">
+      <div class="xin">
+        <div class="xtabs" role="tablist" aria-label="Examples" id="xtabs"></div>
+        <textarea id="xtext" aria-label="Text to turn into data" maxlength="1500" spellcheck="false"></textarea>
+        <details class="xsch"><summary>Schema <span id="xfields"></span></summary><pre id="xschema"></pre></details>
+        <div class="xbar"><span class="xmeta" id="xcount">0/1500</span><button type="button" class="btn pri" id="xgo">Extract data <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="xout" aria-live="polite">
+        <div class="xhd"><span>Result</span><span class="xbad" id="xbad"></span><button type="button" class="xcp" id="xcp" hidden>Copy JSON</button></div>
+        <pre id="xres"><span class="xmut">The JSON shows up here, field by field.</span></pre>
+        <div class="xft" id="xft"></div>
+      </div>
+    </div>
+  </div>
+</section>
 <section id="developers">
   <div class="wrap split" style="align-items:start">
     <h2 class="rv">Built to be driven from your code.</h2>
@@ -689,13 +838,48 @@ body>section#roadmap::before,body>section#platform::before,body>section#environm
   </div>
 </section>
 
+<section id="lab">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div><span class="pvw live rv lbtag">Live · new runs</span><h2 class="rv">More ways to run.</h2></div>
+      <p class="lede rv" style="margin:0">Three more kinds of run on the same API. Read any web page, run one instruction over many items at once, or test two prompts against each other with a judge. Every run is recorded in the Run timeline.</p>
+    </div>
+    <div class="lbx rv">
+      <div class="lbtabs" role="tablist" aria-label="Kind of run">
+        <button type="button" role="tab" data-lb="web" aria-selected="true"><b>Web reader</b><small>Read a page, ask about it</small></button>
+        <button type="button" role="tab" data-lb="batch" aria-selected="false"><b>Batch run</b><small>One instruction, many items</small></button>
+        <button type="button" role="tab" data-lb="compare" aria-selected="false"><b>A/B test</b><small>Two prompts, one judge</small></button>
+      </div>
+      <div class="lbp" data-p="web">
+        <label class="lbl">Web page<input id="lwurl" type="url" inputmode="url" maxlength="800" value="https://en.wikipedia.org/wiki/API" spellcheck="false"></label>
+        <label class="lbl">Question<input id="lwq" type="text" maxlength="600" value="What is an API? Answer in three short points."></label>
+        <div class="lbchips"><button type="button" data-u="https://en.wikipedia.org/wiki/Large_language_model" data-q="What are the main limits of large language models?">Wikipedia · LLMs</button><button type="button" data-u="https://fablet.run/docs" data-q="Which kinds of run does Fablet support?">Fablet docs</button><button type="button" data-u="https://example.com" data-q="What is this page for?">example.com</button></div>
+      </div>
+      <div class="lbp" data-p="batch" hidden>
+        <label class="lbl">Instruction<input id="lbi" type="text" maxlength="600" value="Write a short, friendly reply to this customer message."></label>
+        <label class="lbl">Items <span>one per line, up to 5</span><textarea id="lbitems" rows="5" maxlength="2500">Where is my order? It's been a week.
+Can I change the size of my shoes before they ship?
+The app logs me out every time I close it.
+Do you ship to Canada?</textarea></label>
+      </div>
+      <div class="lbp" data-p="compare" hidden>
+        <label class="lbl">Task<input id="lct" type="text" maxlength="800" value="Write a one-line tagline for an API that connects AI models to your own systems."></label>
+        <div class="lbab"><label class="lbl"><span class="lbv">A</span>Instructions<textarea id="lca" rows="3" maxlength="600">Be formal and precise. Under 12 words.</textarea></label>
+        <label class="lbl"><span class="lbv">B</span>Instructions<textarea id="lcb" rows="3" maxlength="600">Be bold and playful. Under 12 words.</textarea></label></div>
+      </div>
+      <div class="lbbar"><span class="lbnote" id="lbnote">Runs on Fablet’s server · recorded in the Run timeline</span><button type="button" class="btn pri" id="lbgo">Run <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+      <div class="lbo" id="lbo" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</section>
+
 <section id="roadmap">
   <div class="wrap">
     <div class="split" style="align-items:end">
       <div class="rv"><span class="rmn ok"><span class="rdot"></span>Available now</span><h2>Ready to use.</h2></div>
       <p class="lede rv" style="margin:0">Everything in this list is live on this site right now, including the multi-agent workflow. Try any of it.</p>
     </div>
-    <ol class="rml rv"><li class="avl"><span class="rmd ok"></span><div><b>Multi-agent workflow</b><p>An orchestrator, two research agents, a writer and a reviewer work on one goal.</p><a class="avg" href="#orchestration">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Live demo</b><p>Ask any switched-on model and watch the answer stream in.</p><a class="avg" href="#try">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Answers from your docs</b><p>Searches your knowledge files and cites the passages it used.</p><a class="avg" href="#try" data-focus="label:has(#o-docs)">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Tools</b><p>Models call the HTTP tools you list in tools.json.</p><a class="avg" href="#features">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Checked output</b><p>Give a JSON schema and results that don’t match are caught.</p><a class="avg" href="#try" data-focus="label:has(#o-json)" data-act="json">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>One API, many models</b><p>Switch models through OpenRouter without changing your code.</p><a class="avg" href="#models">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Run timeline</b><p>Every step of your runs: searches, tool calls, results and output.</p><a class="avg" href="#platform">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Evaluation</b><p>Completion, time, tool calls, tokens, cost and review score per run.</p><a class="avg" href="#evaluation">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Custom agents</b><p>Your own agents with their own instructions, model and tools.</p><a class="avg" href="#agents">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Custom workflows</b><p>Chain up to four of your agents, each building on the last.</p><a class="avg" href="#agents" data-focus=".agmode" data-act="workflow">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Approval steps</b><p>Tool calls pause until you approve or deny them.</p><a class="avg" href="#agents" data-focus="label:has(#ag-appr)">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Memory</b><p>Agents can remember earlier tasks in your browser.</p><a class="avg" href="#agents" data-focus="label:has(#ag-mem)">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Limits</b><p>Time and token caps for every run.</p><a class="avg" href="#agents" data-focus=".aglim">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Sandboxes</b><p>Every run in its own isolated machine, deleted when it ends.</p><a class="avg" href="#environments">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Code execution</b><p>Run Python or Bash yourself, or let agents run it with run_code.</p><a class="avg" href="#environments" data-focus=".sbx">Open →</a></div></li></ol>
+    <ol class="rml rv"><li class="avl"><span class="rmd ok"></span><div><b>Multi-agent workflow</b><p>An orchestrator, two research agents, a writer and a reviewer work on one goal.</p><a class="avg" href="#orchestration">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Live demo</b><p>Ask any switched-on model and watch the answer stream in.</p><a class="avg" href="#try">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Answers from your docs</b><p>Searches your knowledge files and cites the passages it used.</p><a class="avg" href="#try" data-focus="label:has(#o-docs)">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Tools</b><p>Models call the HTTP tools you list in tools.json.</p><a class="avg" href="#features">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Checked output</b><p>Give a JSON schema and results that don’t match are caught.</p><a class="avg" href="#try" data-focus="label:has(#o-json)" data-act="json">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>One API, many models</b><p>Switch models through OpenRouter without changing your code.</p><a class="avg" href="#models">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Run timeline</b><p>Every step of your runs: searches, tool calls, results and output.</p><a class="avg" href="#platform">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Evaluation</b><p>Completion, time, tool calls, tokens, cost and review score per run.</p><a class="avg" href="#evaluation">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Custom agents</b><p>Your own agents with their own instructions, model and tools.</p><a class="avg" href="#agents">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Custom workflows</b><p>Chain up to four of your agents, each building on the last.</p><a class="avg" href="#agents" data-focus=".agmode" data-act="workflow">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Approval steps</b><p>Tool calls pause until you approve or deny them.</p><a class="avg" href="#agents" data-focus="label:has(#ag-appr)">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Memory</b><p>Agents can remember earlier tasks in your browser.</p><a class="avg" href="#agents" data-focus="label:has(#ag-mem)">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Limits</b><p>Time and token caps for every run.</p><a class="avg" href="#agents" data-focus=".aglim">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Sandboxes</b><p>Every run in its own isolated machine, deleted when it ends.</p><a class="avg" href="#environments">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Code execution</b><p>Run Python or Bash yourself, or let agents run it with run_code.</p><a class="avg" href="#environments" data-focus=".sbx">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Web reader</b><p>Give it any public web page and ask about it. It quotes the page.</p><a class="avg" href="#lab" data-lab="web">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Batch runs</b><p>One instruction over up to five items, all at the same time.</p><a class="avg" href="#lab" data-lab="batch">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>A/B prompt tests</b><p>Two sets of instructions on one task, scored by a judge model.</p><a class="avg" href="#lab" data-lab="compare">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Data extractor</b><p>Paste messy text and get back JSON checked against a schema.</p><a class="avg" href="#extract" data-focus=".xg">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Ask Fablet</b><p>A chat assistant on every page that answers from the docs.</p><a class="avg" href="#ask" data-chat="1">Open →</a></div></li><li class="avl"><span class="rmd ok"></span><div><b>Shareable runs</b><p>Every run gets its own page you can share on X.</p><a class="avg" href="#platform" data-focus="#platform .wrap">Open →</a></div></li></ol>
     
     
   </div>
@@ -986,7 +1170,7 @@ footer{border-top:1px solid var(--line);padding:72px 0 40px;font-size:14px}
     <div class="ft">
       <div class="fstat" id="fstat" aria-live="polite"><span class="fsl"><i class="fsd"></i><b id="fsh">Checking systems…</b></span><span class="fsi" data-k="api"><i></i>API</span><span class="fsi" data-k="models"><i></i>Models</span><span class="fsi" data-k="agents"><i></i>Agents</span><span class="fsi" data-k="sandbox"><i></i>Sandbox</span></div>
     <div class="fbr"><div><span class="brand"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" class="fbm"><defs><linearGradient id="cbL3" x1="3.34" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#d4d4d8"/><stop offset="1" stop-color="#52525b"/></linearGradient><linearGradient id="cbR3" x1="20.66" y1="7" x2="12" y2="22" gradientUnits="userSpaceOnUse"><stop stop-color="#71717a"/><stop offset="1" stop-color="#3f3f46"/></linearGradient></defs><path class="cbt" d="M12 2L20.66 7L12 12L3.34 7Z" fill="#f4f4f5"/><path class="cbl" d="M3.34 7L12 12L12 22L3.34 17Z" fill="url(#cbL3)"/><path class="cbr" d="M20.66 7L12 12L12 22L20.66 17Z" fill="url(#cbR3)"/><path d="M12 12L3.34 7M12 12L20.66 7M12 12V22" stroke="#fff" stroke-opacity=".3" stroke-width=".5"/></svg>Fablet</span><p>Leading AI models, your APIs and your docs, behind one API.</p></div><div class="fbtns"><a class="btn pri" href="/docs">Read the docs <span aria-hidden="true">→</span></a><a class="btn" href="#faq">Read the FAQ</a></div></div>
-      <div class="fgrp"><div class="fcol"><h4>Platform</h4><ul><li><a href="#models">Models</a></li><li><a href="#features">Tools</a></li><li><a href="#how">How it works</a></li><li><a href="#use-cases">Use cases</a></li></ul></div><div class="fcol"><h4>Build</h4><ul><li><a href="#try">Live demo</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#agents">Build an agent</a></li><li><a href="#environments">Sandbox</a></li></ul></div><div class="fcol"><h4>Observe</h4><ul><li><a href="#platform">Run timeline</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#roadmap">Available now</a></li></ul></div><div class="fcol"><h4>Developers</h4><ul><li><a href="/docs">Docs</a></li><li><a href="#developers">API and tools</a></li></ul></div><div class="fcol"><h4>Help</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#getting-started">Getting started</a></li></ul></div><div class="fcol"><h4>Legal</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li></ul></div><div class="fcol fsoc"><h4>Social</h4><ul><li><a class="soc" href="https://x.com/fabletrun" target="_blank" rel="noopener" aria-label="Fablet on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li></ul></div></div>
+      <div class="fgrp"><div class="fcol"><h4>Platform</h4><ul><li><a href="#models">Models</a></li><li><a href="#features">Tools</a></li><li><a href="#how">How it works</a></li><li><a href="#use-cases">Use cases</a></li></ul></div><div class="fcol"><h4>Build</h4><ul><li><a href="#try">Live demo</a></li><li><a href="#orchestration">Orchestration</a></li><li><a href="#agents">Build an agent</a></li><li><a href="#environments">Sandbox</a></li><li><a href="#extract">Data extractor</a></li><li><a href="#lab">Web, batch and A/B runs</a></li></ul></div><div class="fcol"><h4>Observe</h4><ul><li><a href="#platform">Run timeline</a></li><li><a href="#evaluation">Evaluation</a></li><li><a href="#roadmap">Available now</a></li></ul></div><div class="fcol"><h4>Developers</h4><ul><li><a href="/docs">Docs</a></li><li><a href="#developers">API and tools</a></li></ul></div><div class="fcol"><h4>Help</h4><ul><li><a href="#faq">FAQ</a></li><li><a href="#getting-started">Getting started</a></li></ul></div><div class="fcol"><h4>Legal</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li></ul></div><div class="fcol fsoc"><h4>Social</h4><ul><li><a class="soc" href="https://x.com/fabletrun" target="_blank" rel="noopener" aria-label="Fablet on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></li></ul></div></div>
     </div>
     <div class="fb2"><span>© Fablet</span><span class="fchip"><i></i>Models via OpenRouter</span></div>
     <div class="fwmw"><div class="fwm fwmg" aria-hidden="true">Fablet</div><div class="fwm" aria-hidden="true">Fablet</div></div>
@@ -1767,7 +1951,7 @@ $('#fqs').innerHTML=FQ.map(q=>`<details><summary>${q[0]}<i></i></summary><p clas
    if(d.missing&&d.missing.length){order=order.filter(o=>!d.missing.includes(o.id));store(order)}}catch(_){}
   render()}
  const sec=ms=>ms==null?'–':(ms/1000).toFixed(ms<10000?1:0)+'s';
- const KN={workflow:'Agents',agent:'Agent','custom-workflow':'Workflow',ask:'Demo',sandbox:'Sandbox'};const label=r=>{const n=order.length-order.findIndex(o=>o.id===r.id);return '#'+n+' · '+(KN[r.kind]||'Demo')+' · '+(r.input||'').slice(0,44)};
+ const KN={workflow:'Agents',agent:'Agent','custom-workflow':'Workflow',ask:'Demo',sandbox:'Sandbox',web:'Web reader',batch:'Batch',compare:'A/B test'};const label=r=>{const n=order.length-order.findIndex(o=>o.id===r.id);return '#'+n+' · '+(KN[r.kind]||'Demo')+' · '+(r.input||'').slice(0,44)};
  function renderTL(){const list=order.map(o=>runs[o.id]).filter(Boolean);
   if(!list.length){rsel.hidden=true;rt.innerHTML='';rte.hidden=false;rcnt.textContent='';if(!base)rte.innerHTML='Runs are recorded on the live site, <a href="https://fablet.run/#try">fablet.run</a>.';return}
   rte.hidden=true;rsel.hidden=false;if(!cur||!runs[cur])cur=list[0].id;
@@ -2082,7 +2266,7 @@ function burst(el){if(RM)return;var r=el.getBoundingClientRect(),x=r.left+22,y=r
 d.style.left=x-4+'px';d.style.top=y-4+'px';d.style.setProperty('--dx',Math.cos(a)*dist+'px');d.style.setProperty('--dy',Math.sin(a)*dist+'px');if(i%2)d.style.background='#fafafa';document.body.appendChild(d);setTimeout(function(n){n.remove()}.bind(null,d),750)}}
 /* share toast after each finished run */
 var T=document.getElementById('fxtoast'),tt=document.getElementById('fxtt'),ts=document.getElementById('fxtsh'),hide=null;
-var NAMES={workflow:'multi-agent workflow',agent:'agent','custom-workflow':'agent workflow',ask:'demo',sandbox:'sandbox'};
+var NAMES={workflow:'multi-agent workflow',agent:'agent','custom-workflow':'agent workflow',ask:'demo',sandbox:'sandbox',web:'web reader',batch:'batch run',compare:'A/B test'};
 var lastUrl='https://fablet.run';function toast(kind,id){if(!T)return;var n=NAMES[kind]||'run';tt.textContent='✓ '+n.charAt(0).toUpperCase()+n.slice(1)+' finished';
 lastUrl=/^[a-f0-9]{24}$/.test(id||'')?'https://fablet.run/run?id='+id:'https://fablet.run';
 ts.href='https://x.com/intent/post?text='+encodeURIComponent('Just ran a live '+n+' on Fablet, see every step 👇')+'&url='+encodeURIComponent(lastUrl);
@@ -2113,9 +2297,15 @@ var items=[
 ['Sections','◆','Available now','Everything that is live','#roadmap',go('#roadmap')],
 ['Sections','◆','Run timeline','What your runs did','#platform',go('#platform')],
 ['Sections','◆','Sandbox','Run Python or Bash','#environments',go('#environments')],
+['Sections','◆','Data extractor','Messy text to clean JSON','#extract',go('#extract')],
 ['Sections','◆','Evaluation','Score and compare runs','#evaluation',go('#evaluation')],
 ['Sections','◆','FAQ','Questions, answered','#faq',go('#faq')],
 ['Actions','▶','Run a live API request','Streams real events','api console',clk('#fxrun','#developers')],
+['Actions','✦','Ask Fablet','Chat with the docs assistant','chat assistant help question',function(){if(window.fabletChat)window.fabletChat()}],
+['Actions','{}','Extract data from text','Text to checked JSON','json extractor schema data',go('#extract')],
+['Actions','⌁','Read a web page','Ask about any URL','web url page reader summarize',function(){if(window.fabletLab)window.fabletLab('web')}],
+['Actions','≣','Batch run','One instruction, many items','batch many items',function(){if(window.fabletLab)window.fabletLab('batch')}],
+['Actions','⚖','A/B test two prompts','Scored by a judge','compare ab test judge prompt',function(){if(window.fabletLab)window.fabletLab('compare')}],
 ['Actions','▶','Run the agent workflow','Five real agents','agents',clk('#orun','#orchestration')],
 ['Actions','▶','Run code in a sandbox','Python or Bash','code',clk('#sbgo','#environments')],
 ['Actions','⧉','Copy the CA','Contract address','contract ca address',function(){var b=document.getElementById('cacp');if(b){go('#top')();b.click()}}],
@@ -2153,6 +2343,148 @@ else if(e.key==='Enter'){e.preventDefault();run(sel)}
 else if(e.key==='Tab'){e.preventDefault();q.focus()}});
 /* mobile menu entry */
 var mm=document.getElementById('mm');if(mm){var a=document.createElement('a');a.href='#';a.textContent='Search…';a.addEventListener('click',function(e){e.preventDefault();var mt=document.getElementById('mt');if(mt&&mt.getAttribute('aria-expanded')==='true')mt.click();setTimeout(show,120)});mm.insertBefore(a,mm.firstChild)}
+})();
+</script>
+<button type="button" class="ab" id="ab" aria-label="Ask Fablet" aria-expanded="false"><svg class="abi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><svg class="abx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span>Ask Fablet</span></button>
+<div class="ap" id="ap" role="dialog" aria-label="Ask Fablet" hidden><div class="aph"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 20.66,7 12,12 3.34,7" fill="#f4f4f5"/><polygon points="3.34,7 12,12 12,22 3.34,17" fill="#a1a1aa"/><polygon points="20.66,7 12,12 12,22 20.66,17" fill="#52525b"/></svg><div><b>Ask Fablet</b><small><span class="fxdot"></span>Answers from the docs, live</small></div><button type="button" id="aclr" class="apc" aria-label="New chat">New</button><button type="button" id="acls" class="apc" aria-label="Close">×</button></div>
+<div class="apm" id="apm"></div>
+<form class="apf" id="apf"><textarea id="apq" rows="1" maxlength="600" placeholder="Ask about Fablet…" aria-label="Your question"></textarea><button type="submit" id="aps" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form></div>
+<script>
+(function(){
+var base=(typeof FABLET_API_BASE==='string')?FABLET_API_BASE:'';
+function $(i){return document.getElementById(i)}
+function esc(t){return String(t).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function errMsg(r,t){var m='';try{m=JSON.parse(t).error}catch(e){}if(r.status===429)return m||'The demo limit for this hour is used up. Try again later.';return m||('Something went wrong (HTTP '+r.status+').')}
+/* ---------- data extractor ---------- */
+(function(){var tabs=$('xtabs');if(!tabs)return;
+var S=function(t,e){var o={type:t};for(var k in e)o[k]=e[k];return o};
+var EX=[
+{n:'Support email',t:"Hi, this is Maria Lopez. My order #A-20931 arrived today but the blender jar is cracked and the lid is missing. I also got two kettles instead of one. I need this fixed before my daughter's birthday on Saturday, please!",
+ s:S('object',{properties:{customer:S('string'),order_id:S('string'),items:S('array',{items:S('object',{properties:{name:S('string'),problem:S('string')},required:['name','problem']})}),deadline:S('string'),priority:S('string',{enum:['low','medium','high']}),reply_suggestion:S('string')},required:['customer','order_id','items','priority','reply_suggestion']})},
+{n:'Receipt',t:"GREEN LEAF CAFE\n2x Flat white      9.00\n1x Banana bread    4.50\n1x Sparkling water 3.20\nSubtotal          16.70\nTip                2.00\nTOTAL EUR         18.70\nPaid by card",
+ s:S('object',{properties:{store:S('string'),currency:S('string'),items:S('array',{items:S('object',{properties:{name:S('string'),qty:S('integer'),price:S('number')},required:['name','qty','price']})}),tip:S('number'),total:S('number'),payment:S('string')},required:['store','currency','items','total']})},
+{n:'Job post',t:"We're hiring a Senior Backend Engineer (Go, Postgres, Kubernetes) to join our payments team. Fully remote within Europe. Salary 85-105k EUR plus equity. You'll own our ledger service and mentor two engineers.",
+ s:S('object',{properties:{title:S('string'),seniority:S('string',{enum:['junior','mid','senior','lead']}),skills:S('array',{items:S('string')}),remote:S('boolean'),region:S('string'),salary_min:S('number'),salary_max:S('number'),currency:S('string')},required:['title','seniority','skills','remote']})},
+{n:'Meeting notes',t:"Sync with design + eng. Agreed to ship the new onboarding on the 3rd step only. Dana will update the copy by Thursday. Ken owns the analytics events. We dropped the dark-mode toggle for now. Next check-in after the beta feedback comes in.",
+ s:S('object',{properties:{decisions:S('array',{items:S('string')}),action_items:S('array',{items:S('object',{properties:{owner:S('string'),task:S('string'),due:S('string')},required:['owner','task']})}),dropped:S('array',{items:S('string')}),next_step:S('string')},required:['decisions','action_items']})}
+];
+var cur=0,ta=$('xtext'),busy=false,last=null;
+function count(){$('xcount').textContent=ta.value.length+'/1500'}
+function pick(i){cur=i;[].forEach.call(tabs.children,function(b,k){b.setAttribute('aria-selected',k===i?'true':'false')});ta.value=EX[i].t;count();
+var sc=EX[i].s;$('xschema').textContent=JSON.stringify(sc,null,2);$('xfields').textContent=Object.keys(sc.properties).join(', ')}
+EX.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=e.n;b.addEventListener('click',function(){pick(i)});tabs.appendChild(b)});
+pick(0);ta.addEventListener('input',count);
+function hl(v){var t=JSON.stringify(v,null,2),re=/("(?:\\.|[^"\\])*")(\s*:)?|\b(true|false|null)\b|(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)/g,o='',k=0,m;while((m=re.exec(t))){o+=esc(t.slice(k,m.index));if(m[1])o+=m[2]?'<span class="k">'+esc(m[1])+'</span>'+m[2]:'<span class="s">'+esc(m[1])+'</span>';else if(m[3])o+='<span class="b">'+m[3]+'</span>';else o+='<span class="n">'+m[4]+'</span>';k=re.lastIndex}return o+esc(t.slice(k))}
+function reveal(v){var lines=hl(v).split('\n'),out=$('xres');out.innerHTML='';lines.forEach(function(l,i){var sp=document.createElement('span');sp.className='ln';sp.style.animationDelay=Math.min(i*28,1200)+'ms';sp.innerHTML=l||' ';out.appendChild(sp)})}
+$('xgo').addEventListener('click',function(){if(busy)return;var txt=ta.value.trim();if(!txt){ta.focus();return}
+busy=true;var b=$('xgo');b.disabled=true;var bad=$('xbad');bad.className='xbad';bad.textContent='Working…';$('xcp').hidden=true;$('xft').textContent='';
+$('xres').innerHTML='<span class="xsk" style="width:40%"></span><span class="xsk" style="width:75%"></span><span class="xsk" style="width:60%"></span><span class="xsk" style="width:82%"></span><span class="xsk" style="width:50%"></span>';
+var t0=performance.now();
+fetch(base+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({prompt:'Extract the data from this text. Use null for anything the text does not say.\n\n'+txt,schema:EX[cur].s,docs:false,tools:false})})
+.then(function(r){return r.text().then(function(t){if(!r.ok)throw new Error(errMsg(r,t));return JSON.parse(t)})})
+.then(function(j){last=j.data!==undefined?j.data:j.answer;var ms=Math.round(performance.now()-t0);
+if(j.valid){bad.className='xbad ok';bad.textContent='✓ Matches the schema'}else{bad.className='xbad no';bad.textContent='⚠ '+((j.errors||[]).length||'')+' schema issue'+(((j.errors||[]).length===1)?'':'s')}
+if(typeof last==='string'){$('xres').textContent=last}else reveal(last);$('xcp').hidden=false;
+var f=(ms/1000).toFixed(1)+'s · '+esc(j.model||'')+(j.usage&&j.usage.total_tokens?' · '+j.usage.total_tokens+' tokens':'');
+if(j.errors&&j.errors.length)f+='<br>'+esc(j.errors.slice(0,3).join(' · '));
+if(j.run_id){f+=' · <a href="/run?id='+j.run_id+'" target="_blank" rel="noopener">Open run</a>';if(window.fabletSaveRun)try{window.fabletSaveRun(j.run_id,'ask','Extract: '+EX[cur].n)}catch(e){}}
+$('xft').innerHTML=f})
+.catch(function(e){bad.className='xbad er';bad.textContent='Error';$('xres').innerHTML='<span class="xmut">'+esc(e.message||'The API can’t be reached from this page.')+'</span>'})
+.then(function(){busy=false;b.disabled=false})});
+$('xcp').addEventListener('click',function(){var v=typeof last==='string'?last:JSON.stringify(last,null,2),b=$('xcp');var ok=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy JSON'},1400)};
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(v).then(ok,function(){});else{var r=document.createRange();r.selectNodeContents($('xres'));var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){}}});
+})();
+/* ---------- Ask Fablet chat ---------- */
+(function(){var btn=$('ab'),P=$('ap');if(!btn||!P)return;var M=$('apm'),F=$('apf'),Q=$('apq'),SB=$('aps'),hist=[],busy=false;
+var CH=['What is Fablet?','How do I call the API from my app?','How do agents and approvals work?','Is the sandbox safe?'];
+function welcome(){M.innerHTML='<div class="apw">Hi! I’m <b>Fablet</b>. Ask me anything about the API, agents, sandboxes or tools. I answer from the docs and show my sources.<div class="apch">'+CH.map(function(c){return '<button type="button">'+esc(c)+'</button>'}).join('')+'</div></div>';
+[].forEach.call(M.querySelectorAll('.apch button'),function(b){b.addEventListener('click',function(){send(b.textContent)})})}
+function open(){P.hidden=false;btn.setAttribute('aria-expanded','true');if(!M.children.length)welcome();setTimeout(function(){Q.focus()},50)}
+function close(){P.hidden=true;btn.setAttribute('aria-expanded','false');btn.focus()}
+window.fabletChat=function(q){open();if(q)send(q)};
+btn.addEventListener('click',function(){P.hidden?open():close()});$('acls').addEventListener('click',close);
+$('aclr').addEventListener('click',function(){if(busy)return;hist=[];M.innerHTML='';welcome();Q.focus()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!P.hidden&&document.getElementById('cmd').hidden)close()});
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-chat]');if(a){e.preventDefault();e.stopImmediatePropagation();open()}},true);
+function grow(){Q.style.height='auto';Q.style.height=Math.min(120,Q.scrollHeight)+'px'}
+Q.addEventListener('input',grow);
+Q.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();F.requestSubmit?F.requestSubmit():F.dispatchEvent(new Event('submit',{cancelable:true}))}});
+F.addEventListener('submit',function(e){e.preventDefault();send(Q.value)});
+function add(cls,html){var d=document.createElement('div');d.className='am '+cls;d.innerHTML=html;M.appendChild(d);M.scrollTop=M.scrollHeight;return d}
+function send(q){q=(q||'').trim();if(!q||busy)return;busy=true;SB.disabled=true;var w=M.querySelector('.apch');if(w)w.remove();
+add('u',esc(q));Q.value='';grow();var a=add('a','<span class="dots3"><i></i><i></i><i></i></span>'),text='',src=[];
+var ctx=hist.slice(-2).map(function(h){return 'User: '+h[0]+'\nFablet: '+h[1].slice(0,500)}).join('\n\n');
+var prompt=(ctx?'Earlier in this chat:\n'+ctx+'\n\nNew question: ':'')+q+'\n\n(Answer briefly, in at most 120 words, in the language of the question.)';
+prompt=prompt.slice(-1990);
+fetch(base+'/ask',{method:'POST',headers:{'Content-Type':'application/json',Accept:'text/event-stream'},body:JSON.stringify({prompt:prompt,docs:true,tools:true,stream:true})})
+.then(function(r){if(!r.ok||!r.body)return r.text().then(function(t){throw new Error(errMsg(r,t))});
+var rd=r.body.getReader(),dec=new TextDecoder(),buf='';
+function paint(done){a.innerHTML=esc(text).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>')+(done?'':'<span class="cur"></span>')+(done&&src.length?'<span class="src">Sources: '+src.map(function(x){return esc(x)}).join(' · ')+'</span>':'');M.scrollTop=M.scrollHeight}
+function handle(blk){var ev='message',data='';blk.split('\n').forEach(function(l){if(l.indexOf('event:')===0)ev=l.slice(6).trim();else if(l.indexOf('data:')===0)data+=l.slice(5).trim()});if(!data)return;var d;try{d=JSON.parse(data)}catch(e){return}
+if(ev==='delta'){text+=d.text||'';paint(false)}
+else if(ev==='step'&&d.type==='docs'&&d.sources){src=d.sources.map(function(x){return '['+(x.n||x.index||'')+'] '+(x.title||x.id||'')}).map(function(s){return s.replace(/^\[\] /,'')}).slice(0,4)}
+else if(ev==='error')throw new Error(d.error||'Something went wrong.')}
+return (function pump(){return rd.read().then(function(x){if(x.done){if(buf.trim())handle(buf);if(!text)throw new Error('No answer came back. Try again.');paint(true);hist.push([q,text]);return}
+buf+=dec.decode(x.value,{stream:true}).replace(/\r/g,'');var parts=buf.split('\n\n');buf=parts.pop();parts.forEach(handle);return pump()})})()})
+.catch(function(e){a.className='am e';a.textContent=e.message||'The API can’t be reached from this page.'})
+.then(function(){busy=false;SB.disabled=false;Q.focus()})}
+/* keep the button above the share toast */
+var T=$('fxtoast');if(T&&window.MutationObserver){new MutationObserver(function(){document.documentElement.classList.toggle('fxt-up',T.classList.contains('show'))}).observe(T,{attributes:true,attributeFilter:['class']});T.setAttribute('aria-hidden','true');new MutationObserver(function(){T.setAttribute('aria-hidden',T.classList.contains('show')?'false':'true')}).observe(T,{attributes:true,attributeFilter:['class']})}
+})();
+/* palette entries */
+(function(){if(!window.fabletPalette)return;})();
+})();
+</script>
+<script>
+(function(){
+var base=(typeof FABLET_API_BASE==='string')?FABLET_API_BASE:'';
+var root=document.getElementById('lab');if(!root)return;
+function $(i){return document.getElementById(i)}
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var tabs=root.querySelectorAll('[data-lb]'),mode='web',busy=false,O=$('lbo'),G=$('lbgo');
+function setMode(m){mode=m;tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.lb===m?'true':'false')});root.querySelectorAll('.lbp').forEach(function(p){p.hidden=p.dataset.p!==m})}
+tabs.forEach(function(t){t.addEventListener('click',function(){if(!busy)setMode(t.dataset.lb)})});
+root.querySelectorAll('.lbchips button').forEach(function(b){b.addEventListener('click',function(){$('lwurl').value=b.dataset.u;$('lwq').value=b.dataset.q})});
+window.fabletLab=function(m){setMode(m||'web');var y=root.getBoundingClientRect().top+scrollY-70;scrollTo({top:y,behavior:'smooth'})};
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lab]');if(!a)return;e.preventDefault();e.stopImmediatePropagation();window.fabletLab(a.dataset.lab)},true);
+function quotes(t){return esc(t).replace(/(“[^”\n]{3,240}”|&quot;[^&\n]{3,240}&quot;)/g,function(m){return '<q>'+m.replace(/^(“|&quot;)|(”|&quot;)$/g,'')+'</q>'})}
+function stream(body,h){return fetch(base+'/lab',{method:'POST',headers:{'Content-Type':'application/json',Accept:'text/event-stream'},body:JSON.stringify(body)}).then(function(r){
+if(!r.ok||!r.body)return r.text().then(function(t){var m='';try{m=JSON.parse(t).error}catch(e){}throw new Error(m||(r.status===429?'The limit for these runs this hour is used up.':'Something went wrong (HTTP '+r.status+').'))});
+var rd=r.body.getReader(),dec=new TextDecoder(),buf='';
+function one(blk){var ev='message',data='';blk.split('\n').forEach(function(l){if(l.indexOf('event:')===0)ev=l.slice(6).trim();else if(l.indexOf('data:')===0)data+=l.slice(5).trim()});if(!data)return;var d;try{d=JSON.parse(data)}catch(e){return}h(ev,d)}
+return (function pump(){return rd.read().then(function(x){if(x.done){if(buf.trim())one(buf);return}buf+=dec.decode(x.value,{stream:true}).replace(/\r/g,'');var p=buf.split('\n\n');buf=p.pop();p.forEach(one);return pump()})})()})}
+function foot(t0,d,input){var f=((performance.now()-t0)/1000).toFixed(1)+'s · '+esc(d.model||'')+(d.usage&&d.usage.total_tokens?' · '+d.usage.total_tokens+' tokens':'');
+if(d.run_id){f+=' · <a href="/run?id='+d.run_id+'" target="_blank" rel="noopener">Open run</a>';if(window.fabletSaveRun)try{window.fabletSaveRun(d.run_id,mode,input)}catch(e){}}
+var el=document.createElement('div');el.className='lbf';el.innerHTML=f;O.appendChild(el)}
+function fail(msg,d){var e=document.createElement('div');e.className='lberr';e.textContent=msg;O.appendChild(e);if(d&&d.run_id){var f=document.createElement('div');f.className='lbf';f.innerHTML='<a href="/run?id='+d.run_id+'" target="_blank" rel="noopener">Open run</a>';O.appendChild(f)}}
+var RUN={
+web:function(t0){var url=$('lwurl').value.trim(),q=$('lwq').value.trim();if(!url){$('lwurl').focus();return null}
+O.innerHTML='<div class="lbst" id="lbst"></div><div id="lbpg"></div><div class="lbans" id="lbans"></div>';var st=$('lbst'),ans=$('lbans'),text='';
+function line(c,t){var s=document.createElement('span');if(c)s.className=c;s.textContent=t;st.appendChild(s)}
+line('','→ Fetching '+url.replace(/^https?:\/\//,'').slice(0,60)+' on Fablet’s server…');
+return stream({mode:'web',url:url,question:q},function(ev,d){
+if(ev==='step'&&d.type==='tool_result'){line(d.ok?'ok':'er',d.ok?'✓ Read '+(d.words||0)+' words from '+(d.host||'the page'):'✕ '+(d.error||'Could not read the page'))}
+else if(ev==='page'){$('lbpg').innerHTML='<div class="lbpage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="width:20px;height:20px;flex:none;color:#a1a1aa"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><div><b>'+esc(d.title||d.host)+'</b><small>'+esc(d.host)+' · '+d.words+' words</small></div></div>';line('','→ Asking the model…')}
+else if(ev==='delta'){text+=d.text||'';ans.innerHTML=quotes(text)+'<span class="cur"></span>'}
+else if(ev==='done'){ans.innerHTML=quotes(text);foot(t0,d,'Read '+url)}
+else if(ev==='error'){ans.innerHTML=quotes(text);fail(d.error,d)}})},
+batch:function(t0){var ins=$('lbi').value.trim(),items=$('lbitems').value.split('\n').map(function(x){return x.trim()}).filter(Boolean).slice(0,5);
+if(!ins){$('lbi').focus();return null}if(items.length<2){$('lbitems').focus();O.hidden=false;O.innerHTML='<div class="lberr">Add at least two items, one per line.</div>';return null}
+O.innerHTML='<div class="lbst"><span>→ Running '+items.length+' items at the same time…</span></div><div class="lbgrid" id="lbg">'+items.map(function(it,i){return '<div class="lbc" id="lbc'+i+'" style="animation-delay:'+(i*60)+'ms"><div class="h"><i></i>Item '+(i+1)+'<em>queued</em></div><div class="in">'+esc(it)+'</div><div class="out"></div></div>'}).join('')+'</div>';
+return stream({mode:'batch',instruction:ins,items:items},function(ev,d){
+if(ev==='agent'&&typeof d.i==='number'){var c=$('lbc'+d.i);if(!c)return;c.className='lbc '+d.status;c.querySelector('em').textContent=d.status==='working'?'working…':d.status==='done'?((d.ms||0)/1000).toFixed(1)+'s':'failed';if(d.output)c.querySelector('.out').textContent=d.output}
+else if(ev==='done')foot(t0,d,ins);else if(ev==='error')fail(d.error,d)})},
+compare:function(t0){var task=$('lct').value.trim(),a=$('lca').value.trim(),b=$('lcb').value.trim();if(!task||!a||!b){(!task?$('lct'):!a?$('lca'):$('lcb')).focus();return null}
+O.innerHTML='<div class="lbst"><span>→ Writing both versions at the same time…</span></div><div class="lbgrid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">'+['A','B'].map(function(v){return '<div class="lbc" id="lbv'+v+'"><div class="h"><i></i>Version '+v+'<em>writing…</em></div><div class="in">'+esc(v==='A'?a:b)+'</div><div class="out"></div><div class="lbsc"><div class="bar"><i></i></div><b>–</b></div></div>'}).join('')+'</div><div id="lbjd"></div>';
+return stream({mode:'compare',task:task,a:a,b:b},function(ev,d){
+if(ev==='agent'&&(d.id==='vara'||d.id==='varb')){var c=$('lbv'+(d.id==='vara'?'A':'B'));c.className='lbc '+d.status;c.querySelector('em').textContent=d.status==='done'?((d.ms||0)/1000).toFixed(1)+'s':d.status==='error'?'failed':'writing…';if(d.output)c.querySelector('.out').textContent=d.output}
+else if(ev==='agent'&&d.id==='judge'&&d.status==='working'){$('lbjd').innerHTML='<div class="lbj"><span class="dots3"><i></i><i></i><i></i></span> The judge is scoring both…</div>'}
+else if(ev==='verdict'){['A','B'].forEach(function(v){var c=$('lbv'+v),sc=v==='A'?d.score_a:d.score_b;c.querySelector('.lbsc b').textContent=(sc||'?')+'/10';setTimeout(function(){c.querySelector('.bar i').style.width=((sc||0)*10)+'%'},60);if(d.winner===v){c.classList.add('win');c.querySelector('.h').insertAdjacentHTML('beforeend','<span class="lbwin">WINNER</span>')}});
+$('lbjd').innerHTML='<div class="lbj"><b>'+(d.winner==='tie'?'It’s a tie.':'Version '+esc(d.winner)+' wins.')+'</b> '+esc(d.reason)+'</div>'}
+else if(ev==='done')foot(t0,d,task);else if(ev==='error')fail(d.error,d)})}
+};
+G.addEventListener('click',function(){if(busy)return;var t0=performance.now();O.hidden=false;var p=RUN[mode](t0);if(!p)return;busy=true;G.disabled=true;
+p.catch(function(e){fail(e.message||'The API can’t be reached from this page.')}).then(function(){busy=false;G.disabled=false;var c=document.querySelector('.lbans .cur');if(c)c.remove()})});
 })();
 </script>
 </body>
